@@ -1,0 +1,81 @@
+{
+  "ENDIDE": {
+    "selected": 35536,
+    "adult_n": 30010,
+    "child_n": 5526,
+    "child_min_age": 2,
+    "adult_missing": 0,
+    "child_missing": 0,
+    "weight_nonpositive": 0,
+    "singleton_strata": 0,
+    "confirmation_codes": {
+      "1.0": 139,
+      "2.0": 14,
+      "-99.0": 10
+    }
+  },
+  "ENCAVI": {
+    "total_n": 16590,
+    "valid_n": 16484,
+    "item_codes": {
+      "2.0": 16404,
+      "8.0": 101,
+      "1.0": 80,
+      "9.0": 5
+    },
+    "weight_nonpositive": 0,
+    "singleton_strata": 0
+  },
+  "checks": [
+    {
+      "check": "raw_recalculation_vs_saved_n",
+      "max_abs_difference": 0.0,
+      "passed": true
+    },
+    {
+      "check": "raw_recalculation_vs_saved_cases",
+      "max_abs_difference": 0.0,
+      "passed": true
+    },
+    {
+      "check": "raw_recalculation_vs_saved_proportion",
+      "max_abs_difference": 1.1102230246251565e-16,
+      "passed": true
+    },
+    {
+      "check": "raw_recalculation_vs_saved_se",
+      "max_abs_difference": 9.71445146547012e-17,
+      "passed": true
+    },
+    {
+      "check": "raw_recalculation_vs_saved_lo",
+      "max_abs_difference": 9.974659986866641e-17,
+      "passed": true
+    },
+    {
+      "check": "raw_recalculation_vs_saved_hi",
+      "max_abs_difference": 1.1102230246251565e-16,
+      "passed": true
+    },
+    {
+      "check": "raw_recalculation_vs_saved_weighted_total",
+      "max_abs_difference": 0.0,
+      "passed": true
+    },
+    {
+      "check": "raw_recalculation_vs_saved_weighted_population",
+      "max_abs_difference": 1.862645149230957e-09,
+      "passed": true
+    },
+    {
+      "check": "raw_recalculation_vs_saved_n_psu",
+      "max_abs_difference": 0.0,
+      "passed": true
+    },
+    {
+      "check": "raw_recalculation_vs_saved_n_strata",
+      "max_abs_difference": 0.0,
+      "passed": true
+    }
+  ]
+}
