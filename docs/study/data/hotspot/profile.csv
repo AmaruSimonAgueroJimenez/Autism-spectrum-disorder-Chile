@@ -1,0 +1,1510 @@
+unit,period,dimension,level,n_eligible,total,share
+chile,2019–2021,activity,cma,431,6308,0.068325935
+chile,2019–2021,activity,hospitalisation,5622,6308,0.89124921
+chile,2019–2021,activity,other,255,6308,0.040424857
+chile,2022–2024,activity,cma,2093,19013,0.11008258
+chile,2022–2024,activity,hospitalisation,16920,19013,0.88991742
+hot_conce,2019–2021,activity,cma,18,294,0.06122449
+hot_conce,2019–2021,activity,hospitalisation,262,294,0.89115646
+hot_conce,2019–2021,activity,other,14,294,0.047619048
+hot_conce,2022–2024,activity,cma,56,899,0.062291435
+hot_conce,2022–2024,activity,hospitalisation,843,899,0.93770857
+hot_nuble,2019–2021,activity,cma,14,64,0.21875
+hot_nuble,2019–2021,activity,hospitalisation,49,64,0.765625
+hot_nuble,2019–2021,activity,other,1,64,0.015625
+hot_nuble,2022–2024,activity,cma,30,251,0.11952191
+hot_nuble,2022–2024,activity,hospitalisation,221,251,0.88047809
+hotspot,2019–2021,activity,cma,32,358,0.089385475
+hotspot,2019–2021,activity,hospitalisation,311,358,0.86871508
+hotspot,2019–2021,activity,other,15,358,0.041899441
+hotspot,2022–2024,activity,cma,86,1150,0.074782609
+hotspot,2022–2024,activity,hospitalisation,1064,1150,0.92521739
+neighbours,2019–2021,activity,cma,42,577,0.072790295
+neighbours,2019–2021,activity,hospitalisation,530,577,0.91854419
+neighbours,2019–2021,activity,other,5,577,0.0086655113
+neighbours,2022–2024,activity,cma,355,2164,0.16404806
+neighbours,2022–2024,activity,hospitalisation,1809,2164,0.83595194
+rest_chile,2019–2021,activity,cma,313,4503,0.069509216
+rest_chile,2019–2021,activity,hospitalisation,3989,4503,0.88585388
+rest_chile,2019–2021,activity,other,201,4503,0.044636909
+rest_chile,2022–2024,activity,cma,1430,13591,0.10521669
+rest_chile,2022–2024,activity,hospitalisation,12161,13591,0.89478331
+rest_nuble_biobio,2019–2021,activity,cma,44,870,0.050574713
+rest_nuble_biobio,2019–2021,activity,hospitalisation,792,870,0.91034483
+rest_nuble_biobio,2019–2021,activity,other,34,870,0.03908046
+rest_nuble_biobio,2022–2024,activity,cma,222,2108,0.10531309
+rest_nuble_biobio,2022–2024,activity,hospitalisation,1886,2108,0.89468691
+chile,2019–2021,admission_type,NO IDENTIFICADA,1,6308,0.00015852885
+chile,2019–2021,admission_type,OBSTETRICA,21,6308,0.0033291059
+chile,2019–2021,admission_type,PROGRAMADA,2336,6308,0.3703234
+chile,2019–2021,admission_type,URGENCIA,3950,6308,0.62618897
+chile,2022–2024,admission_type,DESCONOCIDO,14,19013,0.00073633829
+chile,2022–2024,admission_type,OBSTETRICA,142,19013,0.0074685741
+chile,2022–2024,admission_type,PROGRAMADA,6102,19013,0.32093831
+chile,2022–2024,admission_type,URGENCIA,12755,19013,0.67085678
+hot_conce,2019–2021,admission_type,NO IDENTIFICADA,1,294,0.0034013605
+hot_conce,2019–2021,admission_type,OBSTETRICA,1,294,0.0034013605
+hot_conce,2019–2021,admission_type,PROGRAMADA,113,294,0.38435374
+hot_conce,2019–2021,admission_type,URGENCIA,179,294,0.60884354
+hot_conce,2022–2024,admission_type,OBSTETRICA,7,899,0.0077864294
+hot_conce,2022–2024,admission_type,PROGRAMADA,262,899,0.29143493
+hot_conce,2022–2024,admission_type,URGENCIA,630,899,0.70077864
+hot_nuble,2019–2021,admission_type,PROGRAMADA,27,64,0.421875
+hot_nuble,2019–2021,admission_type,URGENCIA,37,64,0.578125
+hot_nuble,2022–2024,admission_type,PROGRAMADA,68,251,0.27091633
+hot_nuble,2022–2024,admission_type,URGENCIA,183,251,0.72908367
+hotspot,2019–2021,admission_type,NO IDENTIFICADA,1,358,0.0027932961
+hotspot,2019–2021,admission_type,OBSTETRICA,1,358,0.0027932961
+hotspot,2019–2021,admission_type,PROGRAMADA,140,358,0.39106145
+hotspot,2019–2021,admission_type,URGENCIA,216,358,0.60335196
+hotspot,2022–2024,admission_type,OBSTETRICA,7,1150,0.0060869565
+hotspot,2022–2024,admission_type,PROGRAMADA,330,1150,0.28695652
+hotspot,2022–2024,admission_type,URGENCIA,813,1150,0.70695652
+neighbours,2019–2021,admission_type,OBSTETRICA,5,577,0.0086655113
+neighbours,2019–2021,admission_type,PROGRAMADA,200,577,0.34662045
+neighbours,2019–2021,admission_type,URGENCIA,372,577,0.64471404
+neighbours,2022–2024,admission_type,OBSTETRICA,21,2164,0.0097042514
+neighbours,2022–2024,admission_type,PROGRAMADA,880,2164,0.40665434
+neighbours,2022–2024,admission_type,URGENCIA,1263,2164,0.5836414
+rest_chile,2019–2021,admission_type,OBSTETRICA,12,4503,0.0026648901
+rest_chile,2019–2021,admission_type,PROGRAMADA,1678,4503,0.37264046
+rest_chile,2019–2021,admission_type,URGENCIA,2813,4503,0.62469465
+rest_chile,2022–2024,admission_type,DESCONOCIDO,14,13591,0.0010300934
+rest_chile,2022–2024,admission_type,OBSTETRICA,104,13591,0.0076521227
+rest_chile,2022–2024,admission_type,PROGRAMADA,4280,13591,0.31491428
+rest_chile,2022–2024,admission_type,URGENCIA,9193,13591,0.6764035
+rest_nuble_biobio,2019–2021,admission_type,OBSTETRICA,3,870,0.0034482759
+rest_nuble_biobio,2019–2021,admission_type,PROGRAMADA,318,870,0.36551724
+rest_nuble_biobio,2019–2021,admission_type,URGENCIA,549,870,0.63103448
+rest_nuble_biobio,2022–2024,admission_type,OBSTETRICA,10,2108,0.004743833
+rest_nuble_biobio,2022–2024,admission_type,PROGRAMADA,612,2108,0.29032258
+rest_nuble_biobio,2022–2024,admission_type,URGENCIA,1486,2108,0.70493359
+chile,2019–2021,age_band,0-4,1429,6308,0.22653773
+chile,2019–2021,age_band,10-14,1586,6308,0.25142676
+chile,2019–2021,age_band,15-19,738,6308,0.11699429
+chile,2019–2021,age_band,20-29,447,6308,0.070862397
+chile,2019–2021,age_band,30-44,210,6308,0.033291059
+chile,2019–2021,age_band,45-64,53,6308,0.0084020292
+chile,2019–2021,age_band,5-9,1825,6308,0.28931516
+chile,2019–2021,age_band,65+,20,6308,0.003170577
+chile,2022–2024,age_band,0-4,3801,19013,0.19991585
+chile,2022–2024,age_band,10-14,4735,19013,0.24904013
+chile,2022–2024,age_band,15-19,2659,19013,0.13985168
+chile,2022–2024,age_band,20-29,1304,19013,0.068584653
+chile,2022–2024,age_band,30-44,557,19013,0.029295745
+chile,2022–2024,age_band,45-64,151,19013,0.0079419345
+chile,2022–2024,age_band,5-9,5759,19013,0.30289802
+chile,2022–2024,age_band,65+,44,19013,0.0023142061
+chile,2022–2024,age_band,unknown,3,19013,0.00015778678
+hot_conce,2019–2021,age_band,0-4,36,294,0.12244898
+hot_conce,2019–2021,age_band,10-14,97,294,0.32993197
+hot_conce,2019–2021,age_band,15-19,43,294,0.1462585
+hot_conce,2019–2021,age_band,20-29,20,294,0.068027211
+hot_conce,2019–2021,age_band,30-44,10,294,0.034013605
+hot_conce,2019–2021,age_band,45-64,2,294,0.0068027211
+hot_conce,2019–2021,age_band,5-9,86,294,0.29251701
+hot_conce,2022–2024,age_band,0-4,139,899,0.15461624
+hot_conce,2022–2024,age_band,10-14,254,899,0.28253615
+hot_conce,2022–2024,age_band,15-19,132,899,0.14682981
+hot_conce,2022–2024,age_band,20-29,85,899,0.094549499
+hot_conce,2022–2024,age_band,30-44,30,899,0.033370412
+hot_conce,2022–2024,age_band,45-64,7,899,0.0077864294
+hot_conce,2022–2024,age_band,5-9,250,899,0.27808676
+hot_conce,2022–2024,age_band,65+,2,899,0.0022246941
+hot_nuble,2019–2021,age_band,0-4,6,64,0.09375
+hot_nuble,2019–2021,age_band,10-14,22,64,0.34375
+hot_nuble,2019–2021,age_band,15-19,5,64,0.078125
+hot_nuble,2019–2021,age_band,20-29,4,64,0.0625
+hot_nuble,2019–2021,age_band,30-44,2,64,0.03125
+hot_nuble,2019–2021,age_band,5-9,25,64,0.390625
+hot_nuble,2022–2024,age_band,0-4,37,251,0.14741036
+hot_nuble,2022–2024,age_band,10-14,76,251,0.30278884
+hot_nuble,2022–2024,age_band,15-19,45,251,0.17928287
+hot_nuble,2022–2024,age_band,20-29,14,251,0.055776892
+hot_nuble,2022–2024,age_band,30-44,4,251,0.015936255
+hot_nuble,2022–2024,age_band,45-64,1,251,0.0039840637
+hot_nuble,2022–2024,age_band,5-9,74,251,0.29482072
+hotspot,2019–2021,age_band,0-4,42,358,0.11731844
+hotspot,2019–2021,age_band,10-14,119,358,0.33240223
+hotspot,2019–2021,age_band,15-19,48,358,0.13407821
+hotspot,2019–2021,age_band,20-29,24,358,0.067039106
+hotspot,2019–2021,age_band,30-44,12,358,0.033519553
+hotspot,2019–2021,age_band,45-64,2,358,0.0055865922
+hotspot,2019–2021,age_band,5-9,111,358,0.31005587
+hotspot,2022–2024,age_band,0-4,176,1150,0.15304348
+hotspot,2022–2024,age_band,10-14,330,1150,0.28695652
+hotspot,2022–2024,age_band,15-19,177,1150,0.15391304
+hotspot,2022–2024,age_band,20-29,99,1150,0.086086957
+hotspot,2022–2024,age_band,30-44,34,1150,0.029565217
+hotspot,2022–2024,age_band,45-64,8,1150,0.0069565217
+hotspot,2022–2024,age_band,5-9,324,1150,0.28173913
+hotspot,2022–2024,age_band,65+,2,1150,0.0017391304
+neighbours,2019–2021,age_band,0-4,137,577,0.23743501
+neighbours,2019–2021,age_band,10-14,119,577,0.20623917
+neighbours,2019–2021,age_band,15-19,82,577,0.14211438
+neighbours,2019–2021,age_band,20-29,52,577,0.090121317
+neighbours,2019–2021,age_band,30-44,21,577,0.036395147
+neighbours,2019–2021,age_band,45-64,7,577,0.012131716
+neighbours,2019–2021,age_band,5-9,156,577,0.27036395
+neighbours,2019–2021,age_band,65+,3,577,0.0051993068
+neighbours,2022–2024,age_band,0-4,393,2164,0.18160813
+neighbours,2022–2024,age_band,10-14,502,2164,0.23197782
+neighbours,2022–2024,age_band,15-19,283,2164,0.13077634
+neighbours,2022–2024,age_band,20-29,167,2164,0.077171904
+neighbours,2022–2024,age_band,30-44,76,2164,0.035120148
+neighbours,2022–2024,age_band,45-64,14,2164,0.0064695009
+neighbours,2022–2024,age_band,5-9,728,2164,0.33641405
+neighbours,2022–2024,age_band,unknown,1,2164,0.00046210721
+rest_chile,2019–2021,age_band,0-4,1049,4503,0.23295581
+rest_chile,2019–2021,age_band,10-14,1108,4503,0.24605818
+rest_chile,2019–2021,age_band,15-19,519,4503,0.1152565
+rest_chile,2019–2021,age_band,20-29,302,4503,0.0670664
+rest_chile,2019–2021,age_band,30-44,161,4503,0.035753942
+rest_chile,2019–2021,age_band,45-64,42,4503,0.0093271153
+rest_chile,2019–2021,age_band,5-9,1308,4503,0.29047302
+rest_chile,2019–2021,age_band,65+,14,4503,0.0031090384
+rest_chile,2022–2024,age_band,0-4,2878,13591,0.21175778
+rest_chile,2022–2024,age_band,10-14,3311,13591,0.2436171
+rest_chile,2022–2024,age_band,15-19,1896,13591,0.13950408
+rest_chile,2022–2024,age_band,20-29,914,13591,0.067250386
+rest_chile,2022–2024,age_band,30-44,400,13591,0.029431241
+rest_chile,2022–2024,age_band,45-64,119,13591,0.0087557943
+rest_chile,2022–2024,age_band,5-9,4033,13591,0.29674049
+rest_chile,2022–2024,age_band,65+,38,13591,0.0027959679
+rest_chile,2022–2024,age_band,unknown,2,13591,0.00014715621
+rest_nuble_biobio,2019–2021,age_band,0-4,201,870,0.23103448
+rest_nuble_biobio,2019–2021,age_band,10-14,240,870,0.27586207
+rest_nuble_biobio,2019–2021,age_band,15-19,89,870,0.10229885
+rest_nuble_biobio,2019–2021,age_band,20-29,69,870,0.079310345
+rest_nuble_biobio,2019–2021,age_band,30-44,16,870,0.018390805
+rest_nuble_biobio,2019–2021,age_band,45-64,2,870,0.0022988506
+rest_nuble_biobio,2019–2021,age_band,5-9,250,870,0.28735632
+rest_nuble_biobio,2019–2021,age_band,65+,3,870,0.0034482759
+rest_nuble_biobio,2022–2024,age_band,0-4,354,2108,0.16793169
+rest_nuble_biobio,2022–2024,age_band,10-14,592,2108,0.28083491
+rest_nuble_biobio,2022–2024,age_band,15-19,303,2108,0.14373814
+rest_nuble_biobio,2022–2024,age_band,20-29,124,2108,0.058823529
+rest_nuble_biobio,2022–2024,age_band,30-44,47,2108,0.022296015
+rest_nuble_biobio,2022–2024,age_band,45-64,10,2108,0.004743833
+rest_nuble_biobio,2022–2024,age_band,5-9,674,2108,0.31973435
+rest_nuble_biobio,2022–2024,age_band,65+,4,2108,0.0018975332
+chile,2019–2021,chapter,I Infectious,201,6308,0.031864299
+chile,2019–2021,chapter,II Neoplasms,166,6308,0.026315789
+chile,2019–2021,chapter,III Blood,94,6308,0.014901712
+chile,2019–2021,chapter,IV Endocrine,153,6308,0.024254914
+chile,2019–2021,chapter,IX Circulatory,71,6308,0.011255549
+chile,2019–2021,chapter,Other or invalid,23,6308,0.0036461636
+chile,2019–2021,chapter,V Mental,1091,6308,0.17295498
+chile,2019–2021,chapter,VI Nervous,602,6308,0.095434369
+chile,2019–2021,chapter,VII Eye,56,6308,0.0088776157
+chile,2019–2021,chapter,VIII Ear,41,6308,0.0064996829
+chile,2019–2021,chapter,X Respiratory,585,6308,0.092739379
+chile,2019–2021,chapter,XI Digestive,943,6308,0.14949271
+chile,2019–2021,chapter,XII Skin,94,6308,0.014901712
+chile,2019–2021,chapter,XIII Musculoskeletal,130,6308,0.020608751
+chile,2019–2021,chapter,XIV Genitourinary,329,6308,0.052155992
+chile,2019–2021,chapter,XIX Injury,709,6308,0.11239696
+chile,2019–2021,chapter,XV Pregnancy,20,6308,0.003170577
+chile,2019–2021,chapter,XVI Perinatal,5,6308,0.00079264426
+chile,2019–2021,chapter,XVII Congenital,231,6308,0.036620165
+chile,2019–2021,chapter,XVIII Symptoms,223,6308,0.035351934
+chile,2019–2021,chapter,XXI Health services,479,6308,0.07593532
+chile,2019–2021,chapter,XXII Special,62,6308,0.0098287888
+chile,2022–2024,chapter,I Infectious,753,19013,0.039604481
+chile,2022–2024,chapter,II Neoplasms,461,19013,0.024246568
+chile,2022–2024,chapter,III Blood,238,19013,0.012517751
+chile,2022–2024,chapter,IV Endocrine,323,19013,0.016988376
+chile,2022–2024,chapter,IX Circulatory,199,19013,0.010466523
+chile,2022–2024,chapter,Other or invalid,2,19013,0.00010519118
+chile,2022–2024,chapter,V Mental,3518,19013,0.18503129
+chile,2022–2024,chapter,VI Nervous,1252,19013,0.065849682
+chile,2022–2024,chapter,VII Eye,192,19013,0.010098354
+chile,2022–2024,chapter,VIII Ear,147,19013,0.0077315521
+chile,2022–2024,chapter,X Respiratory,3089,19013,0.16246779
+chile,2022–2024,chapter,XI Digestive,2134,19013,0.11223899
+chile,2022–2024,chapter,XII Skin,293,19013,0.015410509
+chile,2022–2024,chapter,XIII Musculoskeletal,384,19013,0.020196708
+chile,2022–2024,chapter,XIV Genitourinary,1193,19013,0.062746542
+chile,2022–2024,chapter,XIX Injury,2401,19013,0.12628202
+chile,2022–2024,chapter,XV Pregnancy,135,19013,0.007100405
+chile,2022–2024,chapter,XVI Perinatal,3,19013,0.00015778678
+chile,2022–2024,chapter,XVII Congenital,776,19013,0.04081418
+chile,2022–2024,chapter,XVIII Symptoms,536,19013,0.028191238
+chile,2022–2024,chapter,XXI Health services,921,19013,0.048440541
+chile,2022–2024,chapter,XXII Special,63,19013,0.0033135223
+hot_conce,2019–2021,chapter,I Infectious,8,294,0.027210884
+hot_conce,2019–2021,chapter,II Neoplasms,7,294,0.023809524
+hot_conce,2019–2021,chapter,III Blood,1,294,0.0034013605
+hot_conce,2019–2021,chapter,IV Endocrine,5,294,0.017006803
+hot_conce,2019–2021,chapter,IX Circulatory,2,294,0.0068027211
+hot_conce,2019–2021,chapter,V Mental,51,294,0.17346939
+hot_conce,2019–2021,chapter,VI Nervous,22,294,0.074829932
+hot_conce,2019–2021,chapter,VII Eye,2,294,0.0068027211
+hot_conce,2019–2021,chapter,VIII Ear,4,294,0.013605442
+hot_conce,2019–2021,chapter,X Respiratory,28,294,0.095238095
+hot_conce,2019–2021,chapter,XI Digestive,56,294,0.19047619
+hot_conce,2019–2021,chapter,XII Skin,4,294,0.013605442
+hot_conce,2019–2021,chapter,XIII Musculoskeletal,8,294,0.027210884
+hot_conce,2019–2021,chapter,XIV Genitourinary,16,294,0.054421769
+hot_conce,2019–2021,chapter,XIX Injury,46,294,0.15646259
+hot_conce,2019–2021,chapter,XV Pregnancy,1,294,0.0034013605
+hot_conce,2019–2021,chapter,XVII Congenital,10,294,0.034013605
+hot_conce,2019–2021,chapter,XVIII Symptoms,10,294,0.034013605
+hot_conce,2019–2021,chapter,XXI Health services,12,294,0.040816327
+hot_conce,2019–2021,chapter,XXII Special,1,294,0.0034013605
+hot_conce,2022–2024,chapter,I Infectious,40,899,0.044493882
+hot_conce,2022–2024,chapter,II Neoplasms,29,899,0.032258065
+hot_conce,2022–2024,chapter,III Blood,11,899,0.012235818
+hot_conce,2022–2024,chapter,IV Endocrine,21,899,0.023359288
+hot_conce,2022–2024,chapter,IX Circulatory,7,899,0.0077864294
+hot_conce,2022–2024,chapter,V Mental,175,899,0.19466073
+hot_conce,2022–2024,chapter,VI Nervous,52,899,0.057842047
+hot_conce,2022–2024,chapter,VII Eye,10,899,0.011123471
+hot_conce,2022–2024,chapter,VIII Ear,4,899,0.0044493882
+hot_conce,2022–2024,chapter,X Respiratory,130,899,0.14460512
+hot_conce,2022–2024,chapter,XI Digestive,125,899,0.13904338
+hot_conce,2022–2024,chapter,XII Skin,11,899,0.012235818
+hot_conce,2022–2024,chapter,XIII Musculoskeletal,18,899,0.020022247
+hot_conce,2022–2024,chapter,XIV Genitourinary,33,899,0.036707453
+hot_conce,2022–2024,chapter,XIX Injury,124,899,0.13793103
+hot_conce,2022–2024,chapter,XV Pregnancy,7,899,0.0077864294
+hot_conce,2022–2024,chapter,XVII Congenital,30,899,0.033370412
+hot_conce,2022–2024,chapter,XVIII Symptoms,29,899,0.032258065
+hot_conce,2022–2024,chapter,XXI Health services,40,899,0.044493882
+hot_conce,2022–2024,chapter,XXII Special,3,899,0.0033370412
+hot_nuble,2019–2021,chapter,I Infectious,1,64,0.015625
+hot_nuble,2019–2021,chapter,IV Endocrine,3,64,0.046875
+hot_nuble,2019–2021,chapter,Other or invalid,1,64,0.015625
+hot_nuble,2019–2021,chapter,V Mental,14,64,0.21875
+hot_nuble,2019–2021,chapter,VI Nervous,6,64,0.09375
+hot_nuble,2019–2021,chapter,VII Eye,3,64,0.046875
+hot_nuble,2019–2021,chapter,X Respiratory,6,64,0.09375
+hot_nuble,2019–2021,chapter,XI Digestive,6,64,0.09375
+hot_nuble,2019–2021,chapter,XIII Musculoskeletal,1,64,0.015625
+hot_nuble,2019–2021,chapter,XIV Genitourinary,4,64,0.0625
+hot_nuble,2019–2021,chapter,XIX Injury,12,64,0.1875
+hot_nuble,2019–2021,chapter,XVII Congenital,4,64,0.0625
+hot_nuble,2019–2021,chapter,XVIII Symptoms,1,64,0.015625
+hot_nuble,2019–2021,chapter,XXI Health services,2,64,0.03125
+hot_nuble,2022–2024,chapter,I Infectious,4,251,0.015936255
+hot_nuble,2022–2024,chapter,II Neoplasms,3,251,0.011952191
+hot_nuble,2022–2024,chapter,III Blood,2,251,0.0079681275
+hot_nuble,2022–2024,chapter,IV Endocrine,6,251,0.023904382
+hot_nuble,2022–2024,chapter,IX Circulatory,2,251,0.0079681275
+hot_nuble,2022–2024,chapter,V Mental,73,251,0.29083665
+hot_nuble,2022–2024,chapter,VI Nervous,10,251,0.039840637
+hot_nuble,2022–2024,chapter,VII Eye,5,251,0.019920319
+hot_nuble,2022–2024,chapter,X Respiratory,31,251,0.12350598
+hot_nuble,2022–2024,chapter,XI Digestive,28,251,0.11155378
+hot_nuble,2022–2024,chapter,XII Skin,1,251,0.0039840637
+hot_nuble,2022–2024,chapter,XIII Musculoskeletal,12,251,0.047808765
+hot_nuble,2022–2024,chapter,XIV Genitourinary,21,251,0.083665339
+hot_nuble,2022–2024,chapter,XIX Injury,34,251,0.13545817
+hot_nuble,2022–2024,chapter,XVII Congenital,10,251,0.039840637
+hot_nuble,2022–2024,chapter,XVIII Symptoms,7,251,0.027888446
+hot_nuble,2022–2024,chapter,XXI Health services,2,251,0.0079681275
+hotspot,2019–2021,chapter,I Infectious,9,358,0.025139665
+hotspot,2019–2021,chapter,II Neoplasms,7,358,0.019553073
+hotspot,2019–2021,chapter,III Blood,1,358,0.0027932961
+hotspot,2019–2021,chapter,IV Endocrine,8,358,0.022346369
+hotspot,2019–2021,chapter,IX Circulatory,2,358,0.0055865922
+hotspot,2019–2021,chapter,Other or invalid,1,358,0.0027932961
+hotspot,2019–2021,chapter,V Mental,65,358,0.18156425
+hotspot,2019–2021,chapter,VI Nervous,28,358,0.078212291
+hotspot,2019–2021,chapter,VII Eye,5,358,0.01396648
+hotspot,2019–2021,chapter,VIII Ear,4,358,0.011173184
+hotspot,2019–2021,chapter,X Respiratory,34,358,0.094972067
+hotspot,2019–2021,chapter,XI Digestive,62,358,0.17318436
+hotspot,2019–2021,chapter,XII Skin,4,358,0.011173184
+hotspot,2019–2021,chapter,XIII Musculoskeletal,9,358,0.025139665
+hotspot,2019–2021,chapter,XIV Genitourinary,20,358,0.055865922
+hotspot,2019–2021,chapter,XIX Injury,58,358,0.16201117
+hotspot,2019–2021,chapter,XV Pregnancy,1,358,0.0027932961
+hotspot,2019–2021,chapter,XVII Congenital,14,358,0.039106145
+hotspot,2019–2021,chapter,XVIII Symptoms,11,358,0.030726257
+hotspot,2019–2021,chapter,XXI Health services,14,358,0.039106145
+hotspot,2019–2021,chapter,XXII Special,1,358,0.0027932961
+hotspot,2022–2024,chapter,I Infectious,44,1150,0.03826087
+hotspot,2022–2024,chapter,II Neoplasms,32,1150,0.027826087
+hotspot,2022–2024,chapter,III Blood,13,1150,0.011304348
+hotspot,2022–2024,chapter,IV Endocrine,27,1150,0.023478261
+hotspot,2022–2024,chapter,IX Circulatory,9,1150,0.007826087
+hotspot,2022–2024,chapter,V Mental,248,1150,0.21565217
+hotspot,2022–2024,chapter,VI Nervous,62,1150,0.053913043
+hotspot,2022–2024,chapter,VII Eye,15,1150,0.013043478
+hotspot,2022–2024,chapter,VIII Ear,4,1150,0.0034782609
+hotspot,2022–2024,chapter,X Respiratory,161,1150,0.14
+hotspot,2022–2024,chapter,XI Digestive,153,1150,0.13304348
+hotspot,2022–2024,chapter,XII Skin,12,1150,0.010434783
+hotspot,2022–2024,chapter,XIII Musculoskeletal,30,1150,0.026086957
+hotspot,2022–2024,chapter,XIV Genitourinary,54,1150,0.046956522
+hotspot,2022–2024,chapter,XIX Injury,158,1150,0.1373913
+hotspot,2022–2024,chapter,XV Pregnancy,7,1150,0.0060869565
+hotspot,2022–2024,chapter,XVII Congenital,40,1150,0.034782609
+hotspot,2022–2024,chapter,XVIII Symptoms,36,1150,0.031304348
+hotspot,2022–2024,chapter,XXI Health services,42,1150,0.036521739
+hotspot,2022–2024,chapter,XXII Special,3,1150,0.0026086957
+neighbours,2019–2021,chapter,I Infectious,25,577,0.043327556
+neighbours,2019–2021,chapter,II Neoplasms,7,577,0.012131716
+neighbours,2019–2021,chapter,III Blood,12,577,0.020797227
+neighbours,2019–2021,chapter,IV Endocrine,6,577,0.010398614
+neighbours,2019–2021,chapter,IX Circulatory,6,577,0.010398614
+neighbours,2019–2021,chapter,Other or invalid,3,577,0.0051993068
+neighbours,2019–2021,chapter,V Mental,84,577,0.14558059
+neighbours,2019–2021,chapter,VI Nervous,53,577,0.091854419
+neighbours,2019–2021,chapter,VII Eye,8,577,0.013864818
+neighbours,2019–2021,chapter,VIII Ear,2,577,0.0034662045
+neighbours,2019–2021,chapter,X Respiratory,60,577,0.10398614
+neighbours,2019–2021,chapter,XI Digestive,86,577,0.14904679
+neighbours,2019–2021,chapter,XII Skin,8,577,0.013864818
+neighbours,2019–2021,chapter,XIII Musculoskeletal,10,577,0.017331023
+neighbours,2019–2021,chapter,XIV Genitourinary,28,577,0.048526863
+neighbours,2019–2021,chapter,XIX Injury,73,577,0.12651646
+neighbours,2019–2021,chapter,XV Pregnancy,5,577,0.0086655113
+neighbours,2019–2021,chapter,XVI Perinatal,1,577,0.0017331023
+neighbours,2019–2021,chapter,XVII Congenital,20,577,0.034662045
+neighbours,2019–2021,chapter,XVIII Symptoms,23,577,0.039861352
+neighbours,2019–2021,chapter,XXI Health services,52,577,0.090121317
+neighbours,2019–2021,chapter,XXII Special,5,577,0.0086655113
+neighbours,2022–2024,chapter,I Infectious,47,2164,0.021719039
+neighbours,2022–2024,chapter,II Neoplasms,27,2164,0.012476895
+neighbours,2022–2024,chapter,III Blood,26,2164,0.012014787
+neighbours,2022–2024,chapter,IV Endocrine,41,2164,0.018946396
+neighbours,2022–2024,chapter,IX Circulatory,32,2164,0.014787431
+neighbours,2022–2024,chapter,V Mental,397,2164,0.18345656
+neighbours,2022–2024,chapter,VI Nervous,131,2164,0.060536044
+neighbours,2022–2024,chapter,VII Eye,33,2164,0.015249538
+neighbours,2022–2024,chapter,VIII Ear,10,2164,0.0046210721
+neighbours,2022–2024,chapter,X Respiratory,347,2164,0.1603512
+neighbours,2022–2024,chapter,XI Digestive,210,2164,0.097042514
+neighbours,2022–2024,chapter,XII Skin,17,2164,0.0078558226
+neighbours,2022–2024,chapter,XIII Musculoskeletal,52,2164,0.024029575
+neighbours,2022–2024,chapter,XIV Genitourinary,212,2164,0.097966728
+neighbours,2022–2024,chapter,XIX Injury,265,2164,0.12245841
+neighbours,2022–2024,chapter,XV Pregnancy,20,2164,0.0092421442
+neighbours,2022–2024,chapter,XVII Congenital,85,2164,0.039279113
+neighbours,2022–2024,chapter,XVIII Symptoms,50,2164,0.02310536
+neighbours,2022–2024,chapter,XXI Health services,156,2164,0.072088725
+neighbours,2022–2024,chapter,XXII Special,6,2164,0.0027726433
+rest_chile,2019–2021,chapter,I Infectious,149,4503,0.033089052
+rest_chile,2019–2021,chapter,II Neoplasms,134,4503,0.029757939
+rest_chile,2019–2021,chapter,III Blood,67,4503,0.01487897
+rest_chile,2019–2021,chapter,IV Endocrine,114,4503,0.025316456
+rest_chile,2019–2021,chapter,IX Circulatory,51,4503,0.011325783
+rest_chile,2019–2021,chapter,Other or invalid,13,4503,0.0028869642
+rest_chile,2019–2021,chapter,V Mental,795,4503,0.17654897
+rest_chile,2019–2021,chapter,VI Nervous,446,4503,0.099045081
+rest_chile,2019–2021,chapter,VII Eye,31,4503,0.0068842994
+rest_chile,2019–2021,chapter,VIII Ear,31,4503,0.0068842994
+rest_chile,2019–2021,chapter,X Respiratory,422,4503,0.093715301
+rest_chile,2019–2021,chapter,XI Digestive,640,4503,0.14212747
+rest_chile,2019–2021,chapter,XII Skin,69,4503,0.015323118
+rest_chile,2019–2021,chapter,XIII Musculoskeletal,101,4503,0.022429491
+rest_chile,2019–2021,chapter,XIV Genitourinary,239,4503,0.053075727
+rest_chile,2019–2021,chapter,XIX Injury,472,4503,0.10481901
+rest_chile,2019–2021,chapter,XV Pregnancy,12,4503,0.0026648901
+rest_chile,2019–2021,chapter,XVI Perinatal,3,4503,0.00066622252
+rest_chile,2019–2021,chapter,XVII Congenital,171,4503,0.037974684
+rest_chile,2019–2021,chapter,XVIII Symptoms,160,4503,0.035531868
+rest_chile,2019–2021,chapter,XXI Health services,333,4503,0.0739507
+rest_chile,2019–2021,chapter,XXII Special,50,4503,0.011103709
+rest_chile,2022–2024,chapter,I Infectious,587,13591,0.043190347
+rest_chile,2022–2024,chapter,II Neoplasms,362,13591,0.026635273
+rest_chile,2022–2024,chapter,III Blood,170,13591,0.012508278
+rest_chile,2022–2024,chapter,IV Endocrine,225,13591,0.016555073
+rest_chile,2022–2024,chapter,IX Circulatory,137,13591,0.0100802
+rest_chile,2022–2024,chapter,Other or invalid,2,13591,0.00014715621
+rest_chile,2022–2024,chapter,V Mental,2378,13591,0.17496873
+rest_chile,2022–2024,chapter,VI Nervous,934,13591,0.068721948
+rest_chile,2022–2024,chapter,VII Eye,112,13591,0.0082407476
+rest_chile,2022–2024,chapter,VIII Ear,117,13591,0.0086086381
+rest_chile,2022–2024,chapter,X Respiratory,2262,13591,0.16643367
+rest_chile,2022–2024,chapter,XI Digestive,1523,13591,0.11205945
+rest_chile,2022–2024,chapter,XII Skin,235,13591,0.017290854
+rest_chile,2022–2024,chapter,XIII Musculoskeletal,274,13591,0.0201604
+rest_chile,2022–2024,chapter,XIV Genitourinary,804,13591,0.059156795
+rest_chile,2022–2024,chapter,XIX Injury,1715,13591,0.12618645
+rest_chile,2022–2024,chapter,XV Pregnancy,98,13591,0.0072106541
+rest_chile,2022–2024,chapter,XVI Perinatal,3,13591,0.00022073431
+rest_chile,2022–2024,chapter,XVII Congenital,576,13591,0.042380987
+rest_chile,2022–2024,chapter,XVIII Symptoms,407,13591,0.029946288
+rest_chile,2022–2024,chapter,XXI Health services,625,13591,0.045986314
+rest_chile,2022–2024,chapter,XXII Special,45,13591,0.0033110146
+rest_nuble_biobio,2019–2021,chapter,I Infectious,18,870,0.020689655
+rest_nuble_biobio,2019–2021,chapter,II Neoplasms,18,870,0.020689655
+rest_nuble_biobio,2019–2021,chapter,III Blood,14,870,0.016091954
+rest_nuble_biobio,2019–2021,chapter,IV Endocrine,25,870,0.028735632
+rest_nuble_biobio,2019–2021,chapter,IX Circulatory,12,870,0.013793103
+rest_nuble_biobio,2019–2021,chapter,Other or invalid,6,870,0.0068965517
+rest_nuble_biobio,2019–2021,chapter,V Mental,147,870,0.16896552
+rest_nuble_biobio,2019–2021,chapter,VI Nervous,75,870,0.086206897
+rest_nuble_biobio,2019–2021,chapter,VII Eye,12,870,0.013793103
+rest_nuble_biobio,2019–2021,chapter,VIII Ear,4,870,0.0045977011
+rest_nuble_biobio,2019–2021,chapter,X Respiratory,69,870,0.079310345
+rest_nuble_biobio,2019–2021,chapter,XI Digestive,155,870,0.17816092
+rest_nuble_biobio,2019–2021,chapter,XII Skin,13,870,0.014942529
+rest_nuble_biobio,2019–2021,chapter,XIII Musculoskeletal,10,870,0.011494253
+rest_nuble_biobio,2019–2021,chapter,XIV Genitourinary,42,870,0.048275862
+rest_nuble_biobio,2019–2021,chapter,XIX Injury,106,870,0.12183908
+rest_nuble_biobio,2019–2021,chapter,XV Pregnancy,2,870,0.0022988506
+rest_nuble_biobio,2019–2021,chapter,XVI Perinatal,1,870,0.0011494253
+rest_nuble_biobio,2019–2021,chapter,XVII Congenital,26,870,0.029885057
+rest_nuble_biobio,2019–2021,chapter,XVIII Symptoms,29,870,0.033333333
+rest_nuble_biobio,2019–2021,chapter,XXI Health services,80,870,0.091954023
+rest_nuble_biobio,2019–2021,chapter,XXII Special,6,870,0.0068965517
+rest_nuble_biobio,2022–2024,chapter,I Infectious,75,2108,0.035578748
+rest_nuble_biobio,2022–2024,chapter,II Neoplasms,40,2108,0.018975332
+rest_nuble_biobio,2022–2024,chapter,III Blood,29,2108,0.013757116
+rest_nuble_biobio,2022–2024,chapter,IV Endocrine,30,2108,0.014231499
+rest_nuble_biobio,2022–2024,chapter,IX Circulatory,21,2108,0.0099620493
+rest_nuble_biobio,2022–2024,chapter,V Mental,495,2108,0.23481973
+rest_nuble_biobio,2022–2024,chapter,VI Nervous,125,2108,0.059297913
+rest_nuble_biobio,2022–2024,chapter,VII Eye,32,2108,0.015180266
+rest_nuble_biobio,2022–2024,chapter,VIII Ear,16,2108,0.0075901328
+rest_nuble_biobio,2022–2024,chapter,X Respiratory,319,2108,0.15132827
+rest_nuble_biobio,2022–2024,chapter,XI Digestive,248,2108,0.11764706
+rest_nuble_biobio,2022–2024,chapter,XII Skin,29,2108,0.013757116
+rest_nuble_biobio,2022–2024,chapter,XIII Musculoskeletal,28,2108,0.013282732
+rest_nuble_biobio,2022–2024,chapter,XIV Genitourinary,123,2108,0.058349146
+rest_nuble_biobio,2022–2024,chapter,XIX Injury,263,2108,0.12476281
+rest_nuble_biobio,2022–2024,chapter,XV Pregnancy,10,2108,0.004743833
+rest_nuble_biobio,2022–2024,chapter,XVII Congenital,75,2108,0.035578748
+rest_nuble_biobio,2022–2024,chapter,XVIII Symptoms,43,2108,0.020398482
+rest_nuble_biobio,2022–2024,chapter,XXI Health services,98,2108,0.046489564
+rest_nuble_biobio,2022–2024,chapter,XXII Special,9,2108,0.0042694497
+chile,2019–2021,depth_bin,1,65,6308,0.010304375
+chile,2019–2021,depth_bin,11+,501,6308,0.079422955
+chile,2019–2021,depth_bin,2,895,6308,0.14188332
+chile,2019–2021,depth_bin,3,1232,6308,0.19530755
+chile,2019–2021,depth_bin,4-5,1876,6308,0.29740013
+chile,2019–2021,depth_bin,6-7,1025,6308,0.16249207
+chile,2019–2021,depth_bin,8-10,714,6308,0.1131896
+chile,2022–2024,depth_bin,1,86,19013,0.004523221
+chile,2022–2024,depth_bin,11+,1739,19013,0.091463735
+chile,2022–2024,depth_bin,2,2119,19013,0.11145006
+chile,2022–2024,depth_bin,3,3242,19013,0.17051491
+chile,2022–2024,depth_bin,4-5,5598,19013,0.29443013
+chile,2022–2024,depth_bin,6-7,3665,19013,0.19276285
+chile,2022–2024,depth_bin,8-10,2564,19013,0.1348551
+hot_conce,2019–2021,depth_bin,1,3,294,0.010204082
+hot_conce,2019–2021,depth_bin,11+,17,294,0.057823129
+hot_conce,2019–2021,depth_bin,2,50,294,0.17006803
+hot_conce,2019–2021,depth_bin,3,78,294,0.26530612
+hot_conce,2019–2021,depth_bin,4-5,87,294,0.29591837
+hot_conce,2019–2021,depth_bin,6-7,42,294,0.14285714
+hot_conce,2019–2021,depth_bin,8-10,17,294,0.057823129
+hot_conce,2022–2024,depth_bin,1,3,899,0.0033370412
+hot_conce,2022–2024,depth_bin,11+,63,899,0.070077864
+hot_conce,2022–2024,depth_bin,2,117,899,0.13014461
+hot_conce,2022–2024,depth_bin,3,149,899,0.16573971
+hot_conce,2022–2024,depth_bin,4-5,283,899,0.31479422
+hot_conce,2022–2024,depth_bin,6-7,172,899,0.19132369
+hot_conce,2022–2024,depth_bin,8-10,112,899,0.12458287
+hot_nuble,2019–2021,depth_bin,11+,1,64,0.015625
+hot_nuble,2019–2021,depth_bin,2,8,64,0.125
+hot_nuble,2019–2021,depth_bin,3,20,64,0.3125
+hot_nuble,2019–2021,depth_bin,4-5,22,64,0.34375
+hot_nuble,2019–2021,depth_bin,6-7,9,64,0.140625
+hot_nuble,2019–2021,depth_bin,8-10,4,64,0.0625
+hot_nuble,2022–2024,depth_bin,1,1,251,0.0039840637
+hot_nuble,2022–2024,depth_bin,11+,5,251,0.019920319
+hot_nuble,2022–2024,depth_bin,2,45,251,0.17928287
+hot_nuble,2022–2024,depth_bin,3,51,251,0.20318725
+hot_nuble,2022–2024,depth_bin,4-5,73,251,0.29083665
+hot_nuble,2022–2024,depth_bin,6-7,44,251,0.1752988
+hot_nuble,2022–2024,depth_bin,8-10,32,251,0.12749004
+hotspot,2019–2021,depth_bin,1,3,358,0.0083798883
+hotspot,2019–2021,depth_bin,11+,18,358,0.05027933
+hotspot,2019–2021,depth_bin,2,58,358,0.16201117
+hotspot,2019–2021,depth_bin,3,98,358,0.27374302
+hotspot,2019–2021,depth_bin,4-5,109,358,0.30446927
+hotspot,2019–2021,depth_bin,6-7,51,358,0.1424581
+hotspot,2019–2021,depth_bin,8-10,21,358,0.058659218
+hotspot,2022–2024,depth_bin,1,4,1150,0.0034782609
+hotspot,2022–2024,depth_bin,11+,68,1150,0.059130435
+hotspot,2022–2024,depth_bin,2,162,1150,0.14086957
+hotspot,2022–2024,depth_bin,3,200,1150,0.17391304
+hotspot,2022–2024,depth_bin,4-5,356,1150,0.30956522
+hotspot,2022–2024,depth_bin,6-7,216,1150,0.18782609
+hotspot,2022–2024,depth_bin,8-10,144,1150,0.12521739
+neighbours,2019–2021,depth_bin,1,2,577,0.0034662045
+neighbours,2019–2021,depth_bin,11+,55,577,0.095320624
+neighbours,2019–2021,depth_bin,2,82,577,0.14211438
+neighbours,2019–2021,depth_bin,3,120,577,0.20797227
+neighbours,2019–2021,depth_bin,4-5,153,577,0.26516464
+neighbours,2019–2021,depth_bin,6-7,86,577,0.14904679
+neighbours,2019–2021,depth_bin,8-10,79,577,0.13691508
+neighbours,2022–2024,depth_bin,1,10,2164,0.0046210721
+neighbours,2022–2024,depth_bin,11+,171,2164,0.079020333
+neighbours,2022–2024,depth_bin,2,315,2164,0.14556377
+neighbours,2022–2024,depth_bin,3,443,2164,0.20471349
+neighbours,2022–2024,depth_bin,4-5,646,2164,0.29852126
+neighbours,2022–2024,depth_bin,6-7,345,2164,0.15942699
+neighbours,2022–2024,depth_bin,8-10,234,2164,0.10813309
+rest_chile,2019–2021,depth_bin,1,55,4503,0.01221408
+rest_chile,2019–2021,depth_bin,11+,354,4503,0.078614257
+rest_chile,2019–2021,depth_bin,2,611,4503,0.13568732
+rest_chile,2019–2021,depth_bin,3,838,4503,0.18609816
+rest_chile,2019–2021,depth_bin,4-5,1370,4503,0.30424162
+rest_chile,2019–2021,depth_bin,6-7,745,4503,0.16544526
+rest_chile,2019–2021,depth_bin,8-10,530,4503,0.11769931
+rest_chile,2022–2024,depth_bin,1,66,13591,0.0048561548
+rest_chile,2022–2024,depth_bin,11+,1349,13591,0.099256861
+rest_chile,2022–2024,depth_bin,2,1372,13591,0.10094916
+rest_chile,2022–2024,depth_bin,3,2221,13591,0.16341697
+rest_chile,2022–2024,depth_bin,4-5,3991,13591,0.29365021
+rest_chile,2022–2024,depth_bin,6-7,2668,13591,0.19630638
+rest_chile,2022–2024,depth_bin,8-10,1924,13591,0.14156427
+rest_nuble_biobio,2019–2021,depth_bin,1,5,870,0.0057471264
+rest_nuble_biobio,2019–2021,depth_bin,11+,74,870,0.085057471
+rest_nuble_biobio,2019–2021,depth_bin,2,144,870,0.16551724
+rest_nuble_biobio,2019–2021,depth_bin,3,176,870,0.20229885
+rest_nuble_biobio,2019–2021,depth_bin,4-5,244,870,0.28045977
+rest_nuble_biobio,2019–2021,depth_bin,6-7,143,870,0.16436782
+rest_nuble_biobio,2019–2021,depth_bin,8-10,84,870,0.096551724
+rest_nuble_biobio,2022–2024,depth_bin,1,6,2108,0.0028462998
+rest_nuble_biobio,2022–2024,depth_bin,11+,151,2108,0.071631879
+rest_nuble_biobio,2022–2024,depth_bin,2,270,2108,0.12808349
+rest_nuble_biobio,2022–2024,depth_bin,3,378,2108,0.17931689
+rest_nuble_biobio,2022–2024,depth_bin,4-5,605,2108,0.2870019
+rest_nuble_biobio,2022–2024,depth_bin,6-7,436,2108,0.20683112
+rest_nuble_biobio,2022–2024,depth_bin,8-10,262,2108,0.12428843
+chile,2019–2021,depth_sum,mean,6308,6308,5.3883957
+chile,2022–2024,depth_sum,mean,19013,19013,5.7761532
+hot_conce,2019–2021,depth_sum,mean,294,294,4.6054422
+hot_conce,2022–2024,depth_sum,mean,899,899,5.4738598
+hot_nuble,2019–2021,depth_sum,mean,64,64,4.3125
+hot_nuble,2022–2024,depth_sum,mean,251,251,4.7091633
+hotspot,2019–2021,depth_sum,mean,358,358,4.5530726
+hotspot,2022–2024,depth_sum,mean,1150,1150,5.3069565
+neighbours,2019–2021,depth_sum,mean,577,577,5.7642981
+neighbours,2022–2024,depth_sum,mean,2164,2164,5.2837338
+rest_chile,2019–2021,depth_sum,mean,4503,4503,5.428159
+rest_chile,2022–2024,depth_sum,mean,13591,13591,5.940181
+rest_nuble_biobio,2019–2021,depth_sum,mean,870,870,5.2770115
+rest_nuble_biobio,2022–2024,depth_sum,mean,2108,2108,5.4800759
+chile,2019–2021,insurance,DIPRECA,22,6308,0.0034876347
+chile,2019–2021,insurance,FONASA INSTITUCIONAL - (MAI) A,2268,6308,0.35954344
+chile,2019–2021,insurance,FONASA INSTITUCIONAL - (MAI) B,2148,6308,0.34051997
+chile,2019–2021,insurance,FONASA INSTITUCIONAL - (MAI) C,714,6308,0.1131896
+chile,2019–2021,insurance,FONASA INSTITUCIONAL - (MAI) D,940,6308,0.14901712
+chile,2019–2021,insurance,FONASA LIBRE ELECCIÓN (FMLE_B),15,6308,0.0023779328
+chile,2019–2021,insurance,ISAPRE,128,6308,0.020291693
+chile,2019–2021,insurance,Other,42,6308,0.0066582118
+chile,2019–2021,insurance,PARTICULAR,31,6308,0.0049143944
+chile,2022–2024,insurance,DIPRECA,74,19013,0.0038920738
+chile,2022–2024,insurance,FONASA INSTITUCIONAL - (MAI) A,6464,19013,0.33997791
+chile,2022–2024,insurance,FONASA INSTITUCIONAL - (MAI) B,6651,19013,0.34981329
+chile,2022–2024,insurance,FONASA INSTITUCIONAL - (MAI) C,2372,19013,0.12475675
+chile,2022–2024,insurance,FONASA INSTITUCIONAL - (MAI) D,2986,19013,0.15705044
+chile,2022–2024,insurance,FONASA LIBRE ELECCIÓN (FMLE_B),51,19013,0.0026823752
+chile,2022–2024,insurance,ISAPRE,245,19013,0.01288592
+chile,2022–2024,insurance,Other,111,19013,0.0058381108
+chile,2022–2024,insurance,PARTICULAR,59,19013,0.00310314
+hot_conce,2019–2021,insurance,FONASA INSTITUCIONAL - (MAI) A,90,294,0.30612245
+hot_conce,2019–2021,insurance,FONASA INSTITUCIONAL - (MAI) B,112,294,0.38095238
+hot_conce,2019–2021,insurance,FONASA INSTITUCIONAL - (MAI) C,38,294,0.1292517
+hot_conce,2019–2021,insurance,FONASA INSTITUCIONAL - (MAI) D,49,294,0.16666667
+hot_conce,2019–2021,insurance,ISAPRE,4,294,0.013605442
+hot_conce,2019–2021,insurance,Other,1,294,0.0034013605
+hot_conce,2022–2024,insurance,FONASA INSTITUCIONAL - (MAI) A,251,899,0.27919911
+hot_conce,2022–2024,insurance,FONASA INSTITUCIONAL - (MAI) B,379,899,0.42157953
+hot_conce,2022–2024,insurance,FONASA INSTITUCIONAL - (MAI) C,121,899,0.13459399
+hot_conce,2022–2024,insurance,FONASA INSTITUCIONAL - (MAI) D,139,899,0.15461624
+hot_conce,2022–2024,insurance,ISAPRE,6,899,0.0066740823
+hot_conce,2022–2024,insurance,Other,1,899,0.0011123471
+hot_conce,2022–2024,insurance,PARTICULAR,2,899,0.0022246941
+hot_nuble,2019–2021,insurance,FONASA INSTITUCIONAL - (MAI) A,38,64,0.59375
+hot_nuble,2019–2021,insurance,FONASA INSTITUCIONAL - (MAI) B,16,64,0.25
+hot_nuble,2019–2021,insurance,FONASA INSTITUCIONAL - (MAI) C,4,64,0.0625
+hot_nuble,2019–2021,insurance,FONASA INSTITUCIONAL - (MAI) D,5,64,0.078125
+hot_nuble,2019–2021,insurance,PARTICULAR,1,64,0.015625
+hot_nuble,2022–2024,insurance,FONASA INSTITUCIONAL - (MAI) A,125,251,0.49800797
+hot_nuble,2022–2024,insurance,FONASA INSTITUCIONAL - (MAI) B,85,251,0.33864542
+hot_nuble,2022–2024,insurance,FONASA INSTITUCIONAL - (MAI) C,19,251,0.075697211
+hot_nuble,2022–2024,insurance,FONASA INSTITUCIONAL - (MAI) D,20,251,0.079681275
+hot_nuble,2022–2024,insurance,ISAPRE,2,251,0.0079681275
+hotspot,2019–2021,insurance,FONASA INSTITUCIONAL - (MAI) A,128,358,0.3575419
+hotspot,2019–2021,insurance,FONASA INSTITUCIONAL - (MAI) B,128,358,0.3575419
+hotspot,2019–2021,insurance,FONASA INSTITUCIONAL - (MAI) C,42,358,0.11731844
+hotspot,2019–2021,insurance,FONASA INSTITUCIONAL - (MAI) D,54,358,0.15083799
+hotspot,2019–2021,insurance,ISAPRE,4,358,0.011173184
+hotspot,2019–2021,insurance,Other,1,358,0.0027932961
+hotspot,2019–2021,insurance,PARTICULAR,1,358,0.0027932961
+hotspot,2022–2024,insurance,FONASA INSTITUCIONAL - (MAI) A,376,1150,0.32695652
+hotspot,2022–2024,insurance,FONASA INSTITUCIONAL - (MAI) B,464,1150,0.40347826
+hotspot,2022–2024,insurance,FONASA INSTITUCIONAL - (MAI) C,140,1150,0.12173913
+hotspot,2022–2024,insurance,FONASA INSTITUCIONAL - (MAI) D,159,1150,0.13826087
+hotspot,2022–2024,insurance,ISAPRE,8,1150,0.0069565217
+hotspot,2022–2024,insurance,Other,1,1150,0.00086956522
+hotspot,2022–2024,insurance,PARTICULAR,2,1150,0.0017391304
+neighbours,2019–2021,insurance,DIPRECA,3,577,0.0051993068
+neighbours,2019–2021,insurance,FONASA INSTITUCIONAL - (MAI) A,255,577,0.44194107
+neighbours,2019–2021,insurance,FONASA INSTITUCIONAL - (MAI) B,193,577,0.33448873
+neighbours,2019–2021,insurance,FONASA INSTITUCIONAL - (MAI) C,38,577,0.065857886
+neighbours,2019–2021,insurance,FONASA INSTITUCIONAL - (MAI) D,65,577,0.11265165
+neighbours,2019–2021,insurance,FONASA LIBRE ELECCIÓN (FMLE_B),4,577,0.006932409
+neighbours,2019–2021,insurance,ISAPRE,12,577,0.020797227
+neighbours,2019–2021,insurance,Other,2,577,0.0034662045
+neighbours,2019–2021,insurance,PARTICULAR,5,577,0.0086655113
+neighbours,2022–2024,insurance,DIPRECA,13,2164,0.0060073937
+neighbours,2022–2024,insurance,FONASA INSTITUCIONAL - (MAI) A,837,2164,0.38678373
+neighbours,2022–2024,insurance,FONASA INSTITUCIONAL - (MAI) B,756,2164,0.34935305
+neighbours,2022–2024,insurance,FONASA INSTITUCIONAL - (MAI) C,185,2164,0.085489834
+neighbours,2022–2024,insurance,FONASA INSTITUCIONAL - (MAI) D,271,2164,0.12523105
+neighbours,2022–2024,insurance,FONASA LIBRE ELECCIÓN (FMLE_B),32,2164,0.014787431
+neighbours,2022–2024,insurance,ISAPRE,26,2164,0.012014787
+neighbours,2022–2024,insurance,Other,37,2164,0.017097967
+neighbours,2022–2024,insurance,PARTICULAR,7,2164,0.0032347505
+rest_chile,2019–2021,insurance,DIPRECA,15,4503,0.0033311126
+rest_chile,2019–2021,insurance,FONASA INSTITUCIONAL - (MAI) A,1519,4503,0.33733067
+rest_chile,2019–2021,insurance,FONASA INSTITUCIONAL - (MAI) B,1527,4503,0.33910726
+rest_chile,2019–2021,insurance,FONASA INSTITUCIONAL - (MAI) C,561,4503,0.12458361
+rest_chile,2019–2021,insurance,FONASA INSTITUCIONAL - (MAI) D,719,4503,0.15967133
+rest_chile,2019–2021,insurance,FONASA LIBRE ELECCIÓN (FMLE_B),11,4503,0.0024428159
+rest_chile,2019–2021,insurance,ISAPRE,100,4503,0.022207417
+rest_chile,2019–2021,insurance,Other,30,4503,0.0066622252
+rest_chile,2019–2021,insurance,PARTICULAR,21,4503,0.0046635576
+rest_chile,2022–2024,insurance,DIPRECA,35,13591,0.0025752336
+rest_chile,2022–2024,insurance,FONASA INSTITUCIONAL - (MAI) A,4450,13591,0.32742256
+rest_chile,2022–2024,insurance,FONASA INSTITUCIONAL - (MAI) B,4732,13591,0.34817158
+rest_chile,2022–2024,insurance,FONASA INSTITUCIONAL - (MAI) C,1807,13591,0.13295563
+rest_chile,2022–2024,insurance,FONASA INSTITUCIONAL - (MAI) D,2252,13591,0.16569789
+rest_chile,2022–2024,insurance,FONASA LIBRE ELECCIÓN (FMLE_B),19,13591,0.001397984
+rest_chile,2022–2024,insurance,ISAPRE,185,13591,0.013611949
+rest_chile,2022–2024,insurance,Other,69,13591,0.0050768891
+rest_chile,2022–2024,insurance,PARTICULAR,42,13591,0.0030902803
+rest_nuble_biobio,2019–2021,insurance,DIPRECA,4,870,0.0045977011
+rest_nuble_biobio,2019–2021,insurance,FONASA INSTITUCIONAL - (MAI) A,366,870,0.42068966
+rest_nuble_biobio,2019–2021,insurance,FONASA INSTITUCIONAL - (MAI) B,300,870,0.34482759
+rest_nuble_biobio,2019–2021,insurance,FONASA INSTITUCIONAL - (MAI) C,73,870,0.083908046
+rest_nuble_biobio,2019–2021,insurance,FONASA INSTITUCIONAL - (MAI) D,102,870,0.11724138
+rest_nuble_biobio,2019–2021,insurance,ISAPRE,12,870,0.013793103
+rest_nuble_biobio,2019–2021,insurance,Other,9,870,0.010344828
+rest_nuble_biobio,2019–2021,insurance,PARTICULAR,4,870,0.0045977011
+rest_nuble_biobio,2022–2024,insurance,DIPRECA,26,2108,0.012333966
+rest_nuble_biobio,2022–2024,insurance,FONASA INSTITUCIONAL - (MAI) A,801,2108,0.37998102
+rest_nuble_biobio,2022–2024,insurance,FONASA INSTITUCIONAL - (MAI) B,699,2108,0.33159393
+rest_nuble_biobio,2022–2024,insurance,FONASA INSTITUCIONAL - (MAI) C,240,2108,0.11385199
+rest_nuble_biobio,2022–2024,insurance,FONASA INSTITUCIONAL - (MAI) D,304,2108,0.14421252
+rest_nuble_biobio,2022–2024,insurance,ISAPRE,26,2108,0.012333966
+rest_nuble_biobio,2022–2024,insurance,Other,4,2108,0.0018975332
+rest_nuble_biobio,2022–2024,insurance,PARTICULAR,8,2108,0.0037950664
+chile,2019–2021,los_bin,0,725,6308,0.11493342
+chile,2019–2021,los_bin,1,1002,6308,0.15884591
+chile,2019–2021,los_bin,15-30,465,6308,0.073715916
+chile,2019–2021,los_bin,2-3,1224,6308,0.19403932
+chile,2019–2021,los_bin,31+,382,6308,0.060558022
+chile,2019–2021,los_bin,4-7,1182,6308,0.1873811
+chile,2019–2021,los_bin,8-14,642,6308,0.10177552
+chile,2019–2021,los_bin,not hospitalisation or no dates,686,6308,0.10875079
+chile,2022–2024,los_bin,0,1611,19013,0.0847315
+chile,2022–2024,los_bin,1,3191,19013,0.16783254
+chile,2022–2024,los_bin,15-30,1486,19013,0.07815705
+chile,2022–2024,los_bin,2-3,3978,19013,0.20922527
+chile,2022–2024,los_bin,31+,725,19013,0.038131805
+chile,2022–2024,los_bin,4-7,3814,19013,0.20059959
+chile,2022–2024,los_bin,8-14,2112,19013,0.11108189
+chile,2022–2024,los_bin,not hospitalisation or no dates,2096,19013,0.11024036
+hot_conce,2019–2021,los_bin,0,44,294,0.14965986
+hot_conce,2019–2021,los_bin,1,57,294,0.19387755
+hot_conce,2019–2021,los_bin,15-30,19,294,0.06462585
+hot_conce,2019–2021,los_bin,2-3,60,294,0.20408163
+hot_conce,2019–2021,los_bin,31+,23,294,0.078231293
+hot_conce,2019–2021,los_bin,4-7,34,294,0.11564626
+hot_conce,2019–2021,los_bin,8-14,25,294,0.085034014
+hot_conce,2019–2021,los_bin,not hospitalisation or no dates,32,294,0.10884354
+hot_conce,2022–2024,los_bin,0,99,899,0.11012236
+hot_conce,2022–2024,los_bin,1,160,899,0.17797553
+hot_conce,2022–2024,los_bin,15-30,121,899,0.13459399
+hot_conce,2022–2024,los_bin,2-3,170,899,0.189099
+hot_conce,2022–2024,los_bin,31+,37,899,0.041156841
+hot_conce,2022–2024,los_bin,4-7,155,899,0.17241379
+hot_conce,2022–2024,los_bin,8-14,101,899,0.11234705
+hot_conce,2022–2024,los_bin,not hospitalisation or no dates,56,899,0.062291435
+hot_nuble,2019–2021,los_bin,0,7,64,0.109375
+hot_nuble,2019–2021,los_bin,1,4,64,0.0625
+hot_nuble,2019–2021,los_bin,15-30,6,64,0.09375
+hot_nuble,2019–2021,los_bin,2-3,10,64,0.15625
+hot_nuble,2019–2021,los_bin,31+,4,64,0.0625
+hot_nuble,2019–2021,los_bin,4-7,12,64,0.1875
+hot_nuble,2019–2021,los_bin,8-14,6,64,0.09375
+hot_nuble,2019–2021,los_bin,not hospitalisation or no dates,15,64,0.234375
+hot_nuble,2022–2024,los_bin,0,38,251,0.15139442
+hot_nuble,2022–2024,los_bin,1,26,251,0.10358566
+hot_nuble,2022–2024,los_bin,15-30,19,251,0.075697211
+hot_nuble,2022–2024,los_bin,2-3,44,251,0.1752988
+hot_nuble,2022–2024,los_bin,31+,5,251,0.019920319
+hot_nuble,2022–2024,los_bin,4-7,60,251,0.23904382
+hot_nuble,2022–2024,los_bin,8-14,29,251,0.11553785
+hot_nuble,2022–2024,los_bin,not hospitalisation or no dates,30,251,0.11952191
+hotspot,2019–2021,los_bin,0,51,358,0.1424581
+hotspot,2019–2021,los_bin,1,61,358,0.17039106
+hotspot,2019–2021,los_bin,15-30,25,358,0.069832402
+hotspot,2019–2021,los_bin,2-3,70,358,0.19553073
+hotspot,2019–2021,los_bin,31+,27,358,0.075418994
+hotspot,2019–2021,los_bin,4-7,46,358,0.12849162
+hotspot,2019–2021,los_bin,8-14,31,358,0.086592179
+hotspot,2019–2021,los_bin,not hospitalisation or no dates,47,358,0.13128492
+hotspot,2022–2024,los_bin,0,137,1150,0.11913043
+hotspot,2022–2024,los_bin,1,186,1150,0.16173913
+hotspot,2022–2024,los_bin,15-30,140,1150,0.12173913
+hotspot,2022–2024,los_bin,2-3,214,1150,0.18608696
+hotspot,2022–2024,los_bin,31+,42,1150,0.036521739
+hotspot,2022–2024,los_bin,4-7,215,1150,0.18695652
+hotspot,2022–2024,los_bin,8-14,130,1150,0.11304348
+hotspot,2022–2024,los_bin,not hospitalisation or no dates,86,1150,0.074782609
+neighbours,2019–2021,los_bin,0,67,577,0.11611785
+neighbours,2019–2021,los_bin,1,77,577,0.13344887
+neighbours,2019–2021,los_bin,15-30,59,577,0.10225303
+neighbours,2019–2021,los_bin,2-3,113,577,0.19584055
+neighbours,2019–2021,los_bin,31+,40,577,0.06932409
+neighbours,2019–2021,los_bin,4-7,101,577,0.17504333
+neighbours,2019–2021,los_bin,8-14,73,577,0.12651646
+neighbours,2019–2021,los_bin,not hospitalisation or no dates,47,577,0.081455806
+neighbours,2022–2024,los_bin,0,213,2164,0.098428835
+neighbours,2022–2024,los_bin,1,309,2164,0.14279113
+neighbours,2022–2024,los_bin,15-30,177,2164,0.081792976
+neighbours,2022–2024,los_bin,2-3,355,2164,0.16404806
+neighbours,2022–2024,los_bin,31+,100,2164,0.046210721
+neighbours,2022–2024,los_bin,4-7,407,2164,0.18807763
+neighbours,2022–2024,los_bin,8-14,247,2164,0.11414048
+neighbours,2022–2024,los_bin,not hospitalisation or no dates,356,2164,0.16451017
+rest_chile,2019–2021,los_bin,0,509,4503,0.11303575
+rest_chile,2019–2021,los_bin,1,728,4503,0.16167
+rest_chile,2019–2021,los_bin,15-30,326,4503,0.07239618
+rest_chile,2019–2021,los_bin,2-3,856,4503,0.19009549
+rest_chile,2019–2021,los_bin,31+,248,4503,0.055074395
+rest_chile,2019–2021,los_bin,4-7,864,4503,0.19187209
+rest_chile,2019–2021,los_bin,8-14,458,4503,0.10170997
+rest_chile,2019–2021,los_bin,not hospitalisation or no dates,514,4503,0.11414612
+rest_chile,2022–2024,los_bin,0,1111,13591,0.081745273
+rest_chile,2022–2024,los_bin,1,2332,13591,0.17158414
+rest_chile,2022–2024,los_bin,15-30,988,13591,0.072695166
+rest_chile,2022–2024,los_bin,2-3,2979,13591,0.21918917
+rest_chile,2022–2024,los_bin,31+,514,13591,0.037819145
+rest_chile,2022–2024,los_bin,4-7,2763,13591,0.2032963
+rest_chile,2022–2024,los_bin,8-14,1472,13591,0.10830697
+rest_chile,2022–2024,los_bin,not hospitalisation or no dates,1432,13591,0.10536384
+rest_nuble_biobio,2019–2021,los_bin,0,98,870,0.11264368
+rest_nuble_biobio,2019–2021,los_bin,1,136,870,0.15632184
+rest_nuble_biobio,2019–2021,los_bin,15-30,55,870,0.063218391
+rest_nuble_biobio,2019–2021,los_bin,2-3,185,870,0.21264368
+rest_nuble_biobio,2019–2021,los_bin,31+,67,870,0.077011494
+rest_nuble_biobio,2019–2021,los_bin,4-7,171,870,0.19655172
+rest_nuble_biobio,2019–2021,los_bin,8-14,80,870,0.091954023
+rest_nuble_biobio,2019–2021,los_bin,not hospitalisation or no dates,78,870,0.089655172
+rest_nuble_biobio,2022–2024,los_bin,0,150,2108,0.071157495
+rest_nuble_biobio,2022–2024,los_bin,1,364,2108,0.17267552
+rest_nuble_biobio,2022–2024,los_bin,15-30,181,2108,0.085863378
+rest_nuble_biobio,2022–2024,los_bin,2-3,430,2108,0.20398482
+rest_nuble_biobio,2022–2024,los_bin,31+,69,2108,0.032732448
+rest_nuble_biobio,2022–2024,los_bin,4-7,429,2108,0.20351044
+rest_nuble_biobio,2022–2024,los_bin,8-14,263,2108,0.12476281
+rest_nuble_biobio,2022–2024,los_bin,not hospitalisation or no dates,222,2108,0.10531309
+chile,2019–2021,los_days_sum,mean,5622,5622,11.045713
+chile,2022–2024,los_days_sum,mean,16917,16917,7.7760832
+hot_conce,2019–2021,los_days_sum,mean,262,262,12.118321
+hot_conce,2022–2024,los_days_sum,mean,843,843,7.8920522
+hot_nuble,2019–2021,los_days_sum,mean,49,49,20.285714
+hot_nuble,2022–2024,los_days_sum,mean,221,221,5.9638009
+hotspot,2019–2021,los_days_sum,mean,311,311,13.405145
+hotspot,2022–2024,los_days_sum,mean,1064,1064,7.4915414
+neighbours,2019–2021,los_days_sum,mean,530,530,13.239623
+neighbours,2022–2024,los_days_sum,mean,1808,1808,8.8567478
+rest_chile,2019–2021,los_days_sum,mean,3989,3989,10.054901
+rest_chile,2022–2024,los_days_sum,mean,12159,12159,7.5641089
+rest_nuble_biobio,2019–2021,los_days_sum,mean,792,792,13.641414
+rest_nuble_biobio,2022–2024,los_days_sum,mean,1886,1886,8.2672322
+chile,2019–2021,persons,episodes per person-year,6304,5215,1.2088207
+chile,2019–2021,persons,person-years with more than one episode,650,5215,0.12464046
+chile,2022–2024,persons,episodes per person-year,19007,15632,1.2159033
+chile,2022–2024,persons,person-years with more than one episode,2008,15632,0.12845445
+hot_conce,2019–2021,persons,episodes per person-year,287,254,1.1299213
+hot_conce,2019–2021,persons,person-years with more than one episode,25,254,0.098425197
+hot_conce,2022–2024,persons,episodes per person-year,906,753,1.2031873
+hot_conce,2022–2024,persons,person-years with more than one episode,100,753,0.13280212
+hot_nuble,2019–2021,persons,episodes per person-year,63,56,1.125
+hot_nuble,2019–2021,persons,person-years with more than one episode,6,56,0.10714286
+hot_nuble,2022–2024,persons,episodes per person-year,250,211,1.1848341
+hot_nuble,2022–2024,persons,person-years with more than one episode,27,211,0.12796209
+hotspot,2019–2021,persons,episodes per person-year,350,310,1.1290323
+hotspot,2019–2021,persons,person-years with more than one episode,31,310,0.1
+hotspot,2022–2024,persons,episodes per person-year,1156,964,1.1991701
+hotspot,2022–2024,persons,person-years with more than one episode,127,964,0.13174274
+neighbours,2019–2021,persons,episodes per person-year,576,493,1.168357
+neighbours,2019–2021,persons,person-years with more than one episode,55,493,0.11156187
+neighbours,2022–2024,persons,episodes per person-year,2162,1798,1.2024472
+neighbours,2022–2024,persons,person-years with more than one episode,241,1798,0.13403782
+rest_chile,2019–2021,persons,episodes per person-year,4501,3714,1.2119009
+rest_chile,2019–2021,persons,person-years with more than one episode,461,3714,0.12412493
+rest_chile,2022–2024,persons,episodes per person-year,13590,11112,1.2230022
+rest_chile,2022–2024,persons,person-years with more than one episode,1419,11112,0.12769978
+rest_nuble_biobio,2019–2021,persons,episodes per person-year,877,698,1.256447
+rest_nuble_biobio,2019–2021,persons,person-years with more than one episode,103,698,0.14756447
+rest_nuble_biobio,2022–2024,persons,episodes per person-year,2099,1758,1.1939704
+rest_nuble_biobio,2022–2024,persons,person-years with more than one episode,221,1758,0.12571104
+chile,2019–2021,position,principal,555,6308,0.087983513
+chile,2019–2021,position,principal_and_secondary,15,6308,0.0023779328
+chile,2019–2021,position,secondary_only,5738,6308,0.90963855
+chile,2022–2024,position,principal,1016,19013,0.053437122
+chile,2022–2024,position,principal_and_secondary,30,19013,0.0015778678
+chile,2022–2024,position,secondary_only,17967,19013,0.94498501
+hot_conce,2019–2021,position,principal,18,294,0.06122449
+hot_conce,2019–2021,position,principal_and_secondary,1,294,0.0034013605
+hot_conce,2019–2021,position,secondary_only,275,294,0.93537415
+hot_conce,2022–2024,position,principal,47,899,0.052280311
+hot_conce,2022–2024,position,secondary_only,852,899,0.94771969
+hot_nuble,2019–2021,position,principal,3,64,0.046875
+hot_nuble,2019–2021,position,secondary_only,61,64,0.953125
+hot_nuble,2022–2024,position,principal,13,251,0.051792829
+hot_nuble,2022–2024,position,principal_and_secondary,1,251,0.0039840637
+hot_nuble,2022–2024,position,secondary_only,237,251,0.94422311
+hotspot,2019–2021,position,principal,21,358,0.058659218
+hotspot,2019–2021,position,principal_and_secondary,1,358,0.0027932961
+hotspot,2019–2021,position,secondary_only,336,358,0.93854749
+hotspot,2022–2024,position,principal,60,1150,0.052173913
+hotspot,2022–2024,position,principal_and_secondary,1,1150,0.00086956522
+hotspot,2022–2024,position,secondary_only,1089,1150,0.94695652
+neighbours,2019–2021,position,principal,35,577,0.060658579
+neighbours,2019–2021,position,principal_and_secondary,2,577,0.0034662045
+neighbours,2019–2021,position,secondary_only,540,577,0.93587522
+neighbours,2022–2024,position,principal,102,2164,0.047134935
+neighbours,2022–2024,position,principal_and_secondary,4,2164,0.0018484288
+neighbours,2022–2024,position,secondary_only,2058,2164,0.95101664
+rest_chile,2019–2021,position,principal,429,4503,0.09526982
+rest_chile,2019–2021,position,principal_and_secondary,11,4503,0.0024428159
+rest_chile,2019–2021,position,secondary_only,4063,4503,0.90228736
+rest_chile,2022–2024,position,principal,739,13591,0.054374218
+rest_chile,2022–2024,position,principal_and_secondary,19,13591,0.001397984
+rest_chile,2022–2024,position,secondary_only,12833,13591,0.9442278
+rest_nuble_biobio,2019–2021,position,principal,70,870,0.08045977
+rest_nuble_biobio,2019–2021,position,principal_and_secondary,1,870,0.0011494253
+rest_nuble_biobio,2019–2021,position,secondary_only,799,870,0.9183908
+rest_nuble_biobio,2022–2024,position,principal,115,2108,0.05455408
+rest_nuble_biobio,2022–2024,position,principal_and_secondary,6,2108,0.0028462998
+rest_nuble_biobio,2022–2024,position,secondary_only,1987,2108,0.94259962
+chile,2019–2021,principal_code3,A09,81,6308,0.012840837
+chile,2019–2021,principal_code3,F32,83,6308,0.013157895
+chile,2019–2021,principal_code3,F84 principal,570,6308,0.090361446
+chile,2019–2021,principal_code3,G40,431,6308,0.068325935
+chile,2019–2021,principal_code3,J12,77,6308,0.012206722
+chile,2019–2021,principal_code3,J20,67,6308,0.010621433
+chile,2019–2021,principal_code3,J35,143,6308,0.022669626
+chile,2019–2021,principal_code3,J46,44,6308,0.0069752695
+chile,2019–2021,principal_code3,K02,246,6308,0.038998098
+chile,2019–2021,principal_code3,K35,262,6308,0.041534559
+chile,2019–2021,principal_code3,N47,154,6308,0.024413443
+chile,2019–2021,principal_code3,Other,3778,6308,0.598922
+chile,2019–2021,principal_code3,Q53,57,6308,0.0090361446
+chile,2019–2021,principal_code3,T43,78,6308,0.01236525
+chile,2019–2021,principal_code3,Z51,237,6308,0.037571338
+chile,2022–2024,principal_code3,A09,259,19013,0.013622258
+chile,2022–2024,principal_code3,F32,705,19013,0.037079893
+chile,2022–2024,principal_code3,F84 principal,1046,19013,0.05501499
+chile,2022–2024,principal_code3,G40,862,19013,0.045337401
+chile,2022–2024,principal_code3,J12,690,19013,0.036290959
+chile,2022–2024,principal_code3,J20,311,19013,0.016357229
+chile,2022–2024,principal_code3,J35,563,19013,0.029611319
+chile,2022–2024,principal_code3,J46,428,19013,0.022510914
+chile,2022–2024,principal_code3,K02,283,19013,0.014884553
+chile,2022–2024,principal_code3,K35,699,19013,0.036764319
+chile,2022–2024,principal_code3,N47,739,19013,0.038868143
+chile,2022–2024,principal_code3,Other,11330,19013,0.59590806
+chile,2022–2024,principal_code3,Q53,277,19013,0.014568979
+chile,2022–2024,principal_code3,T43,351,19013,0.018461053
+chile,2022–2024,principal_code3,Z51,470,19013,0.024719928
+hot_conce,2019–2021,principal_code3,A09,2,294,0.0068027211
+hot_conce,2019–2021,principal_code3,F32,2,294,0.0068027211
+hot_conce,2019–2021,principal_code3,F84 principal,19,294,0.06462585
+hot_conce,2019–2021,principal_code3,G40,18,294,0.06122449
+hot_conce,2019–2021,principal_code3,J12,2,294,0.0068027211
+hot_conce,2019–2021,principal_code3,J20,2,294,0.0068027211
+hot_conce,2019–2021,principal_code3,J35,11,294,0.037414966
+hot_conce,2019–2021,principal_code3,J46,3,294,0.010204082
+hot_conce,2019–2021,principal_code3,K02,27,294,0.091836735
+hot_conce,2019–2021,principal_code3,K35,14,294,0.047619048
+hot_conce,2019–2021,principal_code3,N47,5,294,0.017006803
+hot_conce,2019–2021,principal_code3,Other,171,294,0.58163265
+hot_conce,2019–2021,principal_code3,T43,9,294,0.030612245
+hot_conce,2019–2021,principal_code3,Z51,9,294,0.030612245
+hot_conce,2022–2024,principal_code3,A09,16,899,0.017797553
+hot_conce,2022–2024,principal_code3,F32,33,899,0.036707453
+hot_conce,2022–2024,principal_code3,F84 principal,47,899,0.052280311
+hot_conce,2022–2024,principal_code3,G40,34,899,0.0378198
+hot_conce,2022–2024,principal_code3,J12,20,899,0.022246941
+hot_conce,2022–2024,principal_code3,J20,9,899,0.010011123
+hot_conce,2022–2024,principal_code3,J35,19,899,0.021134594
+hot_conce,2022–2024,principal_code3,J46,12,899,0.013348165
+hot_conce,2022–2024,principal_code3,K02,38,899,0.042269188
+hot_conce,2022–2024,principal_code3,K35,30,899,0.033370412
+hot_conce,2022–2024,principal_code3,N47,11,899,0.012235818
+hot_conce,2022–2024,principal_code3,Other,576,899,0.6407119
+hot_conce,2022–2024,principal_code3,Q53,15,899,0.016685206
+hot_conce,2022–2024,principal_code3,T43,14,899,0.015572859
+hot_conce,2022–2024,principal_code3,Z51,25,899,0.027808676
+hot_nuble,2019–2021,principal_code3,A09,1,64,0.015625
+hot_nuble,2019–2021,principal_code3,F32,3,64,0.046875
+hot_nuble,2019–2021,principal_code3,F84 principal,3,64,0.046875
+hot_nuble,2019–2021,principal_code3,G40,2,64,0.03125
+hot_nuble,2019–2021,principal_code3,J35,6,64,0.09375
+hot_nuble,2019–2021,principal_code3,K02,2,64,0.03125
+hot_nuble,2019–2021,principal_code3,K35,1,64,0.015625
+hot_nuble,2019–2021,principal_code3,N47,2,64,0.03125
+hot_nuble,2019–2021,principal_code3,Other,41,64,0.640625
+hot_nuble,2019–2021,principal_code3,Q53,2,64,0.03125
+hot_nuble,2019–2021,principal_code3,T43,1,64,0.015625
+hot_nuble,2022–2024,principal_code3,A09,1,251,0.0039840637
+hot_nuble,2022–2024,principal_code3,F32,13,251,0.051792829
+hot_nuble,2022–2024,principal_code3,F84 principal,14,251,0.055776892
+hot_nuble,2022–2024,principal_code3,G40,8,251,0.03187251
+hot_nuble,2022–2024,principal_code3,J12,7,251,0.027888446
+hot_nuble,2022–2024,principal_code3,J20,6,251,0.023904382
+hot_nuble,2022–2024,principal_code3,J35,4,251,0.015936255
+hot_nuble,2022–2024,principal_code3,K02,18,251,0.071713147
+hot_nuble,2022–2024,principal_code3,K35,4,251,0.015936255
+hot_nuble,2022–2024,principal_code3,N47,17,251,0.067729084
+hot_nuble,2022–2024,principal_code3,Other,151,251,0.60159363
+hot_nuble,2022–2024,principal_code3,Q53,2,251,0.0079681275
+hot_nuble,2022–2024,principal_code3,T43,5,251,0.019920319
+hot_nuble,2022–2024,principal_code3,Z51,1,251,0.0039840637
+hotspot,2019–2021,principal_code3,A09,3,358,0.0083798883
+hotspot,2019–2021,principal_code3,F32,5,358,0.01396648
+hotspot,2019–2021,principal_code3,F84 principal,22,358,0.061452514
+hotspot,2019–2021,principal_code3,G40,20,358,0.055865922
+hotspot,2019–2021,principal_code3,J12,2,358,0.0055865922
+hotspot,2019–2021,principal_code3,J20,2,358,0.0055865922
+hotspot,2019–2021,principal_code3,J35,17,358,0.047486034
+hotspot,2019–2021,principal_code3,J46,3,358,0.0083798883
+hotspot,2019–2021,principal_code3,K02,29,358,0.081005587
+hotspot,2019–2021,principal_code3,K35,15,358,0.041899441
+hotspot,2019–2021,principal_code3,N47,7,358,0.019553073
+hotspot,2019–2021,principal_code3,Other,212,358,0.59217877
+hotspot,2019–2021,principal_code3,Q53,2,358,0.0055865922
+hotspot,2019–2021,principal_code3,T43,10,358,0.027932961
+hotspot,2019–2021,principal_code3,Z51,9,358,0.025139665
+hotspot,2022–2024,principal_code3,A09,17,1150,0.014782609
+hotspot,2022–2024,principal_code3,F32,46,1150,0.04
+hotspot,2022–2024,principal_code3,F84 principal,61,1150,0.053043478
+hotspot,2022–2024,principal_code3,G40,42,1150,0.036521739
+hotspot,2022–2024,principal_code3,J12,27,1150,0.023478261
+hotspot,2022–2024,principal_code3,J20,15,1150,0.013043478
+hotspot,2022–2024,principal_code3,J35,23,1150,0.02
+hotspot,2022–2024,principal_code3,J46,12,1150,0.010434783
+hotspot,2022–2024,principal_code3,K02,56,1150,0.048695652
+hotspot,2022–2024,principal_code3,K35,34,1150,0.029565217
+hotspot,2022–2024,principal_code3,N47,28,1150,0.024347826
+hotspot,2022–2024,principal_code3,Other,727,1150,0.63217391
+hotspot,2022–2024,principal_code3,Q53,17,1150,0.014782609
+hotspot,2022–2024,principal_code3,T43,19,1150,0.016521739
+hotspot,2022–2024,principal_code3,Z51,26,1150,0.022608696
+neighbours,2019–2021,principal_code3,A09,12,577,0.020797227
+neighbours,2019–2021,principal_code3,F32,8,577,0.013864818
+neighbours,2019–2021,principal_code3,F84 principal,37,577,0.064124783
+neighbours,2019–2021,principal_code3,G40,38,577,0.065857886
+neighbours,2019–2021,principal_code3,J12,12,577,0.020797227
+neighbours,2019–2021,principal_code3,J20,4,577,0.006932409
+neighbours,2019–2021,principal_code3,J35,19,577,0.032928943
+neighbours,2019–2021,principal_code3,J46,6,577,0.010398614
+neighbours,2019–2021,principal_code3,K02,5,577,0.0086655113
+neighbours,2019–2021,principal_code3,K35,30,577,0.051993068
+neighbours,2019–2021,principal_code3,N47,17,577,0.029462738
+neighbours,2019–2021,principal_code3,Other,356,577,0.6169844
+neighbours,2019–2021,principal_code3,Q53,7,577,0.012131716
+neighbours,2019–2021,principal_code3,T43,10,577,0.017331023
+neighbours,2019–2021,principal_code3,Z51,16,577,0.027729636
+neighbours,2022–2024,principal_code3,A09,15,2164,0.0069316081
+neighbours,2022–2024,principal_code3,F32,84,2164,0.038817006
+neighbours,2022–2024,principal_code3,F84 principal,106,2164,0.048983364
+neighbours,2022–2024,principal_code3,G40,95,2164,0.043900185
+neighbours,2022–2024,principal_code3,J12,78,2164,0.036044362
+neighbours,2022–2024,principal_code3,J20,21,2164,0.0097042514
+neighbours,2022–2024,principal_code3,J35,123,2164,0.056839187
+neighbours,2022–2024,principal_code3,J46,26,2164,0.012014787
+neighbours,2022–2024,principal_code3,K02,7,2164,0.0032347505
+neighbours,2022–2024,principal_code3,K35,72,2164,0.033271719
+neighbours,2022–2024,principal_code3,N47,175,2164,0.080868762
+neighbours,2022–2024,principal_code3,Other,1221,2164,0.5642329
+neighbours,2022–2024,principal_code3,Q53,37,2164,0.017097967
+neighbours,2022–2024,principal_code3,T43,32,2164,0.014787431
+neighbours,2022–2024,principal_code3,Z51,72,2164,0.033271719
+rest_chile,2019–2021,principal_code3,A09,60,4503,0.01332445
+rest_chile,2019–2021,principal_code3,F32,62,4503,0.013768599
+rest_chile,2019–2021,principal_code3,F84 principal,440,4503,0.097712636
+rest_chile,2019–2021,principal_code3,G40,318,4503,0.070619587
+rest_chile,2019–2021,principal_code3,J12,57,4503,0.012658228
+rest_chile,2019–2021,principal_code3,J20,54,4503,0.011992005
+rest_chile,2019–2021,principal_code3,J35,94,4503,0.020874972
+rest_chile,2019–2021,principal_code3,J46,34,4503,0.0075505219
+rest_chile,2019–2021,principal_code3,K02,163,4503,0.03619809
+rest_chile,2019–2021,principal_code3,K35,183,4503,0.040639574
+rest_chile,2019–2021,principal_code3,N47,110,4503,0.024428159
+rest_chile,2019–2021,principal_code3,Other,2663,4503,0.59138352
+rest_chile,2019–2021,principal_code3,Q53,41,4503,0.0091050411
+rest_chile,2019–2021,principal_code3,T43,49,4503,0.010881634
+rest_chile,2019–2021,principal_code3,Z51,175,4503,0.03886298
+rest_chile,2022–2024,principal_code3,A09,200,13591,0.014715621
+rest_chile,2022–2024,principal_code3,F32,489,13591,0.035979692
+rest_chile,2022–2024,principal_code3,F84 principal,758,13591,0.055772202
+rest_chile,2022–2024,principal_code3,G40,654,13591,0.048120079
+rest_chile,2022–2024,principal_code3,J12,519,13591,0.038187036
+rest_chile,2022–2024,principal_code3,J20,242,13591,0.017805901
+rest_chile,2022–2024,principal_code3,J35,348,13591,0.02560518
+rest_chile,2022–2024,principal_code3,J46,359,13591,0.026414539
+rest_chile,2022–2024,principal_code3,K02,173,13591,0.012729012
+rest_chile,2022–2024,principal_code3,K35,522,13591,0.03840777
+rest_chile,2022–2024,principal_code3,N47,460,13591,0.033845927
+rest_chile,2022–2024,principal_code3,Other,8077,13591,0.59429034
+rest_chile,2022–2024,principal_code3,Q53,195,13591,0.01434773
+rest_chile,2022–2024,principal_code3,T43,251,13591,0.018468104
+rest_chile,2022–2024,principal_code3,Z51,344,13591,0.025310867
+rest_nuble_biobio,2019–2021,principal_code3,A09,6,870,0.0068965517
+rest_nuble_biobio,2019–2021,principal_code3,F32,8,870,0.0091954023
+rest_nuble_biobio,2019–2021,principal_code3,F84 principal,71,870,0.081609195
+rest_nuble_biobio,2019–2021,principal_code3,G40,55,870,0.063218391
+rest_nuble_biobio,2019–2021,principal_code3,J12,6,870,0.0068965517
+rest_nuble_biobio,2019–2021,principal_code3,J20,7,870,0.008045977
+rest_nuble_biobio,2019–2021,principal_code3,J35,13,870,0.014942529
+rest_nuble_biobio,2019–2021,principal_code3,J46,1,870,0.0011494253
+rest_nuble_biobio,2019–2021,principal_code3,K02,49,870,0.056321839
+rest_nuble_biobio,2019–2021,principal_code3,K35,34,870,0.03908046
+rest_nuble_biobio,2019–2021,principal_code3,N47,20,870,0.022988506
+rest_nuble_biobio,2019–2021,principal_code3,Other,547,870,0.62873563
+rest_nuble_biobio,2019–2021,principal_code3,Q53,7,870,0.008045977
+rest_nuble_biobio,2019–2021,principal_code3,T43,9,870,0.010344828
+rest_nuble_biobio,2019–2021,principal_code3,Z51,37,870,0.042528736
+rest_nuble_biobio,2022–2024,principal_code3,A09,27,2108,0.012808349
+rest_nuble_biobio,2022–2024,principal_code3,F32,86,2108,0.040796964
+rest_nuble_biobio,2022–2024,principal_code3,F84 principal,121,2108,0.05740038
+rest_nuble_biobio,2022–2024,principal_code3,G40,71,2108,0.033681214
+rest_nuble_biobio,2022–2024,principal_code3,J12,66,2108,0.031309298
+rest_nuble_biobio,2022–2024,principal_code3,J20,33,2108,0.015654649
+rest_nuble_biobio,2022–2024,principal_code3,J35,69,2108,0.032732448
+rest_nuble_biobio,2022–2024,principal_code3,J46,31,2108,0.014705882
+rest_nuble_biobio,2022–2024,principal_code3,K02,47,2108,0.022296015
+rest_nuble_biobio,2022–2024,principal_code3,K35,71,2108,0.033681214
+rest_nuble_biobio,2022–2024,principal_code3,N47,76,2108,0.036053131
+rest_nuble_biobio,2022–2024,principal_code3,Other,1305,2108,0.61907021
+rest_nuble_biobio,2022–2024,principal_code3,Q53,28,2108,0.013282732
+rest_nuble_biobio,2022–2024,principal_code3,T43,49,2108,0.023244782
+rest_nuble_biobio,2022–2024,principal_code3,Z51,28,2108,0.013282732
+chile,2019–2021,provenance,APS CONSULTORIO (CESFAM),103,6308,0.016328472
+chile,2019–2021,provenance,"APS URGENCIA (SAPU, SUR, SUC)",231,6308,0.036620165
+chile,2019–2021,provenance,"CENTRO ESPECIALIDADES (CDT, CRS, CONSULTORIO ADOS. ESP)",2148,6308,0.34051997
+chile,2019–2021,provenance,CIRUGÍA MAYOR AMBULATORIA (CMA),111,6308,0.017596703
+chile,2019–2021,provenance,"OTRAS INSTITUCIONES SALUD (CLÍNICAS PRIVADAS, DE REHABILITAC",120,6308,0.019023462
+chile,2019–2021,provenance,OTROS HOSPITALES DE LA RED,477,6308,0.075618263
+chile,2019–2021,provenance,OTROS HOSPITALES RED NACIONAL,182,6308,0.028852251
+chile,2019–2021,provenance,Other,141,6308,0.022352568
+chile,2019–2021,provenance,SERVICIO EMERGENCIA (DOMICILIO),2795,6308,0.44308814
+chile,2022–2024,provenance,APS CONSULTORIO (CESFAM),271,19013,0.014253406
+chile,2022–2024,provenance,"APS URGENCIA (SAPU, SUR, SUC)",901,19013,0.047388629
+chile,2022–2024,provenance,"CENTRO ESPECIALIDADES (CDT, CRS, CONSULTORIO ADOS. ESP)",5363,19013,0.28207016
+chile,2022–2024,provenance,CIRUGÍA MAYOR AMBULATORIA (CMA),422,19013,0.02219534
+chile,2022–2024,provenance,"OTRAS INSTITUCIONES SALUD (CLÍNICAS PRIVADAS, DE REHABILITAC",252,19013,0.013254089
+chile,2022–2024,provenance,OTROS HOSPITALES DE LA RED,1383,19013,0.072739704
+chile,2022–2024,provenance,OTROS HOSPITALES RED NACIONAL,325,19013,0.017093568
+chile,2022–2024,provenance,Other,689,19013,0.036238363
+chile,2022–2024,provenance,SERVICIO EMERGENCIA (DOMICILIO),9407,19013,0.49476674
+hot_conce,2019–2021,provenance,APS CONSULTORIO (CESFAM),4,294,0.013605442
+hot_conce,2019–2021,provenance,"APS URGENCIA (SAPU, SUR, SUC)",12,294,0.040816327
+hot_conce,2019–2021,provenance,"CENTRO ESPECIALIDADES (CDT, CRS, CONSULTORIO ADOS. ESP)",103,294,0.35034014
+hot_conce,2019–2021,provenance,"OTRAS INSTITUCIONES SALUD (CLÍNICAS PRIVADAS, DE REHABILITAC",8,294,0.027210884
+hot_conce,2019–2021,provenance,OTROS HOSPITALES DE LA RED,10,294,0.034013605
+hot_conce,2019–2021,provenance,OTROS HOSPITALES RED NACIONAL,6,294,0.020408163
+hot_conce,2019–2021,provenance,Other,4,294,0.013605442
+hot_conce,2019–2021,provenance,SERVICIO EMERGENCIA (DOMICILIO),147,294,0.5
+hot_conce,2022–2024,provenance,APS CONSULTORIO (CESFAM),16,899,0.017797553
+hot_conce,2022–2024,provenance,"APS URGENCIA (SAPU, SUR, SUC)",51,899,0.0567297
+hot_conce,2022–2024,provenance,"CENTRO ESPECIALIDADES (CDT, CRS, CONSULTORIO ADOS. ESP)",220,899,0.24471635
+hot_conce,2022–2024,provenance,CIRUGÍA MAYOR AMBULATORIA (CMA),5,899,0.0055617353
+hot_conce,2022–2024,provenance,"OTRAS INSTITUCIONES SALUD (CLÍNICAS PRIVADAS, DE REHABILITAC",13,899,0.014460512
+hot_conce,2022–2024,provenance,OTROS HOSPITALES DE LA RED,30,899,0.033370412
+hot_conce,2022–2024,provenance,OTROS HOSPITALES RED NACIONAL,12,899,0.013348165
+hot_conce,2022–2024,provenance,Other,35,899,0.038932147
+hot_conce,2022–2024,provenance,SERVICIO EMERGENCIA (DOMICILIO),517,899,0.57508343
+hot_nuble,2019–2021,provenance,APS CONSULTORIO (CESFAM),5,64,0.078125
+hot_nuble,2019–2021,provenance,"CENTRO ESPECIALIDADES (CDT, CRS, CONSULTORIO ADOS. ESP)",23,64,0.359375
+hot_nuble,2019–2021,provenance,CIRUGÍA MAYOR AMBULATORIA (CMA),3,64,0.046875
+hot_nuble,2019–2021,provenance,OTROS HOSPITALES DE LA RED,7,64,0.109375
+hot_nuble,2019–2021,provenance,OTROS HOSPITALES RED NACIONAL,2,64,0.03125
+hot_nuble,2019–2021,provenance,Other,2,64,0.03125
+hot_nuble,2019–2021,provenance,SERVICIO EMERGENCIA (DOMICILIO),22,64,0.34375
+hot_nuble,2022–2024,provenance,APS CONSULTORIO (CESFAM),19,251,0.075697211
+hot_nuble,2022–2024,provenance,"APS URGENCIA (SAPU, SUR, SUC)",2,251,0.0079681275
+hot_nuble,2022–2024,provenance,"CENTRO ESPECIALIDADES (CDT, CRS, CONSULTORIO ADOS. ESP)",70,251,0.27888446
+hot_nuble,2022–2024,provenance,CIRUGÍA MAYOR AMBULATORIA (CMA),2,251,0.0079681275
+hot_nuble,2022–2024,provenance,OTROS HOSPITALES DE LA RED,25,251,0.099601594
+hot_nuble,2022–2024,provenance,OTROS HOSPITALES RED NACIONAL,3,251,0.011952191
+hot_nuble,2022–2024,provenance,Other,7,251,0.027888446
+hot_nuble,2022–2024,provenance,SERVICIO EMERGENCIA (DOMICILIO),123,251,0.49003984
+hotspot,2019–2021,provenance,APS CONSULTORIO (CESFAM),9,358,0.025139665
+hotspot,2019–2021,provenance,"APS URGENCIA (SAPU, SUR, SUC)",12,358,0.033519553
+hotspot,2019–2021,provenance,"CENTRO ESPECIALIDADES (CDT, CRS, CONSULTORIO ADOS. ESP)",126,358,0.35195531
+hotspot,2019–2021,provenance,CIRUGÍA MAYOR AMBULATORIA (CMA),3,358,0.0083798883
+hotspot,2019–2021,provenance,"OTRAS INSTITUCIONES SALUD (CLÍNICAS PRIVADAS, DE REHABILITAC",8,358,0.022346369
+hotspot,2019–2021,provenance,OTROS HOSPITALES DE LA RED,17,358,0.047486034
+hotspot,2019–2021,provenance,OTROS HOSPITALES RED NACIONAL,8,358,0.022346369
+hotspot,2019–2021,provenance,Other,6,358,0.016759777
+hotspot,2019–2021,provenance,SERVICIO EMERGENCIA (DOMICILIO),169,358,0.47206704
+hotspot,2022–2024,provenance,APS CONSULTORIO (CESFAM),35,1150,0.030434783
+hotspot,2022–2024,provenance,"APS URGENCIA (SAPU, SUR, SUC)",53,1150,0.046086957
+hotspot,2022–2024,provenance,"CENTRO ESPECIALIDADES (CDT, CRS, CONSULTORIO ADOS. ESP)",290,1150,0.25217391
+hotspot,2022–2024,provenance,CIRUGÍA MAYOR AMBULATORIA (CMA),7,1150,0.0060869565
+hotspot,2022–2024,provenance,"OTRAS INSTITUCIONES SALUD (CLÍNICAS PRIVADAS, DE REHABILITAC",13,1150,0.011304348
+hotspot,2022–2024,provenance,OTROS HOSPITALES DE LA RED,55,1150,0.047826087
+hotspot,2022–2024,provenance,OTROS HOSPITALES RED NACIONAL,15,1150,0.013043478
+hotspot,2022–2024,provenance,Other,42,1150,0.036521739
+hotspot,2022–2024,provenance,SERVICIO EMERGENCIA (DOMICILIO),640,1150,0.55652174
+neighbours,2019–2021,provenance,APS CONSULTORIO (CESFAM),11,577,0.019064125
+neighbours,2019–2021,provenance,"APS URGENCIA (SAPU, SUR, SUC)",32,577,0.055459272
+neighbours,2019–2021,provenance,"CENTRO ESPECIALIDADES (CDT, CRS, CONSULTORIO ADOS. ESP)",188,577,0.32582322
+neighbours,2019–2021,provenance,CIRUGÍA MAYOR AMBULATORIA (CMA),2,577,0.0034662045
+neighbours,2019–2021,provenance,"OTRAS INSTITUCIONES SALUD (CLÍNICAS PRIVADAS, DE REHABILITAC",6,577,0.010398614
+neighbours,2019–2021,provenance,OTROS HOSPITALES DE LA RED,85,577,0.14731369
+neighbours,2019–2021,provenance,OTROS HOSPITALES RED NACIONAL,19,577,0.032928943
+neighbours,2019–2021,provenance,Other,22,577,0.03812825
+neighbours,2019–2021,provenance,SERVICIO EMERGENCIA (DOMICILIO),212,577,0.36741768
+neighbours,2022–2024,provenance,APS CONSULTORIO (CESFAM),28,2164,0.012939002
+neighbours,2022–2024,provenance,"APS URGENCIA (SAPU, SUR, SUC)",115,2164,0.053142329
+neighbours,2022–2024,provenance,"CENTRO ESPECIALIDADES (CDT, CRS, CONSULTORIO ADOS. ESP)",815,2164,0.37661738
+neighbours,2022–2024,provenance,CIRUGÍA MAYOR AMBULATORIA (CMA),11,2164,0.0050831793
+neighbours,2022–2024,provenance,"OTRAS INSTITUCIONES SALUD (CLÍNICAS PRIVADAS, DE REHABILITAC",24,2164,0.011090573
+neighbours,2022–2024,provenance,OTROS HOSPITALES DE LA RED,231,2164,0.10674677
+neighbours,2022–2024,provenance,OTROS HOSPITALES RED NACIONAL,51,2164,0.023567468
+neighbours,2022–2024,provenance,Other,136,2164,0.06284658
+neighbours,2022–2024,provenance,SERVICIO EMERGENCIA (DOMICILIO),753,2164,0.34796673
+rest_chile,2019–2021,provenance,APS CONSULTORIO (CESFAM),54,4503,0.011992005
+rest_chile,2019–2021,provenance,"APS URGENCIA (SAPU, SUR, SUC)",167,4503,0.037086387
+rest_chile,2019–2021,provenance,"CENTRO ESPECIALIDADES (CDT, CRS, CONSULTORIO ADOS. ESP)",1559,4503,0.34621364
+rest_chile,2019–2021,provenance,CIRUGÍA MAYOR AMBULATORIA (CMA),82,4503,0.018210082
+rest_chile,2019–2021,provenance,"OTRAS INSTITUCIONES SALUD (CLÍNICAS PRIVADAS, DE REHABILITAC",94,4503,0.020874972
+rest_chile,2019–2021,provenance,OTROS HOSPITALES DE LA RED,304,4503,0.067510549
+rest_chile,2019–2021,provenance,OTROS HOSPITALES RED NACIONAL,119,4503,0.026426827
+rest_chile,2019–2021,provenance,Other,78,4503,0.017321785
+rest_chile,2019–2021,provenance,SERVICIO EMERGENCIA (DOMICILIO),2046,4503,0.45436376
+rest_chile,2022–2024,provenance,APS CONSULTORIO (CESFAM),173,13591,0.012729012
+rest_chile,2022–2024,provenance,"APS URGENCIA (SAPU, SUR, SUC)",654,13591,0.048120079
+rest_chile,2022–2024,provenance,"CENTRO ESPECIALIDADES (CDT, CRS, CONSULTORIO ADOS. ESP)",3691,13591,0.27157678
+rest_chile,2022–2024,provenance,CIRUGÍA MAYOR AMBULATORIA (CMA),394,13591,0.028989773
+rest_chile,2022–2024,provenance,"OTRAS INSTITUCIONES SALUD (CLÍNICAS PRIVADAS, DE REHABILITAC",195,13591,0.01434773
+rest_chile,2022–2024,provenance,OTROS HOSPITALES DE LA RED,889,13591,0.065410934
+rest_chile,2022–2024,provenance,OTROS HOSPITALES RED NACIONAL,211,13591,0.01552498
+rest_chile,2022–2024,provenance,Other,432,13591,0.031785741
+rest_chile,2022–2024,provenance,SERVICIO EMERGENCIA (DOMICILIO),6952,13591,0.51151497
+rest_nuble_biobio,2019–2021,provenance,APS CONSULTORIO (CESFAM),29,870,0.033333333
+rest_nuble_biobio,2019–2021,provenance,"APS URGENCIA (SAPU, SUR, SUC)",20,870,0.022988506
+rest_nuble_biobio,2019–2021,provenance,"CENTRO ESPECIALIDADES (CDT, CRS, CONSULTORIO ADOS. ESP)",275,870,0.31609195
+rest_nuble_biobio,2019–2021,provenance,CIRUGÍA MAYOR AMBULATORIA (CMA),24,870,0.027586207
+rest_nuble_biobio,2019–2021,provenance,"OTRAS INSTITUCIONES SALUD (CLÍNICAS PRIVADAS, DE REHABILITAC",12,870,0.013793103
+rest_nuble_biobio,2019–2021,provenance,OTROS HOSPITALES DE LA RED,71,870,0.081609195
+rest_nuble_biobio,2019–2021,provenance,OTROS HOSPITALES RED NACIONAL,36,870,0.04137931
+rest_nuble_biobio,2019–2021,provenance,Other,35,870,0.040229885
+rest_nuble_biobio,2019–2021,provenance,SERVICIO EMERGENCIA (DOMICILIO),368,870,0.42298851
+rest_nuble_biobio,2022–2024,provenance,APS CONSULTORIO (CESFAM),35,2108,0.016603416
+rest_nuble_biobio,2022–2024,provenance,"APS URGENCIA (SAPU, SUR, SUC)",79,2108,0.037476281
+rest_nuble_biobio,2022–2024,provenance,"CENTRO ESPECIALIDADES (CDT, CRS, CONSULTORIO ADOS. ESP)",567,2108,0.26897533
+rest_nuble_biobio,2022–2024,provenance,CIRUGÍA MAYOR AMBULATORIA (CMA),10,2108,0.004743833
+rest_nuble_biobio,2022–2024,provenance,"OTRAS INSTITUCIONES SALUD (CLÍNICAS PRIVADAS, DE REHABILITAC",20,2108,0.009487666
+rest_nuble_biobio,2022–2024,provenance,OTROS HOSPITALES DE LA RED,208,2108,0.098671727
+rest_nuble_biobio,2022–2024,provenance,OTROS HOSPITALES RED NACIONAL,48,2108,0.022770398
+rest_nuble_biobio,2022–2024,provenance,Other,79,2108,0.037476281
+rest_nuble_biobio,2022–2024,provenance,SERVICIO EMERGENCIA (DOMICILIO),1062,2108,0.50379507
+chile,2019–2021,sex,HOMBRE,4797,6308,0.7604629
+chile,2019–2021,sex,MUJER,1509,6308,0.23922004
+chile,2019–2021,sex,unknown,2,6308,0.0003170577
+chile,2022–2024,sex,HOMBRE,13232,19013,0.69594488
+chile,2022–2024,sex,MUJER,5774,19013,0.30368695
+chile,2022–2024,sex,unknown,7,19013,0.00036816915
+hot_conce,2019–2021,sex,HOMBRE,235,294,0.79931973
+hot_conce,2019–2021,sex,MUJER,58,294,0.19727891
+hot_conce,2019–2021,sex,unknown,1,294,0.0034013605
+hot_conce,2022–2024,sex,HOMBRE,616,899,0.68520578
+hot_conce,2022–2024,sex,MUJER,283,899,0.31479422
+hot_nuble,2019–2021,sex,HOMBRE,45,64,0.703125
+hot_nuble,2019–2021,sex,MUJER,19,64,0.296875
+hot_nuble,2022–2024,sex,HOMBRE,160,251,0.6374502
+hot_nuble,2022–2024,sex,MUJER,89,251,0.35458167
+hot_nuble,2022–2024,sex,unknown,2,251,0.0079681275
+hotspot,2019–2021,sex,HOMBRE,280,358,0.78212291
+hotspot,2019–2021,sex,MUJER,77,358,0.2150838
+hotspot,2019–2021,sex,unknown,1,358,0.0027932961
+hotspot,2022–2024,sex,HOMBRE,776,1150,0.67478261
+hotspot,2022–2024,sex,MUJER,372,1150,0.32347826
+hotspot,2022–2024,sex,unknown,2,1150,0.0017391304
+neighbours,2019–2021,sex,HOMBRE,440,577,0.76256499
+neighbours,2019–2021,sex,MUJER,137,577,0.23743501
+neighbours,2022–2024,sex,HOMBRE,1555,2164,0.71857671
+neighbours,2022–2024,sex,MUJER,609,2164,0.28142329
+rest_chile,2019–2021,sex,HOMBRE,3404,4503,0.75594048
+rest_chile,2019–2021,sex,MUJER,1098,4503,0.24383744
+rest_chile,2019–2021,sex,unknown,1,4503,0.00022207417
+rest_chile,2022–2024,sex,HOMBRE,9517,13591,0.70024281
+rest_chile,2022–2024,sex,MUJER,4070,13591,0.29946288
+rest_chile,2022–2024,sex,unknown,4,13591,0.00029431241
+rest_nuble_biobio,2019–2021,sex,HOMBRE,673,870,0.77356322
+rest_nuble_biobio,2019–2021,sex,MUJER,197,870,0.22643678
+rest_nuble_biobio,2022–2024,sex,HOMBRE,1384,2108,0.65654649
+rest_nuble_biobio,2022–2024,sex,MUJER,723,2108,0.34297913
+rest_nuble_biobio,2022–2024,sex,unknown,1,2108,0.0004743833
+chile,2019–2021,specialty,CIRUGÍA GENERAL,187,6308,0.029644895
+chile,2019–2021,specialty,CIRUGÍA PEDIÁTRICA,917,6308,0.14537096
+chile,2019–2021,specialty,HEMATO-ONCOLOGÍA PEDIÁTRICA,128,6308,0.020291693
+chile,2019–2021,specialty,MEDICINA INTERNA,215,6308,0.034083703
+chile,2019–2021,specialty,NEUROCIRUGÍA,86,6308,0.013633481
+chile,2019–2021,specialty,NEUROLOGÍA PEDIÁTRICA,345,6308,0.054692454
+chile,2019–2021,specialty,ODONTOPEDIATRÍA,122,6308,0.01934052
+chile,2019–2021,specialty,OTORRINOLARINGOLOGÍA,172,6308,0.027266963
+chile,2019–2021,specialty,Other,748,6308,0.11857958
+chile,2019–2021,specialty,PEDIATRÍA,2293,6308,0.36350666
+chile,2019–2021,specialty,PSIQUIATRÍA ADULTO,424,6308,0.067216233
+chile,2019–2021,specialty,PSIQUIATRÍA PEDIÁTRICA Y DE LA ADOLESCENCIA,377,6308,0.059765377
+chile,2019–2021,specialty,TRAUMATOLOGÍA Y ORTOPEDIA,294,6308,0.046607483
+chile,2022–2024,specialty,CIRUGÍA GENERAL,480,19013,0.025245884
+chile,2022–2024,specialty,CIRUGÍA PEDIÁTRICA,2903,19013,0.152685
+chile,2022–2024,specialty,HEMATO-ONCOLOGÍA PEDIÁTRICA,352,19013,0.018513649
+chile,2022–2024,specialty,MEDICINA INTERNA,598,19013,0.031452164
+chile,2022–2024,specialty,NEUROCIRUGÍA,198,19013,0.010413927
+chile,2022–2024,specialty,NEUROLOGÍA PEDIÁTRICA,421,19013,0.022142744
+chile,2022–2024,specialty,ODONTOPEDIATRÍA,176,19013,0.0092568243
+chile,2022–2024,specialty,OTORRINOLARINGOLOGÍA,637,19013,0.033503392
+chile,2022–2024,specialty,Other,2058,19013,0.10824173
+chile,2022–2024,specialty,PEDIATRÍA,6883,19013,0.36201546
+chile,2022–2024,specialty,PSIQUIATRÍA ADULTO,1211,19013,0.063693263
+chile,2022–2024,specialty,PSIQUIATRÍA PEDIÁTRICA Y DE LA ADOLESCENCIA,2275,19013,0.11965497
+chile,2022–2024,specialty,TRAUMATOLOGÍA Y ORTOPEDIA,821,19013,0.043180981
+hot_conce,2019–2021,specialty,CIRUGÍA GENERAL,11,294,0.037414966
+hot_conce,2019–2021,specialty,CIRUGÍA PEDIÁTRICA,56,294,0.19047619
+hot_conce,2019–2021,specialty,HEMATO-ONCOLOGÍA PEDIÁTRICA,6,294,0.020408163
+hot_conce,2019–2021,specialty,MEDICINA INTERNA,8,294,0.027210884
+hot_conce,2019–2021,specialty,NEUROCIRUGÍA,5,294,0.017006803
+hot_conce,2019–2021,specialty,NEUROLOGÍA PEDIÁTRICA,2,294,0.0068027211
+hot_conce,2019–2021,specialty,ODONTOPEDIATRÍA,3,294,0.010204082
+hot_conce,2019–2021,specialty,OTORRINOLARINGOLOGÍA,18,294,0.06122449
+hot_conce,2019–2021,specialty,Other,41,294,0.13945578
+hot_conce,2019–2021,specialty,PEDIATRÍA,77,294,0.26190476
+hot_conce,2019–2021,specialty,PSIQUIATRÍA ADULTO,26,294,0.088435374
+hot_conce,2019–2021,specialty,PSIQUIATRÍA PEDIÁTRICA Y DE LA ADOLESCENCIA,21,294,0.071428571
+hot_conce,2019–2021,specialty,TRAUMATOLOGÍA Y ORTOPEDIA,20,294,0.068027211
+hot_conce,2022–2024,specialty,CIRUGÍA GENERAL,21,899,0.023359288
+hot_conce,2022–2024,specialty,CIRUGÍA PEDIÁTRICA,126,899,0.14015573
+hot_conce,2022–2024,specialty,HEMATO-ONCOLOGÍA PEDIÁTRICA,35,899,0.038932147
+hot_conce,2022–2024,specialty,MEDICINA INTERNA,30,899,0.033370412
+hot_conce,2022–2024,specialty,NEUROCIRUGÍA,16,899,0.017797553
+hot_conce,2022–2024,specialty,NEUROLOGÍA PEDIÁTRICA,7,899,0.0077864294
+hot_conce,2022–2024,specialty,ODONTOPEDIATRÍA,26,899,0.028921023
+hot_conce,2022–2024,specialty,OTORRINOLARINGOLOGÍA,28,899,0.031145717
+hot_conce,2022–2024,specialty,Other,100,899,0.11123471
+hot_conce,2022–2024,specialty,PEDIATRÍA,282,899,0.31368187
+hot_conce,2022–2024,specialty,PSIQUIATRÍA ADULTO,67,899,0.074527253
+hot_conce,2022–2024,specialty,PSIQUIATRÍA PEDIÁTRICA Y DE LA ADOLESCENCIA,117,899,0.13014461
+hot_conce,2022–2024,specialty,TRAUMATOLOGÍA Y ORTOPEDIA,44,899,0.04894327
+hot_nuble,2019–2021,specialty,CIRUGÍA GENERAL,1,64,0.015625
+hot_nuble,2019–2021,specialty,CIRUGÍA PEDIÁTRICA,12,64,0.1875
+hot_nuble,2019–2021,specialty,MEDICINA INTERNA,1,64,0.015625
+hot_nuble,2019–2021,specialty,ODONTOPEDIATRÍA,3,64,0.046875
+hot_nuble,2019–2021,specialty,OTORRINOLARINGOLOGÍA,7,64,0.109375
+hot_nuble,2019–2021,specialty,Other,13,64,0.203125
+hot_nuble,2019–2021,specialty,PEDIATRÍA,22,64,0.34375
+hot_nuble,2019–2021,specialty,PSIQUIATRÍA ADULTO,2,64,0.03125
+hot_nuble,2019–2021,specialty,TRAUMATOLOGÍA Y ORTOPEDIA,3,64,0.046875
+hot_nuble,2022–2024,specialty,CIRUGÍA GENERAL,6,251,0.023904382
+hot_nuble,2022–2024,specialty,CIRUGÍA PEDIÁTRICA,32,251,0.12749004
+hot_nuble,2022–2024,specialty,MEDICINA INTERNA,2,251,0.0079681275
+hot_nuble,2022–2024,specialty,NEUROCIRUGÍA,2,251,0.0079681275
+hot_nuble,2022–2024,specialty,ODONTOPEDIATRÍA,18,251,0.071713147
+hot_nuble,2022–2024,specialty,OTORRINOLARINGOLOGÍA,6,251,0.023904382
+hot_nuble,2022–2024,specialty,Other,57,251,0.22709163
+hot_nuble,2022–2024,specialty,PEDIATRÍA,70,251,0.27888446
+hot_nuble,2022–2024,specialty,PSIQUIATRÍA ADULTO,29,251,0.11553785
+hot_nuble,2022–2024,specialty,PSIQUIATRÍA PEDIÁTRICA Y DE LA ADOLESCENCIA,17,251,0.067729084
+hot_nuble,2022–2024,specialty,TRAUMATOLOGÍA Y ORTOPEDIA,12,251,0.047808765
+hotspot,2019–2021,specialty,CIRUGÍA GENERAL,12,358,0.033519553
+hotspot,2019–2021,specialty,CIRUGÍA PEDIÁTRICA,68,358,0.18994413
+hotspot,2019–2021,specialty,HEMATO-ONCOLOGÍA PEDIÁTRICA,6,358,0.016759777
+hotspot,2019–2021,specialty,MEDICINA INTERNA,9,358,0.025139665
+hotspot,2019–2021,specialty,NEUROCIRUGÍA,5,358,0.01396648
+hotspot,2019–2021,specialty,NEUROLOGÍA PEDIÁTRICA,2,358,0.0055865922
+hotspot,2019–2021,specialty,ODONTOPEDIATRÍA,6,358,0.016759777
+hotspot,2019–2021,specialty,OTORRINOLARINGOLOGÍA,25,358,0.069832402
+hotspot,2019–2021,specialty,Other,54,358,0.15083799
+hotspot,2019–2021,specialty,PEDIATRÍA,99,358,0.27653631
+hotspot,2019–2021,specialty,PSIQUIATRÍA ADULTO,28,358,0.078212291
+hotspot,2019–2021,specialty,PSIQUIATRÍA PEDIÁTRICA Y DE LA ADOLESCENCIA,21,358,0.058659218
+hotspot,2019–2021,specialty,TRAUMATOLOGÍA Y ORTOPEDIA,23,358,0.06424581
+hotspot,2022–2024,specialty,CIRUGÍA GENERAL,27,1150,0.023478261
+hotspot,2022–2024,specialty,CIRUGÍA PEDIÁTRICA,158,1150,0.1373913
+hotspot,2022–2024,specialty,HEMATO-ONCOLOGÍA PEDIÁTRICA,35,1150,0.030434783
+hotspot,2022–2024,specialty,MEDICINA INTERNA,32,1150,0.027826087
+hotspot,2022–2024,specialty,NEUROCIRUGÍA,18,1150,0.015652174
+hotspot,2022–2024,specialty,NEUROLOGÍA PEDIÁTRICA,7,1150,0.0060869565
+hotspot,2022–2024,specialty,ODONTOPEDIATRÍA,44,1150,0.03826087
+hotspot,2022–2024,specialty,OTORRINOLARINGOLOGÍA,34,1150,0.029565217
+hotspot,2022–2024,specialty,Other,157,1150,0.13652174
+hotspot,2022–2024,specialty,PEDIATRÍA,352,1150,0.30608696
+hotspot,2022–2024,specialty,PSIQUIATRÍA ADULTO,96,1150,0.083478261
+hotspot,2022–2024,specialty,PSIQUIATRÍA PEDIÁTRICA Y DE LA ADOLESCENCIA,134,1150,0.11652174
+hotspot,2022–2024,specialty,TRAUMATOLOGÍA Y ORTOPEDIA,56,1150,0.048695652
+neighbours,2019–2021,specialty,CIRUGÍA GENERAL,23,577,0.039861352
+neighbours,2019–2021,specialty,CIRUGÍA PEDIÁTRICA,79,577,0.13691508
+neighbours,2019–2021,specialty,HEMATO-ONCOLOGÍA PEDIÁTRICA,6,577,0.010398614
+neighbours,2019–2021,specialty,MEDICINA INTERNA,15,577,0.025996534
+neighbours,2019–2021,specialty,NEUROCIRUGÍA,10,577,0.017331023
+neighbours,2019–2021,specialty,NEUROLOGÍA PEDIÁTRICA,31,577,0.05372617
+neighbours,2019–2021,specialty,ODONTOPEDIATRÍA,2,577,0.0034662045
+neighbours,2019–2021,specialty,OTORRINOLARINGOLOGÍA,22,577,0.03812825
+neighbours,2019–2021,specialty,Other,63,577,0.10918544
+neighbours,2019–2021,specialty,PEDIATRÍA,211,577,0.36568458
+neighbours,2019–2021,specialty,PSIQUIATRÍA ADULTO,46,577,0.079722704
+neighbours,2019–2021,specialty,PSIQUIATRÍA PEDIÁTRICA Y DE LA ADOLESCENCIA,41,577,0.071057192
+neighbours,2019–2021,specialty,TRAUMATOLOGÍA Y ORTOPEDIA,28,577,0.048526863
+neighbours,2022–2024,specialty,CIRUGÍA GENERAL,54,2164,0.024953789
+neighbours,2022–2024,specialty,CIRUGÍA PEDIÁTRICA,401,2164,0.18530499
+neighbours,2022–2024,specialty,HEMATO-ONCOLOGÍA PEDIÁTRICA,58,2164,0.026802218
+neighbours,2022–2024,specialty,MEDICINA INTERNA,34,2164,0.015711645
+neighbours,2022–2024,specialty,NEUROCIRUGÍA,15,2164,0.0069316081
+neighbours,2022–2024,specialty,NEUROLOGÍA PEDIÁTRICA,89,2164,0.041127542
+neighbours,2022–2024,specialty,ODONTOPEDIATRÍA,1,2164,0.00046210721
+neighbours,2022–2024,specialty,OTORRINOLARINGOLOGÍA,135,2164,0.062384473
+neighbours,2022–2024,specialty,Other,210,2164,0.097042514
+neighbours,2022–2024,specialty,PEDIATRÍA,632,2164,0.29205176
+neighbours,2022–2024,specialty,PSIQUIATRÍA ADULTO,183,2164,0.084565619
+neighbours,2022–2024,specialty,PSIQUIATRÍA PEDIÁTRICA Y DE LA ADOLESCENCIA,236,2164,0.1090573
+neighbours,2022–2024,specialty,TRAUMATOLOGÍA Y ORTOPEDIA,116,2164,0.053604436
+rest_chile,2019–2021,specialty,CIRUGÍA GENERAL,128,4503,0.028425494
+rest_chile,2019–2021,specialty,CIRUGÍA PEDIÁTRICA,632,4503,0.14035088
+rest_chile,2019–2021,specialty,HEMATO-ONCOLOGÍA PEDIÁTRICA,84,4503,0.018654231
+rest_chile,2019–2021,specialty,MEDICINA INTERNA,172,4503,0.038196758
+rest_chile,2019–2021,specialty,NEUROCIRUGÍA,61,4503,0.013546525
+rest_chile,2019–2021,specialty,NEUROLOGÍA PEDIÁTRICA,312,4503,0.069287142
+rest_chile,2019–2021,specialty,ODONTOPEDIATRÍA,92,4503,0.020430824
+rest_chile,2019–2021,specialty,OTORRINOLARINGOLOGÍA,103,4503,0.02287364
+rest_chile,2019–2021,specialty,Other,513,4503,0.11392405
+rest_chile,2019–2021,specialty,PEDIATRÍA,1611,4503,0.35776149
+rest_chile,2019–2021,specialty,PSIQUIATRÍA ADULTO,299,4503,0.066400178
+rest_chile,2019–2021,specialty,PSIQUIATRÍA PEDIÁTRICA Y DE LA ADOLESCENCIA,282,4503,0.062624917
+rest_chile,2019–2021,specialty,TRAUMATOLOGÍA Y ORTOPEDIA,214,4503,0.047523873
+rest_chile,2022–2024,specialty,CIRUGÍA GENERAL,342,13591,0.025163711
+rest_chile,2022–2024,specialty,CIRUGÍA PEDIÁTRICA,1981,13591,0.14575822
+rest_chile,2022–2024,specialty,HEMATO-ONCOLOGÍA PEDIÁTRICA,219,13591,0.016113605
+rest_chile,2022–2024,specialty,MEDICINA INTERNA,460,13591,0.033845927
+rest_chile,2022–2024,specialty,NEUROCIRUGÍA,148,13591,0.010889559
+rest_chile,2022–2024,specialty,NEUROLOGÍA PEDIÁTRICA,312,13591,0.022956368
+rest_chile,2022–2024,specialty,ODONTOPEDIATRÍA,115,13591,0.0084614819
+rest_chile,2022–2024,specialty,OTORRINOLARINGOLOGÍA,390,13591,0.02869546
+rest_chile,2022–2024,specialty,Other,1509,13591,0.11102936
+rest_chile,2022–2024,specialty,PEDIATRÍA,5129,13591,0.37738209
+rest_chile,2022–2024,specialty,PSIQUIATRÍA ADULTO,798,13591,0.058715326
+rest_chile,2022–2024,specialty,PSIQUIATRÍA PEDIÁTRICA Y DE LA ADOLESCENCIA,1605,13591,0.11809286
+rest_chile,2022–2024,specialty,TRAUMATOLOGÍA Y ORTOPEDIA,583,13591,0.042896034
+rest_nuble_biobio,2019–2021,specialty,CIRUGÍA GENERAL,24,870,0.027586207
+rest_nuble_biobio,2019–2021,specialty,CIRUGÍA PEDIÁTRICA,138,870,0.15862069
+rest_nuble_biobio,2019–2021,specialty,HEMATO-ONCOLOGÍA PEDIÁTRICA,32,870,0.036781609
+rest_nuble_biobio,2019–2021,specialty,MEDICINA INTERNA,19,870,0.02183908
+rest_nuble_biobio,2019–2021,specialty,NEUROCIRUGÍA,10,870,0.011494253
+rest_nuble_biobio,2019–2021,specialty,ODONTOPEDIATRÍA,22,870,0.025287356
+rest_nuble_biobio,2019–2021,specialty,OTORRINOLARINGOLOGÍA,22,870,0.025287356
+rest_nuble_biobio,2019–2021,specialty,Other,118,870,0.13563218
+rest_nuble_biobio,2019–2021,specialty,PEDIATRÍA,372,870,0.42758621
+rest_nuble_biobio,2019–2021,specialty,PSIQUIATRÍA ADULTO,51,870,0.05862069
+rest_nuble_biobio,2019–2021,specialty,PSIQUIATRÍA PEDIÁTRICA Y DE LA ADOLESCENCIA,33,870,0.037931034
+rest_nuble_biobio,2019–2021,specialty,TRAUMATOLOGÍA Y ORTOPEDIA,29,870,0.033333333
+rest_nuble_biobio,2022–2024,specialty,CIRUGÍA GENERAL,57,2108,0.027039848
+rest_nuble_biobio,2022–2024,specialty,CIRUGÍA PEDIÁTRICA,363,2108,0.17220114
+rest_nuble_biobio,2022–2024,specialty,HEMATO-ONCOLOGÍA PEDIÁTRICA,40,2108,0.018975332
+rest_nuble_biobio,2022–2024,specialty,MEDICINA INTERNA,72,2108,0.034155598
+rest_nuble_biobio,2022–2024,specialty,NEUROCIRUGÍA,17,2108,0.0080645161
+rest_nuble_biobio,2022–2024,specialty,NEUROLOGÍA PEDIÁTRICA,13,2108,0.0061669829
+rest_nuble_biobio,2022–2024,specialty,ODONTOPEDIATRÍA,16,2108,0.0075901328
+rest_nuble_biobio,2022–2024,specialty,OTORRINOLARINGOLOGÍA,78,2108,0.037001898
+rest_nuble_biobio,2022–2024,specialty,Other,182,2108,0.086337761
+rest_nuble_biobio,2022–2024,specialty,PEDIATRÍA,770,2108,0.36527514
+rest_nuble_biobio,2022–2024,specialty,PSIQUIATRÍA ADULTO,134,2108,0.063567362
+rest_nuble_biobio,2022–2024,specialty,PSIQUIATRÍA PEDIÁTRICA Y DE LA ADOLESCENCIA,300,2108,0.14231499
+rest_nuble_biobio,2022–2024,specialty,TRAUMATOLOGÍA Y ORTOPEDIA,66,2108,0.031309298
+chile,2019–2021,subcode,F840,4331,6308,0.68658846
+chile,2019–2021,subcode,F841,240,6308,0.038046925
+chile,2019–2021,subcode,F843,13,6308,0.0020608751
+chile,2019–2021,subcode,F844,27,6308,0.004280279
+chile,2019–2021,subcode,F845,859,6308,0.13617628
+chile,2019–2021,subcode,F848,366,6308,0.05802156
+chile,2019–2021,subcode,F849,557,6308,0.088300571
+chile,2022–2024,subcode,F840,15616,19013,0.82133277
+chile,2022–2024,subcode,F841,668,19013,0.035133856
+chile,2022–2024,subcode,F843,13,19013,0.0006837427
+chile,2022–2024,subcode,F844,36,19013,0.0018934413
+chile,2022–2024,subcode,F845,510,19013,0.026823752
+chile,2022–2024,subcode,F848,694,19013,0.036501341
+chile,2022–2024,subcode,F849,1610,19013,0.084678904
+hot_conce,2019–2021,subcode,F840,229,294,0.77891156
+hot_conce,2019–2021,subcode,F841,6,294,0.020408163
+hot_conce,2019–2021,subcode,F844,1,294,0.0034013605
+hot_conce,2019–2021,subcode,F845,52,294,0.17687075
+hot_conce,2019–2021,subcode,F848,11,294,0.037414966
+hot_conce,2019–2021,subcode,F849,1,294,0.0034013605
+hot_conce,2022–2024,subcode,F840,813,899,0.90433815
+hot_conce,2022–2024,subcode,F841,20,899,0.022246941
+hot_conce,2022–2024,subcode,F845,26,899,0.028921023
+hot_conce,2022–2024,subcode,F848,24,899,0.026696329
+hot_conce,2022–2024,subcode,F849,21,899,0.023359288
+hot_nuble,2019–2021,subcode,F840,46,64,0.71875
+hot_nuble,2019–2021,subcode,F841,3,64,0.046875
+hot_nuble,2019–2021,subcode,F845,9,64,0.140625
+hot_nuble,2019–2021,subcode,F848,4,64,0.0625
+hot_nuble,2019–2021,subcode,F849,2,64,0.03125
+hot_nuble,2022–2024,subcode,F840,225,251,0.89641434
+hot_nuble,2022–2024,subcode,F841,12,251,0.047808765
+hot_nuble,2022–2024,subcode,F845,10,251,0.039840637
+hot_nuble,2022–2024,subcode,F848,3,251,0.011952191
+hot_nuble,2022–2024,subcode,F849,4,251,0.015936255
+hotspot,2019–2021,subcode,F840,275,358,0.76815642
+hotspot,2019–2021,subcode,F841,9,358,0.025139665
+hotspot,2019–2021,subcode,F844,1,358,0.0027932961
+hotspot,2019–2021,subcode,F845,61,358,0.17039106
+hotspot,2019–2021,subcode,F848,15,358,0.041899441
+hotspot,2019–2021,subcode,F849,3,358,0.0083798883
+hotspot,2022–2024,subcode,F840,1038,1150,0.9026087
+hotspot,2022–2024,subcode,F841,32,1150,0.027826087
+hotspot,2022–2024,subcode,F845,36,1150,0.031304348
+hotspot,2022–2024,subcode,F848,27,1150,0.023478261
+hotspot,2022–2024,subcode,F849,25,1150,0.02173913
+neighbours,2019–2021,subcode,F840,392,577,0.67937608
+neighbours,2019–2021,subcode,F841,18,577,0.031195841
+neighbours,2019–2021,subcode,F843,1,577,0.0017331023
+neighbours,2019–2021,subcode,F844,4,577,0.006932409
+neighbours,2019–2021,subcode,F845,101,577,0.17504333
+neighbours,2019–2021,subcode,F848,58,577,0.10051993
+neighbours,2019–2021,subcode,F849,13,577,0.022530329
+neighbours,2022–2024,subcode,F840,1932,2164,0.89279113
+neighbours,2022–2024,subcode,F841,94,2164,0.043438078
+neighbours,2022–2024,subcode,F844,8,2164,0.0036968577
+neighbours,2022–2024,subcode,F845,74,2164,0.034195933
+neighbours,2022–2024,subcode,F848,46,2164,0.021256932
+neighbours,2022–2024,subcode,F849,27,2164,0.012476895
+rest_chile,2019–2021,subcode,F840,3136,4503,0.69642461
+rest_chile,2019–2021,subcode,F841,191,4503,0.042416167
+rest_chile,2019–2021,subcode,F843,11,4503,0.0024428159
+rest_chile,2019–2021,subcode,F844,20,4503,0.0044414835
+rest_chile,2019–2021,subcode,F845,573,4503,0.1272485
+rest_chile,2019–2021,subcode,F848,268,4503,0.059515878
+rest_chile,2019–2021,subcode,F849,361,4503,0.080168776
+rest_chile,2022–2024,subcode,F840,10770,13591,0.79243617
+rest_chile,2022–2024,subcode,F841,460,13591,0.033845927
+rest_chile,2022–2024,subcode,F843,12,13591,0.00088293724
+rest_chile,2022–2024,subcode,F844,28,13591,0.0020601869
+rest_chile,2022–2024,subcode,F845,336,13591,0.024722243
+rest_chile,2022–2024,subcode,F848,589,13591,0.043337503
+rest_chile,2022–2024,subcode,F849,1488,13591,0.10948422
+rest_nuble_biobio,2019–2021,subcode,F840,528,870,0.60689655
+rest_nuble_biobio,2019–2021,subcode,F841,22,870,0.025287356
+rest_nuble_biobio,2019–2021,subcode,F843,1,870,0.0011494253
+rest_nuble_biobio,2019–2021,subcode,F844,2,870,0.0022988506
+rest_nuble_biobio,2019–2021,subcode,F845,124,870,0.14252874
+rest_nuble_biobio,2019–2021,subcode,F848,25,870,0.028735632
+rest_nuble_biobio,2019–2021,subcode,F849,180,870,0.20689655
+rest_nuble_biobio,2022–2024,subcode,F840,1876,2108,0.88994307
+rest_nuble_biobio,2022–2024,subcode,F841,82,2108,0.038899431
+rest_nuble_biobio,2022–2024,subcode,F843,1,2108,0.0004743833
+rest_nuble_biobio,2022–2024,subcode,F845,64,2108,0.030360531
+rest_nuble_biobio,2022–2024,subcode,F848,32,2108,0.015180266
+rest_nuble_biobio,2022–2024,subcode,F849,70,2108,0.033206831

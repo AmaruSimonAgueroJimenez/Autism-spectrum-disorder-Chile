@@ -49,6 +49,38 @@ tables that carry cells under five cases are withheld.
 python scripts/render_reports.py --figures  # rebuilds the plates of docs/study and renders the six QMD documents
 ```
 
+## Second part: the Ñuble–Biobío cluster
+
+The study found one concentration of high values in the country: twelve communes of the Ñuble and Biobío
+regions whose residents carry an eligible F84 code in hospital episodes more often than their ages and
+sex predict. A follow-up asks whether these are the most marked communes of Chile, whether they rose
+more than the country and than the territory around them between 2019 and 2024, and where their
+episodes are recorded. Ñuble and Biobío are read as one territory. It is a chapter of the site, in two
+languages that run the same code:
+
+| Document | Content | Rendered version |
+|---|---|---|
+| [hotspot.qmd](docs/hotspot.qmd) | The chapter in English: eight panel figures and nine tables on the place of the cluster in the country, its change against the country and its surroundings, the hospitals that record the episodes, the community programmes and the long hospital series | [The Ñuble–Biobío cluster](docs/hotspot.html) |
+| [hotspot_es.qmd](docs/hotspot_es.qmd) | The same chapter in Spanish | [El conglomerado de Ñuble y Biobío](docs/hotspot_es.html) |
+
+It is built in four steps. Only the first needs the data disk:
+
+```sh
+python study/pipeline/18_hotspot_extract.py      # GRD, DEIS and the establishment catalogue -> study/outputs/tidy/ (not in git)
+python study/pipeline/19_hotspot_analysis.py     # standardisation, models, spatial statistics -> docs/study/data/hotspot/
+python scripts/build_hotspot_chapter.py          # writes both pages from docs/study/figuras_hotspot.py
+python -m pytest tests/test_hotspot_chapter.py   # the pages match the module and the small-number rule holds
+```
+
+`docs/study/data/hotspot/` holds the public tables the chapter reads, with their data dictionary in
+[README.md](docs/study/data/hotspot/README.md). They follow the rule of the site: no table pairs a commune
+with a count of one to four events, and none lets such a count be recovered by subtraction; territories,
+health services, regions and hospitals carry complete counts. `docs/study/figuras_hotspot.py` draws the
+figures (`Figure_H1` to `Figure_H8`, 175 mm, in `docs/study/figures/en/` and `es/`) and builds the tables,
+and every figure quoted in the text of the two pages is computed at render time, so the two languages
+cannot differ in their numbers. As everywhere in the repository, the counts are administrative
+recognition, not prevalence or incidence.
+
 ## Questions and interpretation
 
 GRD describes hospitalisations in which an F84 code was documented and reconstructs which hospital diagnoses precede the first observed autism record and whether it appears as principal or secondary. **The rates are of hospitalisations or of hospitalised persons, not of incidence or prevalence; the first record is not the first clinical diagnosis, and prior diagnoses do not demonstrate ruled-out differentials.** Identifiers are analysed separately in 2019–2020 and 2021–2024, with no linkage between the two periods.
@@ -135,7 +167,7 @@ The analysis covers GRD 2019–2024 and REM 2017–2024. The REM 2025–2026 fil
 - `scripts/grd_epidemiology.py`: descriptive aggregates of the F84 records.
 - `scripts/epi_helpers.py`: rates, direct (WHO) and indirect standardisation, exact and gamma intervals, ratios, annual percent change, empirical Bayes smoothing.
 - `scripts/epi_rates.py`: applies the above to the aggregates, builds the REM–GRD ecological panels by region and by commune, and computes global Moran and LISA with PySAL.
-- `tests/`: tests with synthetic data.
+- `tests/`: tests with synthetic data, and the checks that the generated pages match their figure modules.
 
 The audits accept `--years`; the trajectories accept `--eras`; the extraction scripts accept `--output`. The active QMD documents expect the complete outputs in `output_files/consolidacion/`. Partial runs should use a different output folder to preserve that complete input.
 

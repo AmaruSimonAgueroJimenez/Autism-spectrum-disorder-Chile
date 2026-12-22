@@ -1,0 +1,347 @@
+cut_comuna,name,cut_region,region,health_service,unit7,published_lisa_class,published_quadrant,published_p,published_gi_class,published_sir_eb,non_continental,population_2024,in_zone,alt_nominal,alt_early,alt_late,years_hot,years_hot_early,years_hot_late,first_year_hot,gi_z_2019,gi_z_2024,kendall_tau,kendall_p,trajectory
+1101,Iquique,1,Tarapacá,Tarapacá,rest_chile,ns,HH,0.356,ns,1.1671658,False,231962,False,False,False,False,,,,,,,,,
+1107,Alto Hospicio,1,Tarapacá,Tarapacá,rest_chile,ns,LH,0.255,ns,0.85032293,False,143294,False,False,False,False,,,,,,,,,
+1401,Pozo Almonte,1,Tarapacá,Tarapacá,rest_chile,ns,HH,0.201,ns,0.93898391,False,18713,False,False,False,False,,,,,,,,,
+1402,Camiña,1,Tarapacá,Tarapacá,rest_chile,ns,LL,0.215,ns,0.86709967,False,1374,False,False,False,False,,,,,,,,,
+1403,Colchane,1,Tarapacá,Tarapacá,rest_chile,ns,LL,0.475,ns,0.6946183,False,1558,False,False,False,False,,,,,,,,,
+1404,Huara,1,Tarapacá,Tarapacá,rest_chile,ns,LL,0.407,ns,0.6105501,False,3095,False,False,False,False,,,,,,,,,
+1405,Pica,1,Tarapacá,Tarapacá,rest_chile,ns,HH,0.418,ns,1.1855893,False,6291,False,False,False,False,,,,,,,,,
+2101,Antofagasta,2,Antofagasta,Antofagasta,rest_chile,ns,HL,0.297,ns,1.5841235,False,444276,False,False,False,False,,,,,,,,,
+2102,Mejillones,2,Antofagasta,Antofagasta,rest_chile,ns,HH,0.297,ns,1.2082002,False,15877,False,False,False,False,,,,,,,,,
+2103,Sierra Gorda,2,Antofagasta,Antofagasta,rest_chile,ns,LH,0.129,ns,0.79131802,False,1800,False,False,False,False,,,,,,,,,
+2104,Taltal,2,Antofagasta,Antofagasta,rest_chile,ns,LL,0.333,ns,0.66980667,False,13967,False,False,False,False,,,,,,,,,
+2201,Calama,2,Antofagasta,Antofagasta,rest_chile,ns,HL,0.474,ns,1.4634688,False,196152,False,False,False,False,,,,,,,,,
+2202,Ollagüe,2,Antofagasta,Antofagasta,rest_chile,ns,HH,0.092,ns,0.9262962,False,269,False,False,False,False,,,,,,,,,
+2203,San Pedro de Atacama,2,Antofagasta,Antofagasta,rest_chile,ns,LH,0.069,ns,0.79283225,False,11030,False,False,False,False,,,,,,,,,
+2301,Tocopilla,2,Antofagasta,Antofagasta,rest_chile,ns,HH,0.334,ns,1.0346159,False,28354,False,False,False,False,,,,,,,,,
+2302,María Elena,2,Antofagasta,Antofagasta,rest_chile,ns,LH,0.119,ns,0.47626343,False,6507,False,False,False,False,,,,,,,,,
+3101,Copiapó,3,Atacama,Atacama,rest_chile,ns,LL,0.082,ns,0.72494146,False,176100,False,False,False,False,,,,,,,,,
+3102,Caldera,3,Atacama,Atacama,rest_chile,ns,LL,0.06,ns,0.28637793,False,19964,False,False,False,False,,,,,,,,,
+3103,Tierra Amarilla,3,Atacama,Atacama,rest_chile,ns,LH,0.365,ns,0.75188794,False,14431,False,False,False,False,,,,,,,,,
+3201,Chañaral,3,Atacama,Atacama,rest_chile,ns,LL,0.014,ns,0.30309183,False,13017,False,False,False,False,,,,,,,,,
+3202,Diego de Almagro,3,Atacama,Atacama,rest_chile,ns,LL,0.413,ns,0.39630026,False,13909,False,False,False,False,,,,,,,,,
+3301,Vallenar,3,Atacama,Atacama,rest_chile,ns,HH,0.419,ns,1.3270607,False,57360,False,False,False,False,,,,,,,,,
+3302,Alto del Carmen,3,Atacama,Atacama,rest_chile,ns,LL,0.382,ns,0.74144825,False,5781,False,False,False,False,,,,,,,,,
+3303,Freirina,3,Atacama,Atacama,rest_chile,ns,HH,0.408,ns,1.7541589,False,7840,False,False,False,False,,,,,,,,,
+3304,Huasco,3,Atacama,Atacama,rest_chile,ns,LH,0.066,ns,0.87089351,False,11590,False,False,False,False,,,,,,,,,
+4101,La Serena,4,Coquimbo,Coquimbo,rest_chile,ns,HH,0.433,ns,1.4650255,False,267400,False,False,False,False,,,,,,,,,
+4102,Coquimbo,4,Coquimbo,Coquimbo,rest_chile,ns,HH,0.141,ns,1.702824,False,275644,False,False,False,False,,,,,,,,,
+4103,Andacollo,4,Coquimbo,Coquimbo,rest_chile,ns,LH,0.112,ns,0.72023113,False,11836,False,False,False,False,,,,,,,,,
+4104,La Higuera,4,Coquimbo,Coquimbo,rest_chile,ns,LH,0.066,ns,0.50672713,False,4533,False,False,False,False,,,,,,,,,
+4105,Paiguano,4,Coquimbo,Coquimbo,rest_chile,ns,LL,0.158,ns,0.43653525,False,4709,False,False,False,False,,,,,,,,,
+4106,Vicuña,4,Coquimbo,Coquimbo,rest_chile,ns,LL,0.219,ns,0.61204087,False,30541,False,False,False,False,,,,,,,,,
+4201,Illapel,4,Coquimbo,Coquimbo,rest_chile,ns,LL,0.027,ns,0.41182559,False,33021,False,False,False,False,,,,,,,,,
+4202,Canela,4,Coquimbo,Coquimbo,rest_chile,ns,LL,0.339,ns,0.28232281,False,9509,False,False,False,False,,,,,,,,,
+4203,Los Vilos,4,Coquimbo,Coquimbo,rest_chile,LL,LL,0.001,cold,0.48998611,False,24408,False,False,False,False,,,,,,,,,
+4204,Salamanca,4,Coquimbo,Coquimbo,rest_chile,ns,LL,0.028,ns,0.31579089,False,29916,False,False,False,False,,,,,,,,,
+4301,Ovalle,4,Coquimbo,Coquimbo,rest_chile,ns,HL,0.383,ns,1.19284,False,124401,False,False,False,False,,,,,,,,,
+4302,Combarbalá,4,Coquimbo,Coquimbo,rest_chile,ns,HL,0.037,ns,1.050484,False,13855,False,False,False,False,,,,,,,,,
+4303,Monte Patria,4,Coquimbo,Coquimbo,rest_chile,ns,LL,0.394,ns,0.743574,False,32672,False,False,False,False,,,,,,,,,
+4304,Punitaqui,4,Coquimbo,Coquimbo,rest_chile,ns,LL,0.426,ns,0.83372923,False,12514,False,False,False,False,,,,,,,,,
+4305,Río Hurtado,4,Coquimbo,Coquimbo,rest_chile,ns,LL,0.25,ns,0.59611356,False,4308,False,False,False,False,,,,,,,,,
+5101,Valparaíso,5,Valparaíso,Valparaíso San Antonio,rest_chile,ns,HH,0.195,ns,1.429927,False,320816,False,False,False,False,,,,,,,,,
+5102,Casablanca,5,Valparaíso,Valparaíso San Antonio,rest_chile,ns,LL,0.5,ns,0.77946213,False,30543,False,False,False,False,,,,,,,,,
+5103,Concón,5,Valparaíso,Viña del Mar Quillota,rest_chile,ns,LH,0.192,ns,0.66968641,False,48171,False,False,False,False,,,,,,,,,
+5104,Juan Fernández,5,Valparaíso,Valparaíso San Antonio,rest_chile,,,,,,True,1104,False,False,False,False,,,,,,,,,
+5105,Puchuncaví,5,Valparaíso,Viña del Mar Quillota,rest_chile,ns,LL,0.298,ns,0.73739129,False,21221,False,False,False,False,,,,,,,,,
+5107,Quintero,5,Valparaíso,Viña del Mar Quillota,rest_chile,ns,HL,0.413,ns,0.90880412,False,38613,False,False,False,False,,,,,,,,,
+5109,Viña del Mar,5,Valparaíso,Viña del Mar Quillota,rest_chile,ns,HH,0.188,ns,1.3041958,False,371490,False,False,False,False,,,,,,,,,
+5201,Isla de Pascua,5,Valparaíso,Valparaíso San Antonio,rest_chile,,,,,,True,8872,False,False,False,False,,,,,,,,,
+5301,Los Andes,5,Valparaíso,Aconcagua,rest_chile,ns,LL,0.065,ns,0.85579135,False,68939,False,False,False,False,,,,,,,,,
+5302,Calle Larga,5,Valparaíso,Aconcagua,rest_chile,ns,LL,0.405,ns,0.50569422,False,17673,False,False,False,False,,,,,,,,,
+5303,Rinconada,5,Valparaíso,Aconcagua,rest_chile,ns,LL,0.029,ns,0.48629507,False,12030,False,False,False,False,,,,,,,,,
+5304,San Esteban,5,Valparaíso,Aconcagua,rest_chile,ns,LL,0.154,ns,0.522052,False,21756,False,False,False,False,,,,,,,,,
+5401,La Ligua,5,Valparaíso,Viña del Mar Quillota,rest_chile,ns,LL,0.124,ns,0.58701466,False,38387,False,False,False,False,,,,,,,,,
+5402,Cabildo,5,Valparaíso,Viña del Mar Quillota,rest_chile,ns,LL,0.006,ns,0.84839503,False,20757,False,False,False,False,,,,,,,,,
+5403,Papudo,5,Valparaíso,Viña del Mar Quillota,rest_chile,ns,HL,0.029,ns,1.1254361,False,6438,False,False,False,False,,,,,,,,,
+5404,Petorca,5,Valparaíso,Viña del Mar Quillota,rest_chile,ns,LL,0.028,ns,0.48591459,False,10633,False,False,False,False,,,,,,,,,
+5405,Zapallar,5,Valparaíso,Viña del Mar Quillota,rest_chile,ns,LL,0.437,ns,0.30646918,False,8368,False,False,False,False,,,,,,,,,
+5501,Quillota,5,Valparaíso,Viña del Mar Quillota,rest_chile,ns,HL,0.189,ns,1.1951459,False,100972,False,False,False,False,,,,,,,,,
+5502,Calera,5,Valparaíso,Viña del Mar Quillota,rest_chile,ns,LL,0.358,ns,0.77029077,False,53902,False,False,False,False,,,,,,,,,
+5503,Hijuelas,5,Valparaíso,Viña del Mar Quillota,rest_chile,ns,LL,0.137,ns,0.85818402,False,19464,False,False,False,False,,,,,,,,,
+5504,La Cruz,5,Valparaíso,Viña del Mar Quillota,rest_chile,ns,LH,0.453,ns,0.57577141,False,27898,False,False,False,False,,,,,,,,,
+5506,Nogales,5,Valparaíso,Viña del Mar Quillota,rest_chile,ns,LL,0.026,ns,0.85995575,False,23645,False,False,False,False,,,,,,,,,
+5601,San Antonio,5,Valparaíso,Valparaíso San Antonio,rest_chile,ns,HL,0.099,ns,0.96087474,False,98579,False,False,False,False,,,,,,,,,
+5602,Algarrobo,5,Valparaíso,Valparaíso San Antonio,rest_chile,ns,LH,0.403,ns,0.66292983,False,16095,False,False,False,False,,,,,,,,,
+5603,Cartagena,5,Valparaíso,Valparaíso San Antonio,rest_chile,ns,LL,0.298,ns,0.76835613,False,27065,False,False,False,False,,,,,,,,,
+5604,El Quisco,5,Valparaíso,Valparaíso San Antonio,rest_chile,ns,HL,0.284,ns,1.0390141,False,18840,False,False,False,False,,,,,,,,,
+5605,El Tabo,5,Valparaíso,Valparaíso San Antonio,rest_chile,ns,LL,0.474,ns,0.73249749,False,15196,False,False,False,False,,,,,,,,,
+5606,Santo Domingo,5,Valparaíso,Valparaíso San Antonio,rest_chile,ns,LL,0.34,ns,0.72339764,False,12609,False,False,False,False,,,,,,,,,
+5701,San Felipe,5,Valparaíso,Aconcagua,rest_chile,ns,LL,0.005,ns,0.72675719,False,86838,False,False,False,False,,,,,,,,,
+5702,Catemu,5,Valparaíso,Aconcagua,rest_chile,ns,LL,0.183,ns,0.37872222,False,15714,False,False,False,False,,,,,,,,,
+5703,Llaillay,5,Valparaíso,Aconcagua,rest_chile,ns,LL,0.033,ns,0.58178612,False,27286,False,False,False,False,,,,,,,,,
+5704,Panquehue,5,Valparaíso,Aconcagua,rest_chile,ns,LL,0.015,ns,0.63644895,False,7841,False,False,False,False,,,,,,,,,
+5705,Putaendo,5,Valparaíso,Aconcagua,rest_chile,ns,LL,0.004,ns,0.64913628,False,18023,False,False,False,False,,,,,,,,,
+5706,Santa María,5,Valparaíso,Aconcagua,rest_chile,ns,LL,0.143,ns,0.42780019,False,16962,False,False,False,False,,,,,,,,,
+5801,Quilpué,5,Valparaíso,Viña del Mar Quillota,rest_chile,ns,HL,0.416,ns,1.1285239,False,173591,False,False,False,False,,,,,,,,,
+5802,Limache,5,Valparaíso,Viña del Mar Quillota,rest_chile,ns,LH,0.353,ns,0.64877154,False,51697,False,False,False,False,,,,,,,,,
+5803,Olmué,5,Valparaíso,Viña del Mar Quillota,rest_chile,ns,LH,0.452,ns,0.76677077,False,20247,False,False,False,False,,,,,,,,,
+5804,Villa Alemana,5,Valparaíso,Viña del Mar Quillota,rest_chile,ns,HH,0.421,ns,0.92639609,False,147418,False,False,False,False,,,,,,,,,
+6101,Rancagua,6,O'Higgins,O'Higgins,rest_chile,ns,LL,0.107,ns,0.84282119,False,274407,False,False,False,False,,,,,,,,,
+6102,Codegua,6,O'Higgins,O'Higgins,rest_chile,ns,LL,0.157,ns,0.44470737,False,14627,False,False,False,False,,,,,,,,,
+6103,Coinco,6,O'Higgins,O'Higgins,rest_chile,ns,LL,0.064,ns,0.45782346,False,8024,False,False,False,False,,,,,,,,,
+6104,Coltauco,6,O'Higgins,O'Higgins,rest_chile,ns,LL,0.112,ns,0.66175577,False,22143,False,False,False,False,,,,,,,,,
+6105,Doñihue,6,O'Higgins,O'Higgins,rest_chile,ns,HL,0.088,ns,1.5225215,False,23647,False,False,False,False,,,,,,,,,
+6106,Graneros,6,O'Higgins,O'Higgins,rest_chile,ns,LL,0.071,ns,0.56458096,False,38185,False,False,False,False,,,,,,,,,
+6107,Las Cabras,6,O'Higgins,O'Higgins,rest_chile,ns,LL,0.004,ns,0.70204953,False,27749,False,False,False,False,,,,,,,,,
+6108,Machalí,6,O'Higgins,O'Higgins,rest_chile,ns,LL,0.229,ns,0.45723814,False,64751,False,False,False,False,,,,,,,,,
+6109,Malloa,6,O'Higgins,O'Higgins,rest_chile,ns,LL,0.049,ns,0.33973886,False,14300,False,False,False,False,,,,,,,,,
+6110,Mostazal,6,O'Higgins,O'Higgins,rest_chile,ns,LL,0.212,ns,0.50842727,False,28552,False,False,False,False,,,,,,,,,
+6111,Olivar,6,O'Higgins,O'Higgins,rest_chile,ns,LL,0.485,ns,0.60266735,False,15007,False,False,False,False,,,,,,,,,
+6112,Peumo,6,O'Higgins,O'Higgins,rest_chile,ns,LL,0.006,ns,0.36687072,False,15028,False,False,False,False,,,,,,,,,
+6113,Pichidegua,6,O'Higgins,O'Higgins,rest_chile,ns,LL,0.055,ns,0.35463417,False,21074,False,False,False,False,,,,,,,,,
+6114,Quinta de Tilcoco,6,O'Higgins,O'Higgins,rest_chile,LL,LL,0.001,cold,0.43967335,False,14288,False,False,False,False,,,,,,,,,
+6115,Rengo,6,O'Higgins,O'Higgins,rest_chile,ns,LL,0.009,ns,0.47405025,False,65786,False,False,False,False,,,,,,,,,
+6116,Requínoa,6,O'Higgins,O'Higgins,rest_chile,ns,LL,0.02,ns,0.54571742,False,31724,False,False,False,False,,,,,,,,,
+6117,San Vicente,6,O'Higgins,O'Higgins,rest_chile,ns,LL,0.005,ns,0.36193497,False,52289,False,False,False,False,,,,,,,,,
+6201,Pichilemu,6,O'Higgins,O'Higgins,rest_chile,ns,HL,0.306,ns,1.2577758,False,18804,False,False,False,False,,,,,,,,,
+6202,La Estrella,6,O'Higgins,O'Higgins,rest_chile,ns,LL,0.107,ns,0.57192367,False,3098,False,False,False,False,,,,,,,,,
+6203,Litueche,6,O'Higgins,O'Higgins,rest_chile,ns,LL,0.332,ns,0.61207023,False,6949,False,False,False,False,,,,,,,,,
+6204,Marchihue,6,O'Higgins,O'Higgins,rest_chile,ns,HL,0.209,ns,0.91292424,False,7715,False,False,False,False,,,,,,,,,
+6205,Navidad,6,O'Higgins,O'Higgins,rest_chile,ns,LL,0.103,ns,0.83900655,False,7135,False,False,False,False,,,,,,,,,
+6206,Paredones,6,O'Higgins,O'Higgins,rest_chile,ns,LL,0.339,ns,0.80790633,False,6259,False,False,False,False,,,,,,,,,
+6301,San Fernando,6,O'Higgins,O'Higgins,rest_chile,ns,HL,0.011,ns,1.1109939,False,81117,False,False,False,False,,,,,,,,,
+6302,Chépica,6,O'Higgins,O'Higgins,rest_chile,ns,HL,0.186,ns,1.5324571,False,16148,False,False,False,False,,,,,,,,,
+6303,Chimbarongo,6,O'Higgins,O'Higgins,rest_chile,ns,LH,0.364,ns,0.81650855,False,38451,False,False,False,False,,,,,,,,,
+6304,Lolol,6,O'Higgins,O'Higgins,rest_chile,ns,LH,0.327,ns,0.59775813,False,7454,False,False,False,False,,,,,,,,,
+6305,Nancagua,6,O'Higgins,O'Higgins,rest_chile,ns,LL,0.438,ns,0.67937057,False,19725,False,False,False,False,,,,,,,,,
+6306,Palmilla,6,O'Higgins,O'Higgins,rest_chile,ns,LL,0.102,ns,0.7276683,False,13597,False,False,False,False,,,,,,,,,
+6307,Peralillo,6,O'Higgins,O'Higgins,rest_chile,ns,HL,0.217,ns,0.92090388,False,12174,False,False,False,False,,,,,,,,,
+6308,Placilla,6,O'Higgins,O'Higgins,rest_chile,ns,LL,0.27,ns,0.54075051,False,9281,False,False,False,False,,,,,,,,,
+6309,Pumanque,6,O'Higgins,O'Higgins,rest_chile,ns,LH,0.414,ns,0.70721451,False,3516,False,False,False,False,,,,,,,,,
+6310,Santa Cruz,6,O'Higgins,O'Higgins,rest_chile,ns,HL,0.316,ns,0.91057761,False,42582,False,False,False,False,,,,,,,,,
+7101,Talca,7,Maule,Maule,maule,ns,LL,0.185,ns,0.76586547,False,242344,True,False,False,False,0,0,0,,-0.091476814,-0.16035798,-0.33333333,0.46944444,never
+7102,Constitución,7,Maule,Maule,maule,ns,LL,0.064,ns,0.73064525,False,50646,True,False,False,False,0,0,0,,-0.61610442,-0.028995731,0.2,0.71944444,never
+7103,Curepto,7,Maule,Maule,maule,ns,LL,0.096,ns,0.54202375,False,9136,True,False,False,False,0,0,0,,-0.3696615,-0.16880048,-0.2,0.71944444,never
+7104,Empedrado,7,Maule,Maule,maule,ns,LL,0.135,ns,0.43639949,False,4176,True,False,False,False,0,0,0,,-0.76905552,0.17822217,0.2,0.71944444,never
+7105,Maule,7,Maule,Maule,maule,ns,LL,0.443,ns,0.4254225,False,68975,True,False,False,False,0,0,0,,-0.45316056,-0.052162106,0.2,0.71944444,never
+7106,Pelarco,7,Maule,Maule,maule,ns,LL,0.218,ns,0.78998888,False,9407,True,False,False,False,0,0,0,,0.036933215,-0.10280345,-0.066666667,1,never
+7107,Pencahue,7,Maule,Maule,maule,ns,LL,0.055,ns,0.80008552,False,8626,True,False,False,False,0,0,0,,-0.53605975,-0.1628192,0.2,0.71944444,never
+7108,Río Claro,7,Maule,Maule,maule,ns,LL,0.375,ns,0.5520296,False,15129,True,False,False,False,0,0,0,,0.10207821,-0.05989316,0.066666667,1,never
+7109,San Clemente,7,Maule,Maule,maule,ns,LL,0.459,ns,0.79345588,False,47999,True,False,False,False,0,0,0,,-0.11546558,0.045585778,0.6,0.13611111,never
+7110,San Rafael,7,Maule,Maule,maule,ns,LL,0.172,ns,0.73715888,False,10399,True,False,False,False,0,0,0,,-0.23643547,-0.13023259,0.2,0.71944444,never
+7201,Cauquenes,7,Maule,Maule,maule,ns,LH,0.018,ns,0.55700557,False,44446,True,False,False,False,2,0,2,2023,-0.12462471,0.62154793,1,0.0027777778,emerging
+7202,Chanco,7,Maule,Maule,maule,ns,LL,0.029,ns,0.54927429,False,9256,True,False,False,False,0,0,0,,-0.43855789,-0.072033519,-0.066666667,1,never
+7203,Pelluhue,7,Maule,Maule,maule,ns,LL,0.478,ns,0.51214887,False,8444,True,False,False,False,0,0,0,,-0.41578593,0.12932895,0.46666667,0.27222222,never
+7301,Curicó,7,Maule,Maule,maule,ns,LL,0.27,ns,0.66752842,False,171589,True,False,False,False,0,0,0,,-0.42886604,-0.087401959,0.33333333,0.46944444,never
+7302,Hualañé,7,Maule,Maule,maule,ns,LL,0.118,ns,0.7804047,False,10225,True,False,False,False,0,0,0,,-0.27831635,-0.23777287,0.33333333,0.46944444,never
+7303,Licantén,7,Maule,Maule,maule,ns,LL,0.157,ns,0.42242098,False,6986,True,False,False,False,0,0,0,,-0.24885522,-0.19820716,-0.2,0.71944444,never
+7304,Molina,7,Maule,Maule,maule,ns,LL,0.108,ns,0.83143959,False,52088,True,False,False,False,0,0,0,,-0.11824536,-0.21463098,0.066666667,1,never
+7305,Rauco,7,Maule,Maule,maule,ns,LL,0.497,ns,0.60536085,False,11753,True,False,False,False,0,0,0,,-0.37889278,0.084606195,0.6,0.13611111,never
+7306,Romeral,7,Maule,Maule,maule,ns,HL,0.5,ns,0.97607071,False,16925,True,False,False,False,0,0,0,,0.16288315,0.23199459,-0.066666667,1,never
+7307,Sagrada Familia,7,Maule,Maule,maule,ns,LL,0.135,ns,0.55139691,False,19754,True,False,False,False,0,0,0,,-0.27812678,-0.024319814,-0.066666667,1,never
+7308,Teno,7,Maule,Maule,maule,ns,LH,0.323,ns,0.76932495,False,31885,True,False,False,False,0,0,0,,0.31137133,0.13989776,-0.2,0.71944444,never
+7309,Vichuquén,7,Maule,Maule,maule,ns,LL,0.209,ns,0.60271786,False,4311,True,False,False,False,0,0,0,,-0.20746506,-0.12258849,-0.066666667,1,never
+7401,Linares,7,Maule,Maule,maule,ns,HH,0.281,ns,1.9332961,False,103958,True,False,False,False,0,0,0,,-0.36721371,0.51553369,0.73333333,0.055555556,never
+7402,Colbún,7,Maule,Maule,maule,ns,HH,0.051,ns,1.812974,False,23479,True,False,False,False,1,0,1,2023,0.058804499,0.69770719,0.6,0.13611111,sporadic
+7403,Longaví,7,Maule,Maule,maule,ns,LH,0.013,ns,0.61322377,False,33666,True,False,False,False,2,0,2,2022,-0.31424579,0.55643646,0.6,0.13611111,emerging
+7404,Parral,7,Maule,Maule,maule,ns,HH,0.111,ns,1.505456,False,45583,True,False,False,False,0,0,0,,0.063283589,0.62965537,0.46666667,0.27222222,never
+7405,Retiro,7,Maule,Maule,maule,ns,LL,0.481,ns,0.84527608,False,21492,True,False,False,False,0,0,0,,-0.67880478,0.23021625,0.6,0.13611111,never
+7406,San Javier,7,Maule,Maule,maule,ns,LL,0.284,ns,0.81555283,False,51469,True,False,False,False,0,0,0,,-0.52987315,0.085909968,0.6,0.13611111,never
+7407,Villa Alegre,7,Maule,Maule,maule,ns,LH,0.079,ns,0.62368319,False,18036,True,False,False,False,1,0,1,2023,-0.41185843,0.55320499,0.6,0.13611111,sporadic
+7408,Yerbas Buenas,7,Maule,Maule,maule,ns,HH,0.139,ns,0.99354263,False,19800,True,False,False,False,0,0,0,,-0.17666457,0.30585256,0.6,0.13611111,never
+8101,Concepción,8,Biobío,Concepción,hot_conce,HH,HH,0.001,hot,1.4223503,False,239776,True,True,True,True,6,3,3,2019,1.1820901,1.7214361,0.6,0.13611111,persistent
+8102,Coronel,8,Biobío,Concepción,rest_biobio,ns,HH,0.028,ns,1.7964181,False,128941,True,True,False,True,2,0,2,2023,0.32871595,1.3966521,0.6,0.13611111,emerging
+8103,Chiguayante,8,Biobío,Concepción,rest_biobio,ns,HH,0.017,ns,1.159193,False,91963,True,True,True,True,3,2,1,2020,0.93898874,0.79629174,-0.066666667,1,receding
+8104,Florida,8,Biobío,Concepción,hot_conce,HH,HH,0.002,hot,1.4046417,False,11873,True,True,True,True,4,1,3,2021,0.68402675,1.1654161,0.86666667,0.016666667,emerging
+8105,Hualqui,8,Biobío,Concepción,rest_biobio,ns,HH,0.018,ns,1.1400797,False,26746,True,True,True,True,3,2,1,2019,0.91627539,0.48560919,-0.066666667,1,receding
+8106,Lota,8,Biobío,Concepción,rest_biobio,ns,HH,0.089,ns,1.9490859,False,45407,True,False,False,False,0,0,0,,-0.0049956937,1.882667,0.6,0.13611111,never
+8107,Penco,8,Biobío,Talcahuano,hot_conce,HH,HH,0.001,hot,1.8003013,False,50189,True,True,True,True,4,1,3,2021,0.87353023,2.5500454,0.73333333,0.055555556,emerging
+8108,San Pedro de la Paz,8,Biobío,Concepción,hot_conce,HH,HH,0.002,hot,1.2161001,False,153516,True,True,True,True,5,2,3,2019,1.3799495,1.5885284,0.33333333,0.46944444,persistent
+8109,Santa Juana,8,Biobío,Concepción,rest_biobio,ns,HH,0.01,ns,0.98587572,False,14890,True,True,False,True,2,0,2,2023,0.53058559,0.78981553,0.066666667,1,emerging
+8110,Talcahuano,8,Biobío,Talcahuano,hot_conce,HH,HH,0.002,hot,2.1941619,False,158167,True,True,True,True,6,3,3,2019,1.5958268,3.0641777,0.73333333,0.055555556,persistent
+8111,Tomé,8,Biobío,Talcahuano,rest_biobio,ns,HH,0.023,ns,1.8363801,False,59150,True,True,False,True,1,0,1,2024,0.077057509,2.0935117,0.6,0.13611111,sporadic
+8112,Hualpén,8,Biobío,Talcahuano,rest_biobio,ns,HH,0.004,ns,2.1932856,False,98055,True,True,True,True,6,3,3,2019,1.6698103,2.0972462,0.73333333,0.055555556,persistent
+8201,Lebu,8,Biobío,Arauco,rest_biobio,ns,LH,0.197,ns,0.56803553,False,27152,True,False,False,False,0,0,0,,0.30279958,-0.18723386,-0.2,0.71944444,never
+8202,Arauco,8,Biobío,Arauco,rest_biobio,ns,HH,0.038,ns,0.92561725,False,38941,True,True,False,True,2,0,2,2023,-0.056823507,0.98985334,0.73333333,0.055555556,emerging
+8203,Cañete,8,Biobío,Arauco,rest_biobio,ns,LH,0.049,ns,0.54042611,False,37443,True,False,False,False,2,0,2,2022,0.12805713,0.16299789,0.33333333,0.46944444,emerging
+8204,Contulmo,8,Biobío,Arauco,rest_biobio,ns,HL,0.42,ns,0.9385825,False,6355,True,False,False,False,0,0,0,,0.071890661,-0.26773752,0.066666667,1,never
+8205,Curanilahue,8,Biobío,Arauco,rest_biobio,ns,HH,0.256,ns,1.5850513,False,33942,True,False,False,False,0,0,0,,0.126618,0.16034622,0.33333333,0.46944444,never
+8206,Los Álamos,8,Biobío,Arauco,rest_biobio,ns,LH,0.081,ns,0.73567445,False,22953,True,False,False,False,2,0,2,2022,0.35045693,-0.033182081,0.066666667,1,emerging
+8207,Tirúa,8,Biobío,Arauco,rest_biobio,ns,LL,0.137,ns,0.454349,False,11105,True,False,False,False,0,0,0,,-0.9226077,-0.81488813,0.066666667,1,never
+8301,Los Ángeles,8,Biobío,Biobío,rest_biobio,ns,HH,0.01,ns,1.7833976,False,223751,True,True,True,False,2,1,1,2019,1.5757778,0.33665376,-0.6,0.13611111,sporadic
+8302,Antuco,8,Biobío,Biobío,rest_biobio,ns,HH,0.114,ns,0.99272442,False,4325,True,False,False,False,1,1,0,2019,0.96133352,0.0014778204,-0.33333333,0.46944444,sporadic
+8303,Cabrero,8,Biobío,Biobío,rest_biobio,ns,LH,0.013,ns,0.83707238,False,31102,True,False,True,False,4,3,1,2019,1.5898791,0.15559923,-0.73333333,0.055555556,receding
+8304,Laja,8,Biobío,Biobío,rest_biobio,ns,HH,0.087,ns,1.5498474,False,23921,True,False,True,False,3,3,0,2019,1.7088003,0.20546267,-0.73333333,0.055555556,receding
+8305,Mulchén,8,Biobío,Biobío,rest_biobio,ns,HH,0.127,ns,1.1419547,False,31122,True,False,False,False,0,0,0,,0.66179202,0.22319747,-0.86666667,0.016666667,never
+8306,Nacimiento,8,Biobío,Biobío,rest_biobio,LH,LH,0.002,hot,0.6886956,False,28028,True,False,False,False,6,3,3,2019,1.0617084,0.76440155,-0.066666667,1,persistent
+8307,Negrete,8,Biobío,Biobío,rest_biobio,ns,HH,0.077,ns,1.2440468,False,10574,True,False,True,False,2,2,0,2019,1.2192077,0.4839041,-0.6,0.13611111,receding
+8308,Quilaco,8,Biobío,Biobío,rest_biobio,ns,LL,0.471,ns,0.59920074,False,4186,True,False,False,False,0,0,0,,-0.049244778,-0.37029396,-0.2,0.71944444,never
+8309,Quilleco,8,Biobío,Biobío,rest_biobio,ns,HH,0.029,ns,1.2829596,False,9986,True,True,True,False,2,2,0,2019,2.54885,0.4093641,-0.46666667,0.27222222,receding
+8310,San Rosendo,8,Biobío,Biobío,rest_biobio,ns,LH,0.029,ns,0.61398684,False,3553,True,False,True,False,2,1,1,2021,0.86294635,0.052710857,-0.46666667,0.27222222,sporadic
+8311,Santa Bárbara,8,Biobío,Biobío,rest_biobio,ns,HH,0.127,ns,1.0109465,False,14671,True,False,False,False,2,2,0,2019,1.2907453,-0.005713951,-0.6,0.13611111,receding
+8312,Tucapel,8,Biobío,Biobío,rest_biobio,ns,HH,0.018,ns,1.4192133,False,15428,True,True,True,False,2,2,0,2019,2.4170621,0.62275672,-0.46666667,0.27222222,receding
+8313,Yumbel,8,Biobío,Biobío,rest_biobio,ns,HH,0.029,ns,1.5397827,False,22210,True,True,True,False,2,2,0,2019,1.8129505,0.15490525,-0.73333333,0.055555556,receding
+8314,Alto Biobío,8,Biobío,Biobío,rest_biobio,ns,LL,0.486,ns,0.59529223,False,6804,True,False,False,False,0,0,0,,-0.012285778,-0.24201671,-0.33333333,0.46944444,never
+9101,Temuco,9,La Araucanía,Araucanía Sur,araucania,ns,HH,0.443,ns,1.2680342,False,309696,True,False,False,False,0,0,0,,-0.26458851,0.48240845,0.6,0.13611111,never
+9102,Carahue,9,La Araucanía,Araucanía Sur,araucania,ns,LL,0.123,ns,0.49196932,False,25515,True,False,False,False,0,0,0,,-0.77350228,-0.38589077,0.33333333,0.46944444,never
+9103,Cunco,9,La Araucanía,Araucanía Sur,araucania,ns,LL,0.209,ns,0.6721867,False,18068,True,False,False,False,0,0,0,,-0.30478008,-0.046434422,0.2,0.71944444,never
+9104,Curarrehue,9,La Araucanía,Araucanía Sur,araucania,ns,LL,0.029,ns,0.3994147,False,7873,True,False,False,False,0,0,0,,-0.62958175,-0.58947673,-0.2,0.71944444,never
+9105,Freire,9,La Araucanía,Araucanía Sur,araucania,ns,LH,0.27,ns,0.7315089,False,25488,True,False,False,False,0,0,0,,-0.18127618,0.59649105,0.2,0.71944444,never
+9106,Galvarino,9,La Araucanía,Araucanía Sur,araucania,ns,LH,0.329,ns,0.57172851,False,12568,True,False,False,False,0,0,0,,-0.28946438,0.36388708,0.73333333,0.055555556,never
+9107,Gorbea,9,La Araucanía,Araucanía Sur,araucania,ns,LH,0.328,ns,0.71275731,False,15076,True,False,False,False,0,0,0,,0.078189613,0.27651248,0.2,0.71944444,never
+9108,Lautaro,9,La Araucanía,Araucanía Sur,araucania,ns,HH,0.158,ns,1.6431343,False,41884,True,False,False,False,1,1,0,2020,0.5300161,0.5981381,0.066666667,1,sporadic
+9109,Loncoche,9,La Araucanía,Araucanía Sur,araucania,ns,LL,0.472,ns,0.77995417,False,24785,True,False,False,False,0,0,0,,0.11899656,0.1622245,-0.066666667,1,never
+9110,Melipeuco,9,La Araucanía,Araucanía Sur,araucania,ns,LL,0.162,ns,0.43497087,False,6319,True,False,False,False,0,0,0,,-0.22420677,-0.46959077,-0.6,0.13611111,never
+9111,Nueva Imperial,9,La Araucanía,Araucanía Sur,araucania,ns,HL,0.155,ns,1.0736007,False,34151,True,False,False,False,0,0,0,,-0.62702233,0.025258103,0.46666667,0.27222222,never
+9112,Padre Las Casas,9,La Araucanía,Araucanía Sur,araucania,ns,LH,0.451,ns,0.71491362,False,85373,True,False,False,False,0,0,0,,-0.32645765,0.17257984,0.33333333,0.46944444,never
+9113,Perquenco,9,La Araucanía,Araucanía Sur,araucania,ns,HH,0.089,ns,0.96722669,False,7269,True,False,False,False,2,1,1,2020,0.34523627,0.81074695,0.2,0.71944444,sporadic
+9114,Pitrufquén,9,La Araucanía,Araucanía Sur,araucania,ns,HL,0.475,ns,1.4946498,False,26617,True,False,False,False,0,0,0,,-0.015815705,0.52031146,0.33333333,0.46944444,never
+9115,Pucón,9,La Araucanía,Araucanía Sur,araucania,ns,LL,0.27,ns,0.71696151,False,30712,True,False,False,False,0,0,0,,-0.41696624,0.0070762517,-0.066666667,1,never
+9116,Saavedra,9,La Araucanía,Araucanía Sur,araucania,ns,HL,0.029,ns,0.99855379,False,12660,True,False,False,False,0,0,0,,-0.8917288,-0.64427038,0.33333333,0.46944444,never
+9117,Teodoro Schmidt,9,La Araucanía,Araucanía Sur,araucania,ns,LH,0.285,ns,0.40283144,False,15744,True,False,False,False,0,0,0,,-0.47218613,0.27486851,1,0.0027777778,never
+9118,Toltén,9,La Araucanía,Araucanía Sur,araucania,ns,HL,0.352,ns,1.0317419,False,9937,True,False,False,False,0,0,0,,-0.023703747,0.064012037,0.2,0.71944444,never
+9119,Vilcún,9,La Araucanía,Araucanía Sur,araucania,ns,LH,0.369,ns,0.72380517,False,32742,True,False,False,False,0,0,0,,-0.14534752,0.22290158,0.33333333,0.46944444,never
+9120,Villarrica,9,La Araucanía,Araucanía Sur,araucania,ns,HL,0.347,ns,1.5114907,False,60675,True,False,False,False,0,0,0,,-0.17674536,0.51899014,0.2,0.71944444,never
+9121,Cholchol,9,La Araucanía,Araucanía Sur,araucania,ns,LL,0.356,ns,0.65318519,False,12647,True,False,False,False,0,0,0,,-0.41213893,0.0046261478,0.33333333,0.46944444,never
+9201,Angol,9,La Araucanía,Araucanía Norte,araucania,ns,HH,0.303,ns,1.9901614,False,56797,True,False,False,False,0,0,0,,0.200961,0.021774698,0.2,0.71944444,never
+9202,Collipulli,9,La Araucanía,Araucanía Norte,araucania,ns,LH,0.029,ns,0.63980593,False,26558,True,False,False,False,2,1,1,2020,0.29266974,0.23361501,-0.066666667,1,sporadic
+9203,Curacautín,9,La Araucanía,Araucanía Norte,araucania,ns,LH,0.264,ns,0.83601008,False,18211,True,False,False,False,0,0,0,,0.048982104,0.26922541,-0.066666667,1,never
+9204,Ercilla,9,La Araucanía,Araucanía Norte,araucania,ns,HH,0.051,ns,1.0092931,False,8387,True,False,False,False,2,1,1,2020,0.18777203,0.46485598,-0.066666667,1,sporadic
+9205,Lonquimay,9,La Araucanía,Araucanía Norte,araucania,ns,HL,0.077,ns,0.902789,False,11109,True,False,False,False,0,0,0,,-0.13038342,-0.45789358,-0.6,0.13611111,never
+9206,Los Sauces,9,La Araucanía,Araucanía Norte,araucania,ns,LH,0.128,ns,0.8508385,False,7468,True,False,False,False,2,0,2,2022,-0.19879118,0.32964958,0.46666667,0.27222222,emerging
+9207,Lumaco,9,La Araucanía,Araucanía Norte,araucania,ns,LL,0.249,ns,0.59496762,False,9916,True,False,False,False,0,0,0,,-0.26640457,-0.13109292,0.46666667,0.27222222,never
+9208,Purén,9,La Araucanía,Araucanía Norte,araucania,ns,HH,0.251,ns,1.2853266,False,12103,True,False,False,False,0,0,0,,0.13504636,0.16548554,0.33333333,0.46944444,never
+9209,Renaico,9,La Araucanía,Araucanía Norte,araucania,ns,HH,0.078,ns,1.0981408,False,11002,True,False,False,False,1,0,1,2022,-0.17848981,0.41562542,0.46666667,0.27222222,sporadic
+9210,Traiguén,9,La Araucanía,Araucanía Norte,araucania,ns,LH,0.265,ns,0.56094104,False,19260,True,False,False,False,0,0,0,,0.36531041,0.057881497,-0.33333333,0.46944444,never
+9211,Victoria,9,La Araucanía,Araucanía Norte,araucania,ns,HH,0.313,ns,1.8666187,False,35554,True,False,False,False,0,0,0,,0.11361784,0.37833571,0.33333333,0.46944444,never
+10101,Puerto Montt,10,Los Lagos,Reloncaví,rest_chile,ns,HL,0.061,ns,0.99645283,False,280955,False,False,False,False,,,,,,,,,
+10102,Calbuco,10,Los Lagos,Reloncaví,rest_chile,ns,LL,0.266,ns,0.72348011,False,37626,False,False,False,False,,,,,,,,,
+10103,Cochamó,10,Los Lagos,Reloncaví,rest_chile,ns,LL,0.436,ns,0.76809901,False,3947,False,False,False,False,,,,,,,,,
+10104,Fresia,10,Los Lagos,Reloncaví,rest_chile,ns,LH,0.194,ns,0.38827358,False,12571,False,False,False,False,,,,,,,,,
+10105,Frutillar,10,Los Lagos,Reloncaví,rest_chile,ns,HL,0.153,ns,2.0256473,False,20817,False,False,False,False,,,,,,,,,
+10106,Los Muermos,10,Los Lagos,Reloncaví,rest_chile,ns,LL,0.053,ns,0.68824387,False,17832,False,False,False,False,,,,,,,,,
+10107,Llanquihue,10,Los Lagos,Reloncaví,rest_chile,ns,LH,0.384,ns,0.73799137,False,18863,False,False,False,False,,,,,,,,,
+10108,Maullín,10,Los Lagos,Reloncaví,rest_chile,ns,LL,0.417,ns,0.35603162,False,14735,False,False,False,False,,,,,,,,,
+10109,Puerto Varas,10,Los Lagos,Reloncaví,rest_chile,ns,LH,0.126,ns,0.58478358,False,51316,False,False,False,False,,,,,,,,,
+10201,Castro,10,Los Lagos,Chiloé,rest_chile,ns,HL,0.141,ns,1.4658585,False,48727,False,False,False,False,,,,,,,,,
+10202,Ancud,10,Los Lagos,Chiloé,rest_chile,ns,LL,0.265,ns,0.43742153,False,42524,False,False,False,False,,,,,,,,,
+10203,Chonchi,10,Los Lagos,Chiloé,rest_chile,ns,LH,0.392,ns,0.37942897,False,16267,False,False,False,False,,,,,,,,,
+10204,Curaco de Vélez,10,Los Lagos,Chiloé,rest_chile,ns,HL,0.471,ns,0.97369433,False,4135,False,False,False,False,,,,,,,,,
+10205,Dalcahue,10,Los Lagos,Chiloé,rest_chile,ns,LL,0.481,ns,0.70561004,False,15456,False,False,False,False,,,,,,,,,
+10206,Puqueldón,10,Los Lagos,Chiloé,rest_chile,ns,LH,0.113,ns,0.80297566,False,4188,False,False,False,False,,,,,,,,,
+10207,Queilén,10,Los Lagos,Chiloé,rest_chile,ns,LL,0.063,ns,0.65906831,False,5542,False,False,False,False,,,,,,,,,
+10208,Quellón,10,Los Lagos,Chiloé,rest_chile,ns,LL,0.063,ns,0.66061234,False,30136,False,False,False,False,,,,,,,,,
+10209,Quemchi,10,Los Lagos,Chiloé,rest_chile,ns,LL,0.121,ns,0.6455848,False,8754,False,False,False,False,,,,,,,,,
+10210,Quinchao,10,Los Lagos,Chiloé,rest_chile,ns,LH,0.32,ns,0.73901086,False,8186,False,False,False,False,,,,,,,,,
+10301,Osorno,10,Los Lagos,Osorno,rest_chile,ns,HH,0.138,ns,1.6556835,False,176304,False,False,False,False,,,,,,,,,
+10302,Puerto Octay,10,Los Lagos,Osorno,rest_chile,ns,HH,0.051,ns,0.94368486,False,9056,False,False,False,False,,,,,,,,,
+10303,Purranque,10,Los Lagos,Osorno,rest_chile,ns,LH,0.256,ns,0.81940918,False,20968,False,False,False,False,,,,,,,,,
+10304,Puyehue,10,Los Lagos,Osorno,rest_chile,ns,HL,0.475,ns,1.2935226,False,11818,False,False,False,False,,,,,,,,,
+10305,Río Negro,10,Los Lagos,Osorno,rest_chile,ns,LH,0.045,ns,0.69580801,False,14085,False,False,False,False,,,,,,,,,
+10306,San Juan de la Costa,10,Los Lagos,Osorno,rest_chile,ns,HH,0.417,ns,1.6249741,False,7424,False,False,False,False,,,,,,,,,
+10307,San Pablo,10,Los Lagos,Osorno,rest_chile,ns,LH,0.143,ns,0.82684508,False,10537,False,False,False,False,,,,,,,,,
+10401,Chaitén,10,Los Lagos,Reloncaví,rest_chile,ns,LL,0.479,ns,0.62398015,False,5078,False,False,False,False,,,,,,,,,
+10402,Futaleufú,10,Los Lagos,Reloncaví,rest_chile,ns,HL,0.236,ns,1.1129178,False,2912,False,False,False,False,,,,,,,,,
+10403,Hualaihué,10,Los Lagos,Reloncaví,rest_chile,ns,LL,0.303,ns,0.8620695,False,9586,False,False,False,False,,,,,,,,,
+10404,Palena,10,Los Lagos,Reloncaví,rest_chile,ns,LL,0.473,ns,0.67896126,False,1826,False,False,False,False,,,,,,,,,
+11101,Coyhaique,11,Aysén,Aysén,rest_chile,ns,HL,0.451,ns,1.524678,False,62046,False,False,False,False,,,,,,,,,
+11102,Lago Verde,11,Aysén,Aysén,rest_chile,ns,LH,0.272,ns,0.81166825,False,914,False,False,False,False,,,,,,,,,
+11201,Aysén,11,Aysén,Aysén,rest_chile,ns,HH,0.193,ns,1.0567839,False,25218,False,False,False,False,,,,,,,,,
+11202,Cisnes,11,Aysén,Aysén,rest_chile,ns,LH,0.441,ns,0.85418698,False,5872,False,False,False,False,,,,,,,,,
+11203,Guaitecas,11,Aysén,Aysén,rest_chile,ns,LL,0.413,ns,0.65677887,False,1611,False,False,False,False,,,,,,,,,
+11301,Cochrane,11,Aysén,Aysén,rest_chile,ns,HH,0.136,ns,1.0068268,False,3741,False,False,False,False,,,,,,,,,
+11302,O'Higgins,11,Aysén,Aysén,rest_chile,ns,HH,0.439,ns,1.2519802,False,675,False,False,False,False,,,,,,,,,
+11303,Tortel,11,Aysén,Aysén,rest_chile,ns,LH,0.377,ns,0.84233299,False,585,False,False,False,False,,,,,,,,,
+11401,Chile Chico,11,Aysén,Aysén,rest_chile,ns,HH,0.455,ns,1.2853477,False,5163,False,False,False,False,,,,,,,,,
+11402,Río Ibáñez,11,Aysén,Aysén,rest_chile,ns,LH,0.064,ns,0.60525673,False,2713,False,False,False,False,,,,,,,,,
+12101,Punta Arenas,12,Magallanes,Magallanes,rest_chile,ns,HH,0.295,ns,1.9197602,False,145713,False,False,False,False,,,,,,,,,
+12102,Laguna Blanca,12,Magallanes,Magallanes,rest_chile,ns,HH,0.086,ns,0.94331481,False,248,False,False,False,False,,,,,,,,,
+12103,Río Verde,12,Magallanes,Magallanes,rest_chile,ns,HL,0.483,ns,0.98103985,False,205,False,False,False,False,,,,,,,,,
+12104,San Gregorio,12,Magallanes,Magallanes,rest_chile,ns,HH,0.053,ns,1.0709005,False,651,False,False,False,False,,,,,,,,,
+12201,Cabo de Hornos,12,Magallanes,Magallanes,rest_chile,,,,,,True,1968,False,False,False,False,,,,,,,,,
+12202,Antártica,12,Magallanes,Magallanes,rest_chile,,,,,,True,151,False,False,False,False,,,,,,,,,
+12301,Porvenir,12,Magallanes,Magallanes,rest_chile,ns,HH,0.419,ns,1.0486176,False,7637,False,False,False,False,,,,,,,,,
+12302,Primavera,12,Magallanes,Magallanes,rest_chile,ns,LH,0.285,ns,0.86640457,False,674,False,False,False,False,,,,,,,,,
+12303,Timaukel,12,Magallanes,Magallanes,rest_chile,ns,HH,0.285,ns,0.94817266,False,276,False,False,False,False,,,,,,,,,
+12401,Natales,12,Magallanes,Magallanes,rest_chile,ns,LH,0.276,ns,0.76257256,False,24631,False,False,False,False,,,,,,,,,
+12402,Torres del Paine,12,Magallanes,Magallanes,rest_chile,ns,LL,0.497,ns,0.86903355,False,1081,False,False,False,False,,,,,,,,,
+13101,Santiago,13,Metropolitana,Metropolitano Central,rest_chile,ns,HL,0.336,ns,1.2438389,False,544388,False,False,False,False,,,,,,,,,
+13102,Cerrillos,13,Metropolitana,Metropolitano Central,rest_chile,ns,LH,0.224,ns,0.78632128,False,90182,False,False,False,False,,,,,,,,,
+13103,Cerro Navia,13,Metropolitana,Metropolitano Occidente,rest_chile,ns,LL,0.034,ns,0.51103347,False,139632,False,False,False,False,,,,,,,,,
+13104,Conchalí,13,Metropolitana,Metropolitano Norte,rest_chile,ns,LL,0.059,ns,0.68186883,False,136674,False,False,False,False,,,,,,,,,
+13105,El Bosque,13,Metropolitana,Metropolitano Sur,rest_chile,ns,HH,0.382,ns,1.2731864,False,169855,False,False,False,False,,,,,,,,,
+13106,Estación Central,13,Metropolitana,Metropolitano Central,rest_chile,ns,HL,0.319,ns,0.90088674,False,221901,False,False,False,False,,,,,,,,,
+13107,Huechuraba,13,Metropolitana,Metropolitano Norte,rest_chile,LL,LL,0.001,cold,0.53484893,False,118327,False,False,False,False,,,,,,,,,
+13108,Independencia,13,Metropolitana,Metropolitano Norte,rest_chile,ns,LL,0.371,ns,0.82590159,False,153624,False,False,False,False,,,,,,,,,
+13109,La Cisterna,13,Metropolitana,Metropolitano Sur,rest_chile,ns,LH,0.137,ns,0.87149972,False,101401,False,False,False,False,,,,,,,,,
+13110,La Florida,13,Metropolitana,Metropolitano Sur Oriente,rest_chile,ns,HH,0.26,ns,1.0732871,False,407297,False,False,False,False,,,,,,,,,
+13111,La Granja,13,Metropolitana,Metropolitano Sur Oriente,rest_chile,ns,HH,0.291,ns,1.094094,False,119321,False,False,False,False,,,,,,,,,
+13112,La Pintana,13,Metropolitana,Metropolitano Sur Oriente,rest_chile,ns,LH,0.059,ns,0.73842367,False,188980,False,False,False,False,,,,,,,,,
+13113,La Reina,13,Metropolitana,Metropolitano Oriente,rest_chile,ns,LL,0.011,ns,0.37589071,False,99212,False,False,False,False,,,,,,,,,
+13114,Las Condes,13,Metropolitana,Metropolitano Oriente,rest_chile,ns,LL,0.005,ns,0.16471773,False,343632,False,False,False,False,,,,,,,,,
+13115,Lo Barnechea,13,Metropolitana,Metropolitano Oriente,rest_chile,LL,LL,0.001,cold,0.16858533,False,131053,False,False,False,False,,,,,,,,,
+13116,Lo Espejo,13,Metropolitana,Metropolitano Sur,rest_chile,ns,HH,0.313,ns,1.3034626,False,100694,False,False,False,False,,,,,,,,,
+13117,Lo Prado,13,Metropolitana,Metropolitano Occidente,rest_chile,ns,LL,0.097,ns,0.544444,False,102078,False,False,False,False,,,,,,,,,
+13118,Macul,13,Metropolitana,Metropolitano Oriente,rest_chile,ns,LL,0.481,ns,0.66062863,False,138361,False,False,False,False,,,,,,,,,
+13119,Maipú,13,Metropolitana,Metropolitano Central,rest_chile,ns,LL,0.095,ns,0.64659327,False,586812,False,False,False,False,,,,,,,,,
+13120,Ñuñoa,13,Metropolitana,Metropolitano Oriente,rest_chile,ns,LL,0.302,ns,0.57168007,False,266906,False,False,False,False,,,,,,,,,
+13121,Pedro Aguirre Cerda,13,Metropolitana,Metropolitano Sur,rest_chile,ns,HH,0.243,ns,1.2220086,False,104462,False,False,False,False,,,,,,,,,
+13122,Peñalolén,13,Metropolitana,Metropolitano Oriente,rest_chile,ns,LL,0.083,ns,0.62234545,False,272913,False,False,False,False,,,,,,,,,
+13123,Providencia,13,Metropolitana,Metropolitano Oriente,rest_chile,ns,LL,0.006,ns,0.63928883,False,164009,False,False,False,False,,,,,,,,,
+13124,Pudahuel,13,Metropolitana,Metropolitano Occidente,rest_chile,ns,LL,0.014,ns,0.55800891,False,261596,False,False,False,False,,,,,,,,,
+13125,Quilicura,13,Metropolitana,Metropolitano Norte,rest_chile,ns,LL,0.01,ns,0.50180175,False,275744,False,False,False,False,,,,,,,,,
+13126,Quinta Normal,13,Metropolitana,Metropolitano Occidente,rest_chile,ns,LL,0.273,ns,0.57639687,False,141823,False,False,False,False,,,,,,,,,
+13127,Recoleta,13,Metropolitana,Metropolitano Norte,rest_chile,ns,LL,0.113,ns,0.66975442,False,196856,False,False,False,False,,,,,,,,,
+13128,Renca,13,Metropolitana,Metropolitano Occidente,rest_chile,ns,LL,0.038,ns,0.56087043,False,163102,False,False,False,False,,,,,,,,,
+13129,San Joaquín,13,Metropolitana,Metropolitano Sur,rest_chile,ns,HH,0.423,ns,1.1552282,False,103118,False,False,False,False,,,,,,,,,
+13130,San Miguel,13,Metropolitana,Metropolitano Sur,rest_chile,ns,LH,0.084,ns,0.74250899,False,145424,False,False,False,False,,,,,,,,,
+13131,San Ramón,13,Metropolitana,Metropolitano Sur Oriente,rest_chile,ns,HH,0.342,ns,1.1290596,False,83695,False,False,False,False,,,,,,,,,
+13132,Vitacura,13,Metropolitana,Metropolitano Oriente,rest_chile,LL,LL,0.001,cold,0.15379309,False,97049,False,False,False,False,,,,,,,,,
+13201,Puente Alto,13,Metropolitana,Metropolitano Sur Oriente,rest_chile,ns,HH,0.348,ns,1.4329953,False,667904,False,False,False,False,,,,,,,,,
+13202,Pirque,13,Metropolitana,Metropolitano Sur Oriente,rest_chile,ns,LH,0.294,ns,0.8050678,False,33021,False,False,False,False,,,,,,,,,
+13203,San José de Maipo,13,Metropolitana,Metropolitano Sur Oriente,rest_chile,ns,HL,0.022,ns,1.1056548,False,19519,False,False,False,False,,,,,,,,,
+13301,Colina,13,Metropolitana,Metropolitano Norte,rest_chile,LL,LL,0.001,cold,0.33425811,False,197370,False,False,False,False,,,,,,,,,
+13302,Lampa,13,Metropolitana,Metropolitano Norte,rest_chile,ns,LL,0.043,ns,0.66377633,False,143032,False,False,False,False,,,,,,,,,
+13303,Tiltil,13,Metropolitana,Metropolitano Norte,rest_chile,ns,LL,0.095,ns,0.59515592,False,22482,False,False,False,False,,,,,,,,,
+13401,San Bernardo,13,Metropolitana,Metropolitano Sur,rest_chile,ns,HL,0.47,ns,0.98178603,False,348640,False,False,False,False,,,,,,,,,
+13402,Buin,13,Metropolitana,Metropolitano Sur,rest_chile,ns,HH,0.401,ns,0.9125464,False,117982,False,False,False,False,,,,,,,,,
+13403,Calera de Tango,13,Metropolitana,Metropolitano Sur,rest_chile,ns,LL,0.075,ns,0.55226051,False,30283,False,False,False,False,,,,,,,,,
+13404,Paine,13,Metropolitana,Metropolitano Sur,rest_chile,ns,LL,0.134,ns,0.87408602,False,88317,False,False,False,False,,,,,,,,,
+13501,Melipilla,13,Metropolitana,Metropolitano Occidente,rest_chile,ns,LL,0.01,ns,0.74660392,False,148899,False,False,False,False,,,,,,,,,
+13502,Alhué,13,Metropolitana,Metropolitano Occidente,rest_chile,ns,LL,0.209,ns,0.67211665,False,7856,False,False,False,False,,,,,,,,,
+13503,Curacaví,13,Metropolitana,Metropolitano Occidente,rest_chile,ns,LL,0.069,ns,0.61025122,False,38367,False,False,False,False,,,,,,,,,
+13504,María Pinto,13,Metropolitana,Metropolitano Occidente,rest_chile,ns,LL,0.305,ns,0.55178034,False,15669,False,False,False,False,,,,,,,,,
+13505,San Pedro,13,Metropolitana,Metropolitano Occidente,rest_chile,ns,LL,0.216,ns,0.46965786,False,12544,False,False,False,False,,,,,,,,,
+13601,Talagante,13,Metropolitana,Metropolitano Occidente,rest_chile,ns,LL,0.084,ns,0.74011491,False,85514,False,False,False,False,,,,,,,,,
+13602,El Monte,13,Metropolitana,Metropolitano Occidente,rest_chile,ns,LL,0.07,ns,0.72704883,False,42233,False,False,False,False,,,,,,,,,
+13603,Isla de Maipo,13,Metropolitana,Metropolitano Occidente,rest_chile,ns,LL,0.413,ns,0.50712576,False,42393,False,False,False,False,,,,,,,,,
+13604,Padre Hurtado,13,Metropolitana,Metropolitano Occidente,rest_chile,ns,LL,0.042,ns,0.35014724,False,81743,False,False,False,False,,,,,,,,,
+13605,Peñaflor,13,Metropolitana,Metropolitano Occidente,rest_chile,ns,LL,0.063,ns,0.43495381,False,106840,False,False,False,False,,,,,,,,,
+14101,Valdivia,14,Los Ríos,Los Ríos,rest_chile,ns,HL,0.493,ns,1.1662745,False,182086,False,False,False,False,,,,,,,,,
+14102,Corral,14,Los Ríos,Los Ríos,rest_chile,ns,HL,0.272,ns,1.2836995,False,5424,False,False,False,False,,,,,,,,,
+14103,Lanco,14,Los Ríos,Los Ríos,rest_chile,ns,LL,0.282,ns,0.5020181,False,18050,False,False,False,False,,,,,,,,,
+14104,Los Lagos,14,Los Ríos,Los Ríos,rest_chile,ns,LL,0.378,ns,0.69569202,False,20520,False,False,False,False,,,,,,,,,
+14105,Máfil,14,Los Ríos,Los Ríos,rest_chile,ns,HL,0.109,ns,1.2691214,False,7375,False,False,False,False,,,,,,,,,
+14106,Mariquina,14,Los Ríos,Los Ríos,rest_chile,ns,LH,0.404,ns,0.53673218,False,24006,False,False,False,False,,,,,,,,,
+14107,Paillaco,14,Los Ríos,Los Ríos,rest_chile,ns,LL,0.443,ns,0.5629407,False,20942,False,False,False,False,,,,,,,,,
+14108,Panguipulli,14,Los Ríos,Los Ríos,rest_chile,ns,LL,0.34,ns,0.41755964,False,36220,False,False,False,False,,,,,,,,,
+14201,La Unión,14,Los Ríos,Los Ríos,rest_chile,ns,LL,0.472,ns,0.43156312,False,39705,False,False,False,False,,,,,,,,,
+14202,Futrono,14,Los Ríos,Los Ríos,rest_chile,ns,LL,0.024,ns,0.62070215,False,15188,False,False,False,False,,,,,,,,,
+14203,Lago Ranco,14,Los Ríos,Los Ríos,rest_chile,ns,LL,0.016,ns,0.72546975,False,10272,False,False,False,False,,,,,,,,,
+14204,Río Bueno,14,Los Ríos,Los Ríos,rest_chile,ns,LL,0.414,ns,0.37449288,False,32998,False,False,False,False,,,,,,,,,
+15101,Arica,15,Arica y Parinacota,Arica y Parinacota,rest_chile,ns,HL,0.291,ns,1.6825507,False,257163,False,False,False,False,,,,,,,,,
+15102,Camarones,15,Arica y Parinacota,Arica y Parinacota,rest_chile,ns,LH,0.341,ns,0.77480193,False,1246,False,False,False,False,,,,,,,,,
+15201,Putre,15,Arica y Parinacota,Arica y Parinacota,rest_chile,ns,LH,0.266,ns,0.5692987,False,2569,False,False,False,False,,,,,,,,,
+15202,General Lagos,15,Arica y Parinacota,Arica y Parinacota,rest_chile,ns,LH,0.192,ns,0.84211071,False,801,False,False,False,False,,,,,,,,,
+16101,Chillán,16,Ñuble,Ñuble,rest_nuble,ns,HH,0.003,ns,2.6085647,False,204091,True,True,True,True,4,1,3,2021,0.5749407,0.88576112,0.066666667,1,emerging
+16102,Bulnes,16,Ñuble,Ñuble,rest_nuble,ns,HH,0.031,ns,1.3568348,False,22754,True,True,True,False,2,2,0,2019,1.1284491,0.39337562,-0.46666667,0.27222222,receding
+16103,Chillán Viejo,16,Ñuble,Ñuble,rest_nuble,ns,LH,0.005,ns,0.6888195,False,35580,True,False,True,False,5,2,3,2019,1.3190502,0.7525887,-0.2,0.71944444,persistent
+16104,El Carmen,16,Ñuble,Ñuble,rest_nuble,ns,HH,0.235,ns,1.1961426,False,12197,True,False,False,False,0,0,0,,0.29610402,-0.015832909,-0.066666667,1,never
+16105,Pemuco,16,Ñuble,Ñuble,rest_nuble,ns,HH,0.088,ns,0.94744081,False,8583,True,False,False,False,0,0,0,,0.48515433,0.00078875765,-0.33333333,0.46944444,never
+16106,Pinto,16,Ñuble,Ñuble,rest_nuble,ns,HH,0.013,ns,0.90137959,False,12179,True,True,True,True,5,3,2,2019,0.7176478,0.3517023,-0.066666667,1,persistent
+16107,Quillón,16,Ñuble,Ñuble,rest_nuble,ns,HH,0.004,ns,1.1427346,False,19304,True,True,True,True,4,2,2,2019,1.3474506,0.50623536,-0.33333333,0.46944444,persistent
+16108,San Ignacio,16,Ñuble,Ñuble,rest_nuble,ns,HH,0.014,ns,0.90509031,False,16600,True,True,True,False,5,3,2,2019,1.0474321,0.34891945,-0.33333333,0.46944444,persistent
+16109,Yungay,16,Ñuble,Ñuble,rest_nuble,ns,HH,0.076,ns,1.3563352,False,18835,True,False,True,False,3,2,1,2019,1.5082424,0.13411083,-0.6,0.13611111,receding
+16201,Quirihue,16,Ñuble,Ñuble,rest_nuble,ns,HH,0.097,ns,1.0001268,False,12241,True,False,False,False,0,0,0,,-0.22248947,0.14642128,0.46666667,0.27222222,never
+16202,Cobquecura,16,Ñuble,Ñuble,rest_nuble,ns,HL,0.493,ns,1.4874297,False,5224,True,False,False,False,0,0,0,,-0.27909736,0.077066569,0.2,0.71944444,never
+16203,Coelemu,16,Ñuble,Ñuble,rest_nuble,ns,HH,0.037,ns,1.1413392,False,16901,True,True,False,True,1,0,1,2022,-0.21876164,0.76829761,0.73333333,0.055555556,sporadic
+16204,Ninhue,16,Ñuble,Ñuble,hot_nuble,HH,HH,0.001,hot,1.3597865,False,5353,True,True,False,True,4,1,3,2021,-0.10551903,0.93459655,0.33333333,0.46944444,emerging
+16205,Portezuelo,16,Ñuble,Ñuble,hot_nuble,HH,HH,0.001,hot,1.0764119,False,4876,True,True,True,False,5,2,3,2019,0.80010991,0.71679875,0.066666667,1,persistent
+16206,Ránquil,16,Ñuble,Ñuble,hot_nuble,HH,HH,0.001,hot,1.027899,False,6293,True,True,False,True,5,2,3,2019,1.0149093,1.1800025,0.46666667,0.27222222,persistent
+16207,Treguaco,16,Ñuble,Ñuble,rest_nuble,ns,HH,0.056,ns,1.3324201,False,5766,True,False,False,True,0,0,0,,-0.023754673,0.14767345,0.33333333,0.46944444,never
+16301,San Carlos,16,Ñuble,Ñuble,hot_nuble,HH,HH,0.001,hot,2.784223,False,57061,True,True,False,True,5,2,3,2019,0.7414834,1.5982047,0.46666667,0.27222222,persistent
+16302,Coihueco,16,Ñuble,Ñuble,hot_nuble,HH,HH,0.001,hot,1.1943898,False,29067,True,True,True,True,6,3,3,2019,1.0765497,1.6094202,0.46666667,0.27222222,persistent
+16303,Ñiquén,16,Ñuble,Ñuble,rest_nuble,ns,HH,0.004,ns,1.456768,False,11526,True,True,False,True,3,1,2,2021,0.21834152,1.8595959,0.86666667,0.016666667,emerging
+16304,San Fabián,16,Ñuble,Ñuble,hot_nuble,HH,HH,0.001,hot,1.378311,False,4793,True,True,True,True,4,1,3,2021,0.33897255,1.7038489,0.86666667,0.016666667,emerging
+16305,San Nicolás,16,Ñuble,Ñuble,hot_nuble,HH,HH,0.001,hot,2.2777249,False,12487,True,True,True,True,6,3,3,2019,1.1778505,1.779155,0.066666667,1,persistent

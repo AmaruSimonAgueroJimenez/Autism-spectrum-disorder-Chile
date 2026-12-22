@@ -1,0 +1,225 @@
+group,year,quarter,n_episodes,n_eligible,depth_mean,rate
+Chile,2019,1,279983,530,4.274781,189.29721
+Chile,2019,2,296995,560,4.3648277,188.55536
+Chile,2019,3,300195,609,4.4176485,202.86814
+Chile,2019,4,274284,635,4.4891463,231.51186
+Chile,2020,1,242846,583,4.792564,240.06984
+Chile,2020,2,152455,263,5.5394969,172.50992
+Chile,2020,3,181988,315,5.5470086,173.08834
+Chile,2020,4,204623,448,5.1592881,218.93922
+Chile,2021,1,193464,449,5.4800635,232.08452
+Chile,2021,2,188568,553,6.0082835,293.26291
+Chile,2021,3,211515,648,5.5485568,306.36125
+Chile,2021,4,223362,717,5.249765,321.00357
+Chile,2022,1,207979,732,5.5301353,351.95861
+Chile,2022,2,233675,958,5.3177533,409.97111
+Chile,2022,3,241889,977,5.4181753,403.90427
+Chile,2022,4,249296,1192,5.2818697,478.14646
+Chile,2023,1,247400,1280,5.4167542,517.38076
+Chile,2023,2,265954,1523,5.4485287,572.65542
+Chile,2023,3,264272,1684,5.5891922,637.22226
+Chile,2023,4,261961,1936,5.5922332,739.04131
+Chile,2024,1,261995,1833,5.7081891,699.63167
+Chile,2024,2,273320,2109,5.7654837,771.62301
+Chile,2024,3,275248,2282,5.850335,829.07051
+Chile,2024,4,275250,2507,5.8089737,910.80836
+Complejo Asistencial Dr. Víctor Ríos Ruiz (Los Ángeles),2019,1,8179,37,3.9442475,452.37804
+Complejo Asistencial Dr. Víctor Ríos Ruiz (Los Ángeles),2019,2,8544,33,4.1274579,386.23596
+Complejo Asistencial Dr. Víctor Ríos Ruiz (Los Ángeles),2019,3,8433,42,4.2864935,498.0434
+Complejo Asistencial Dr. Víctor Ríos Ruiz (Los Ángeles),2019,4,8033,35,4.2085149,435.70273
+Complejo Asistencial Dr. Víctor Ríos Ruiz (Los Ángeles),2020,1,7839,34,3.9249904,433.72879
+Complejo Asistencial Dr. Víctor Ríos Ruiz (Los Ángeles),2020,2,3984,14,4.9462851,351.40562
+Complejo Asistencial Dr. Víctor Ríos Ruiz (Los Ángeles),2020,3,4779,17,4.6654112,355.72295
+Complejo Asistencial Dr. Víctor Ríos Ruiz (Los Ángeles),2020,4,5574,18,4.058127,322.92788
+Complejo Asistencial Dr. Víctor Ríos Ruiz (Los Ángeles),2021,1,5279,21,3.9774579,397.80261
+Complejo Asistencial Dr. Víctor Ríos Ruiz (Los Ángeles),2021,2,5148,11,4.5235043,213.67521
+Complejo Asistencial Dr. Víctor Ríos Ruiz (Los Ángeles),2021,3,5904,13,4.8284214,220.1897
+Complejo Asistencial Dr. Víctor Ríos Ruiz (Los Ángeles),2021,4,6366,19,4.5540371,298.46057
+Complejo Asistencial Dr. Víctor Ríos Ruiz (Los Ángeles),2022,1,6530,16,4.8390505,245.02297
+Complejo Asistencial Dr. Víctor Ríos Ruiz (Los Ángeles),2022,2,6995,22,4.9801287,314.51036
+Complejo Asistencial Dr. Víctor Ríos Ruiz (Los Ángeles),2022,3,7520,27,5.2519947,359.04255
+Complejo Asistencial Dr. Víctor Ríos Ruiz (Los Ángeles),2022,4,8056,31,4.887289,384.80636
+Complejo Asistencial Dr. Víctor Ríos Ruiz (Los Ángeles),2023,1,8203,48,4.9502621,585.15177
+Complejo Asistencial Dr. Víctor Ríos Ruiz (Los Ángeles),2023,2,8160,51,5.5240196,625
+Complejo Asistencial Dr. Víctor Ríos Ruiz (Los Ángeles),2023,3,7539,40,5.8823451,530.57435
+Complejo Asistencial Dr. Víctor Ríos Ruiz (Los Ángeles),2023,4,7349,43,5.9022996,585.11362
+Complejo Asistencial Dr. Víctor Ríos Ruiz (Los Ángeles),2024,1,7706,34,5.5509992,441.21464
+Complejo Asistencial Dr. Víctor Ríos Ruiz (Los Ángeles),2024,2,7769,54,5.8429656,695.07015
+Complejo Asistencial Dr. Víctor Ríos Ruiz (Los Ángeles),2024,3,7692,60,5.9218669,780.0312
+Complejo Asistencial Dr. Víctor Ríos Ruiz (Los Ángeles),2024,4,7360,61,6.1940217,828.80435
+Hospital Clínico Herminda Martín (Chillán),2019,1,6625,20,3.4392453,301.88679
+Hospital Clínico Herminda Martín (Chillán),2019,2,6684,35,3.5209455,523.63854
+Hospital Clínico Herminda Martín (Chillán),2019,3,6480,14,3.5024691,216.04938
+Hospital Clínico Herminda Martín (Chillán),2019,4,6544,29,3.6279034,443.15403
+Hospital Clínico Herminda Martín (Chillán),2020,1,5761,17,4.0031245,295.08766
+Hospital Clínico Herminda Martín (Chillán),2020,2,3459,9,4.7635155,260.19081
+Hospital Clínico Herminda Martín (Chillán),2020,3,3951,13,4.7046317,329.03063
+Hospital Clínico Herminda Martín (Chillán),2020,4,4299,16,4.7013259,372.17958
+Hospital Clínico Herminda Martín (Chillán),2021,1,4315,26,5.2030127,602.54925
+Hospital Clínico Herminda Martín (Chillán),2021,2,4447,32,5.2862604,719.58624
+Hospital Clínico Herminda Martín (Chillán),2021,3,5002,35,4.8588565,699.72011
+Hospital Clínico Herminda Martín (Chillán),2021,4,5364,30,4.3424683,559.28412
+Hospital Clínico Herminda Martín (Chillán),2022,1,5099,28,4.8693862,549.12728
+Hospital Clínico Herminda Martín (Chillán),2022,2,5768,60,4.5204577,1040.2219
+Hospital Clínico Herminda Martín (Chillán),2022,3,5728,39,4.8271648,680.86592
+Hospital Clínico Herminda Martín (Chillán),2022,4,6266,72,4.3598787,1149.0584
+Hospital Clínico Herminda Martín (Chillán),2023,1,6254,69,4.7331308,1103.2939
+Hospital Clínico Herminda Martín (Chillán),2023,2,6116,53,4.8209614,866.57946
+Hospital Clínico Herminda Martín (Chillán),2023,3,6119,53,4.7561693,866.1546
+Hospital Clínico Herminda Martín (Chillán),2023,4,6563,70,4.7694652,1066.5854
+Hospital Clínico Herminda Martín (Chillán),2024,1,6808,68,4.9054054,998.82491
+Hospital Clínico Herminda Martín (Chillán),2024,2,6711,65,5.1409626,968.55908
+Hospital Clínico Herminda Martín (Chillán),2024,3,6155,80,5.197563,1299.7563
+Hospital Clínico Herminda Martín (Chillán),2024,4,6153,68,5.2611734,1105.152
+Hospital Clínico Regional Dr. Guillermo Grant Benavente (Concepción),2019,1,9658,26,5.0260924,269.20688
+Hospital Clínico Regional Dr. Guillermo Grant Benavente (Concepción),2019,2,10491,29,5.3694595,276.42741
+Hospital Clínico Regional Dr. Guillermo Grant Benavente (Concepción),2019,3,10516,44,5.3269304,418.41004
+Hospital Clínico Regional Dr. Guillermo Grant Benavente (Concepción),2019,4,9469,33,5.0671665,348.50565
+Hospital Clínico Regional Dr. Guillermo Grant Benavente (Concepción),2020,1,8674,33,5.3674199,380.44731
+Hospital Clínico Regional Dr. Guillermo Grant Benavente (Concepción),2020,2,4682,12,6.0645023,256.30073
+Hospital Clínico Regional Dr. Guillermo Grant Benavente (Concepción),2020,3,5568,20,5.9486351,359.1954
+Hospital Clínico Regional Dr. Guillermo Grant Benavente (Concepción),2020,4,5736,29,5.8423989,505.5788
+Hospital Clínico Regional Dr. Guillermo Grant Benavente (Concepción),2021,1,6337,26,6.2515386,410.28878
+Hospital Clínico Regional Dr. Guillermo Grant Benavente (Concepción),2021,2,6669,27,6.0746739,404.8583
+Hospital Clínico Regional Dr. Guillermo Grant Benavente (Concepción),2021,3,7810,34,5.9631242,435.33931
+Hospital Clínico Regional Dr. Guillermo Grant Benavente (Concepción),2021,4,8037,45,5.7251462,559.91041
+Hospital Clínico Regional Dr. Guillermo Grant Benavente (Concepción),2022,1,7190,49,5.749235,681.50209
+Hospital Clínico Regional Dr. Guillermo Grant Benavente (Concepción),2022,2,8281,44,5.719116,531.3368
+Hospital Clínico Regional Dr. Guillermo Grant Benavente (Concepción),2022,3,7990,39,5.9772215,488.11014
+Hospital Clínico Regional Dr. Guillermo Grant Benavente (Concepción),2022,4,7706,49,5.9733974,635.86815
+Hospital Clínico Regional Dr. Guillermo Grant Benavente (Concepción),2023,1,7691,57,6.0990768,741.12599
+Hospital Clínico Regional Dr. Guillermo Grant Benavente (Concepción),2023,2,8586,57,6.0142092,663.87142
+Hospital Clínico Regional Dr. Guillermo Grant Benavente (Concepción),2023,3,9080,92,5.9613436,1013.2159
+Hospital Clínico Regional Dr. Guillermo Grant Benavente (Concepción),2023,4,8787,107,6.0863776,1217.708
+Hospital Clínico Regional Dr. Guillermo Grant Benavente (Concepción),2024,1,8522,95,6.3939216,1114.7618
+Hospital Clínico Regional Dr. Guillermo Grant Benavente (Concepción),2024,2,8892,83,6.4529915,933.4233
+Hospital Clínico Regional Dr. Guillermo Grant Benavente (Concepción),2024,3,8993,87,6.5790059,967.4191
+Hospital Clínico Regional Dr. Guillermo Grant Benavente (Concepción),2024,4,8741,79,6.7101018,903.78675
+Hospital Las Higueras (Talcahuano),2019,1,6206,16,4.0174025,257.81502
+Hospital Las Higueras (Talcahuano),2019,2,6490,14,4.1134052,215.71649
+Hospital Las Higueras (Talcahuano),2019,3,6672,20,4.2296163,299.76019
+Hospital Las Higueras (Talcahuano),2019,4,6206,19,4.7708669,306.15533
+Hospital Las Higueras (Talcahuano),2020,1,5378,23,4.8395314,427.66828
+Hospital Las Higueras (Talcahuano),2020,2,3609,5,4.9171516,138.54253
+Hospital Las Higueras (Talcahuano),2020,3,3873,7,4.925639,180.73845
+Hospital Las Higueras (Talcahuano),2020,4,4040,11,5.0173267,272.27723
+Hospital Las Higueras (Talcahuano),2021,1,4115,17,4.9837181,413.12272
+Hospital Las Higueras (Talcahuano),2021,2,4020,12,5.0781095,298.50746
+Hospital Las Higueras (Talcahuano),2021,3,4521,23,4.8902898,508.73701
+Hospital Las Higueras (Talcahuano),2021,4,4997,22,4.2535521,440.26416
+Hospital Las Higueras (Talcahuano),2022,1,4852,26,4.3002885,535.8615
+Hospital Las Higueras (Talcahuano),2022,2,5299,38,4.1981506,717.11644
+Hospital Las Higueras (Talcahuano),2022,3,5706,27,4.4546092,473.18612
+Hospital Las Higueras (Talcahuano),2022,4,5705,47,4.2624014,823.83874
+Hospital Las Higueras (Talcahuano),2023,1,5591,46,4.5083169,822.75085
+Hospital Las Higueras (Talcahuano),2023,2,6011,38,4.3651639,632.17435
+Hospital Las Higueras (Talcahuano),2023,3,5936,45,4.4294137,758.08625
+Hospital Las Higueras (Talcahuano),2023,4,6153,57,4.4040306,926.37738
+Hospital Las Higueras (Talcahuano),2024,1,6120,53,4.6091503,866.01307
+Hospital Las Higueras (Talcahuano),2024,2,6362,60,4.6241748,943.09965
+Hospital Las Higueras (Talcahuano),2024,3,6484,67,4.6264651,1033.3128
+Hospital Las Higueras (Talcahuano),2024,4,6687,77,4.572454,1151.488
+Hospital Provincial Dr. Rafael Avaría (Curanilahue),2019,1,1589,3,4.6740088,188.79799
+Hospital Provincial Dr. Rafael Avaría (Curanilahue),2019,2,1647,3,4.6842744,182.14936
+Hospital Provincial Dr. Rafael Avaría (Curanilahue),2019,3,1775,3,4.1966197,169.01408
+Hospital Provincial Dr. Rafael Avaría (Curanilahue),2019,4,1652,3,4.2960048,181.59806
+Hospital Provincial Dr. Rafael Avaría (Curanilahue),2020,1,1485,2,4.6505051,134.68013
+Hospital Provincial Dr. Rafael Avaría (Curanilahue),2020,2,1234,0,4.8403566,0
+Hospital Provincial Dr. Rafael Avaría (Curanilahue),2020,3,1425,1,5.5375439,70.175439
+Hospital Provincial Dr. Rafael Avaría (Curanilahue),2020,4,1430,1,5.3566434,69.93007
+Hospital Provincial Dr. Rafael Avaría (Curanilahue),2021,1,1164,1,5.5945017,85.910653
+Hospital Provincial Dr. Rafael Avaría (Curanilahue),2021,2,1214,4,5.3327842,329.48929
+Hospital Provincial Dr. Rafael Avaría (Curanilahue),2021,3,1272,6,5.8176101,471.69811
+Hospital Provincial Dr. Rafael Avaría (Curanilahue),2021,4,1368,3,5.2229532,219.29825
+Hospital Provincial Dr. Rafael Avaría (Curanilahue),2022,1,1342,4,5.3740686,298.06259
+Hospital Provincial Dr. Rafael Avaría (Curanilahue),2022,2,1582,3,4.9525917,189.63338
+Hospital Provincial Dr. Rafael Avaría (Curanilahue),2022,3,1599,5,4.959975,312.69543
+Hospital Provincial Dr. Rafael Avaría (Curanilahue),2022,4,1783,4,4.4397084,224.341
+Hospital Provincial Dr. Rafael Avaría (Curanilahue),2023,1,1650,2,4.529697,121.21212
+Hospital Provincial Dr. Rafael Avaría (Curanilahue),2023,2,1745,11,4.6498567,630.37249
+Hospital Provincial Dr. Rafael Avaría (Curanilahue),2023,3,1783,10,5.3146383,560.8525
+Hospital Provincial Dr. Rafael Avaría (Curanilahue),2023,4,1776,14,4.8682432,788.28829
+Hospital Provincial Dr. Rafael Avaría (Curanilahue),2024,1,1720,7,5.1232558,406.97674
+Hospital Provincial Dr. Rafael Avaría (Curanilahue),2024,2,1941,5,4.6326636,257.59918
+Hospital Provincial Dr. Rafael Avaría (Curanilahue),2024,3,1793,9,4.8438371,501.95204
+Hospital Provincial Dr. Rafael Avaría (Curanilahue),2024,4,1631,5,5.685469,306.56039
+Hospital San José (Coronel),2019,1,1644,1,4.9610706,60.827251
+Hospital San José (Coronel),2019,2,1752,4,4.7094749,228.3105
+Hospital San José (Coronel),2019,3,2049,2,4.5500244,97.60859
+Hospital San José (Coronel),2019,4,1768,4,4.2030543,226.24434
+Hospital San José (Coronel),2020,1,1756,3,4.5563781,170.84282
+Hospital San José (Coronel),2020,2,1223,2,4.9550286,163.5323
+Hospital San José (Coronel),2020,3,1198,1,4.7245409,83.472454
+Hospital San José (Coronel),2020,4,1170,3,4.9529915,256.41026
+Hospital San José (Coronel),2021,1,1224,0,4.9395425,0
+Hospital San José (Coronel),2021,2,1299,4,4.8822171,307.92918
+Hospital San José (Coronel),2021,3,1349,3,5.107487,222.38695
+Hospital San José (Coronel),2021,4,1477,5,4.788761,338.52404
+Hospital San José (Coronel),2022,1,1514,0,4.3665786,0
+Hospital San José (Coronel),2022,2,1743,5,4.0596672,286.86173
+Hospital San José (Coronel),2022,3,1798,5,4.5294772,278.08676
+Hospital San José (Coronel),2022,4,1565,10,4.9354633,638.97764
+Hospital San José (Coronel),2023,1,1807,10,5.0171555,553.40343
+Hospital San José (Coronel),2023,2,1878,12,5.5197018,638.97764
+Hospital San José (Coronel),2023,3,1834,14,6.0501636,763.35878
+Hospital San José (Coronel),2023,4,1826,11,6.8181818,602.40964
+Hospital San José (Coronel),2024,1,1869,14,6.5350455,749.06367
+Hospital San José (Coronel),2024,2,1849,13,7.3861547,703.08275
+Hospital San José (Coronel),2024,3,1931,24,6.9963749,1242.8793
+Hospital San José (Coronel),2024,4,2007,32,7.3183857,1594.4195
+Hospital de San Carlos,2019,1,2035,4,3.5847666,196.5602
+Hospital de San Carlos,2019,2,2177,2,3.5209003,91.869545
+Hospital de San Carlos,2019,3,2320,3,3.799569,129.31034
+Hospital de San Carlos,2019,4,2171,5,3.7061262,230.30861
+Hospital de San Carlos,2020,1,2106,3,3.7953466,142.45014
+Hospital de San Carlos,2020,2,1185,3,4.6767932,253.16456
+Hospital de San Carlos,2020,3,1358,0,5,0
+Hospital de San Carlos,2020,4,1708,3,4.5058548,175.64403
+Hospital de San Carlos,2021,1,1718,2,4.6001164,116.41444
+Hospital de San Carlos,2021,2,1457,3,4.5277968,205.90254
+Hospital de San Carlos,2021,3,1826,5,4.5120482,273.82256
+Hospital de San Carlos,2021,4,1888,7,4.2404661,370.76271
+Hospital de San Carlos,2022,1,1685,0,4.6017804,0
+Hospital de San Carlos,2022,2,1955,7,4.8219949,358.05627
+Hospital de San Carlos,2022,3,1933,3,4.6559752,155.19917
+Hospital de San Carlos,2022,4,2321,7,4.2800517,301.59414
+Hospital de San Carlos,2023,1,2139,8,4.7391304,374.00655
+Hospital de San Carlos,2023,2,2148,15,4.7518622,698.32402
+Hospital de San Carlos,2023,3,2044,24,4.8008806,1174.1683
+Hospital de San Carlos,2023,4,2169,15,4.8755187,691.56293
+Hospital de San Carlos,2024,1,2137,23,5.0505381,1076.2752
+Hospital de San Carlos,2024,2,2317,29,5.2580924,1251.6185
+Hospital de San Carlos,2024,3,2381,18,5.2582948,755.98488
+Hospital de San Carlos,2024,4,2325,19,5.3096774,817.2043
+Hospitals outside Ñuble–Biobío,2019,1,244047,423,4.2838838,173.32727
+Hospitals outside Ñuble–Biobío,2019,2,259210,440,4.3627754,169.74654
+Hospitals outside Ñuble–Biobío,2019,3,261950,481,4.4187326,183.62283
+Hospitals outside Ñuble–Biobío,2019,4,238441,507,4.5025394,212.63122
+Hospitals outside Ñuble–Biobío,2020,1,209847,468,4.83467,223.01963
+Hospitals outside Ñuble–Biobío,2020,2,133079,218,5.5953682,163.81247
+Hospitals outside Ñuble–Biobío,2020,3,159836,256,5.6061526,160.16417
+Hospitals outside Ñuble–Biobío,2020,4,180666,367,5.1915966,203.13728
+Hospitals outside Ñuble–Biobío,2021,1,169312,356,5.5292123,210.26271
+Hospitals outside Ñuble–Biobío,2021,2,164314,460,6.1214261,279.9518
+Hospitals outside Ñuble–Biobío,2021,3,183831,529,5.6006985,287.76431
+Hospitals outside Ñuble–Biobío,2021,4,193865,586,5.3172156,302.2722
+Hospitals outside Ñuble–Biobío,2022,1,179767,609,5.6180778,338.77185
+Hospitals outside Ñuble–Biobío,2022,2,202052,779,5.383624,385.54432
+Hospitals outside Ñuble–Biobío,2022,3,209615,832,5.4633542,396.91816
+Hospitals outside Ñuble–Biobío,2022,4,215894,972,5.3458456,450.22094
+Hospitals outside Ñuble–Biobío,2023,1,211812,1033,5.4533124,487.69664
+Hospitals outside Ñuble–Biobío,2023,2,228740,1274,5.460912,556.96424
+Hospitals outside Ñuble–Biobío,2023,3,227451,1396,5.6021121,613.75857
+Hospitals outside Ñuble–Biobío,2023,4,224772,1601,5.6085278,712.27733
+Hospitals outside Ñuble–Biobío,2024,1,223890,1512,5.7290991,675.33164
+Hospitals outside Ñuble–Biobío,2024,2,233877,1754,5.7707043,749.96686
+Hospitals outside Ñuble–Biobío,2024,3,236028,1888,5.859021,799.9051
+Hospitals outside Ñuble–Biobío,2024,4,236516,2118,5.7880059,895.49967
+"Lota, Tomé and Penco–Lirquén (joined 2023–2024)",2023,1,2253,7,7.114514,310.69685
+"Lota, Tomé and Penco–Lirquén (joined 2023–2024)",2023,2,2570,12,7.3167315,466.92607
+"Lota, Tomé and Penco–Lirquén (joined 2023–2024)",2023,3,2486,10,7.4835076,402.25261
+"Lota, Tomé and Penco–Lirquén (joined 2023–2024)",2023,4,2566,18,6.7727981,701.4809
+"Lota, Tomé and Penco–Lirquén (joined 2023–2024)",2024,1,3223,27,6.8696866,837.72882
+"Lota, Tomé and Penco–Lirquén (joined 2023–2024)",2024,2,3602,46,6.8464742,1277.0683
+"Lota, Tomé and Penco–Lirquén (joined 2023–2024)",2024,3,3791,49,6.8530731,1292.535
+"Lota, Tomé and Penco–Lirquén (joined 2023–2024)",2024,4,3830,48,6.9109661,1253.2637

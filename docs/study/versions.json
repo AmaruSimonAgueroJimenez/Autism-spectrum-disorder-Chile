@@ -2,7 +2,7 @@
   "_comment": "Registry of the manuscript versions and of what each one added to the results. The 'tidy_tables' counts and the 'identical_results_to' fields are not editorial claims: they come from hashing every CSV in each version's technical/data folder and comparing them pairwise (see scripts/audit_versions.py). Pages are generated from this file, so the site cannot drift from the audit.",
   "audit": {
     "method": "SHA-256 of every tidy result table in <version>/technical/data, compared pairwise between consecutive versions.",
-    "finding": "No result table ever changed between versions 05 and 10. Every table common to two consecutive versions is byte-identical; versions only ever add tables. What changes from version 07 onwards is how the same numbers are laid out into figures.",
+    "finding": "No result table ever changed between versions 05 and 12. Every table common to two consecutive versions is byte-identical; versions only ever add tables (version 12 adds two derived interval tables computed from tables already present). What changes from version 07 onwards is how the same numbers are laid out into figures.",
     "script": "scripts/audit_versions.py"
   },
   "versions": [
@@ -146,6 +146,38 @@
       "identical_results_to": "09",
       "public_material": true,
       "page": "version_10_panels.html"
+    },
+    {
+      "id": "11",
+      "folder": "11_revision_2026-09-21_psi",
+      "date": "2026-09-21",
+      "title": "Corresponding author's corrections",
+      "language": "en+es",
+      "window": "2019-2025",
+      "what": "The corrections the corresponding author returned on version 10 (tracked changes and 18 comments) applied to the English and Spanish text: title without subtitle, two-sentence addition to the summary interpretation, sex-ratio literature, ICD-10 and Rett references, REM methods summarised with the code detail in the appendix, discussion opening in two paragraphs, funding statement. On 22 September the reference list was brought to the journal limit of 30 (preference given to the references the corresponding author supplied) and the appendix was left without citations or a reference list.",
+      "results": "No new result: its 71 tidy tables are byte-identical to those of version 10 and its plates are the same files. The site keeps reproducing version 10's plates, which are also version 11's; the resolved text of version 11 is exported as contenido_v11.json.",
+      "tidy_tables": 71,
+      "identical_results_to": "10",
+      "public_material": false,
+      "page": null
+    },
+    {
+      "id": "12",
+      "folder": "12_revision_2026-09-22_intervalos",
+      "date": "2026-09-22",
+      "title": "Intervals and formal contrast in figure 1",
+      "language": "en+es",
+      "window": "2019-2025",
+      "what": "Three content changes agreed after the corresponding author's review: 95% intervals in figure 1 (shaded bands for every F80–F89 category in panel d, error bars on the age-specific rates in panel f) with the ratio of the autism fold change to that of every other category in the results and its estimator in the appendix; the summary interpretation now says growth was largest for autism within the block rather than specific to it; a more affirmative opening of the discussion. The summary funding line carries the FONDECYT project number in the corresponding author's own words, unedited. No series changed; only figure 1 was re-drawn.",
+      "results": "No new result table: the 71 tidy tables of version 10 are unchanged and two derived tables are added (f80_f89_fold_changes.csv: endpoint fold changes 2024/2019 with 95% intervals and the ratio of each category's fold change to autism's; grd_age_change_intervals.csv: age-specific rate ratios with intervals). Figure 1 is re-drawn from the same data; the resolved text is exported as contenido_v12.json.",
+      "tidy_tables": 73,
+      "identical_results_to": "10",
+      "derived_tables_added": [
+        "f80_f89_fold_changes.csv",
+        "grd_age_change_intervals.csv"
+      ],
+      "public_material": false,
+      "page": null
     }
   ]
 }

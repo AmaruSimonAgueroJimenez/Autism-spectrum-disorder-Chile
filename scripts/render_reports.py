@@ -1,6 +1,7 @@
-"""Render the report: a Quarto book whose chapters are the front page, methods, results, the two
-source chapters and the extended material; optionally refresh the aggregates from the canonical data,
-and regenerate the plates of `docs/study/` with `--figures`.
+"""Render the report: a Quarto book whose chapters are the front page, methods, results, the source
+chapters, the extended material and the follow-up of the Ñuble–Biobío cluster (English and Spanish);
+optionally refresh the aggregates from the canonical data, and regenerate the plates of `docs/study/`
+with `--figures`.
 
 Refresh order: identifier audit, REM extraction, GRD trajectories, GRD descriptive
 epidemiology and, finally, rates and spatial statistics (which need the INE
@@ -15,7 +16,7 @@ import sys
 
 ROOT = Path(__file__).resolve().parents[1]
 EXTRACTION = ["audit_grd_linkage.py", "audit_rem.py", "grd_trajectories.py", "grd_epidemiology.py"]
-DOCUMENTS = {"index.qmd", "methods.qmd", "results.qmd", "hospital.qmd", "community.qmd", "education.qmd", "surveys.qmd", "denominators.qmd", "tables.qmd", "plates_core.qmd", "plates_hospital.qmd", "plates_community.qmd", "plates_territory.qmd", "plates_context.qmd", "extended_tables.qmd", "reproducibility.qmd"}
+DOCUMENTS = {"index.qmd", "methods.qmd", "results.qmd", "hospital.qmd", "community.qmd", "education.qmd", "surveys.qmd", "denominators.qmd", "tables.qmd", "plates_core.qmd", "plates_hospital.qmd", "plates_community.qmd", "plates_territory.qmd", "plates_context.qmd", "extended_tables.qmd", "reproducibility.qmd", "hotspot.qmd", "hotspot_es.qmd"}
 
 
 def main():
@@ -32,7 +33,7 @@ def main():
         for name in EXTRACTION:
             subprocess.run([sys.executable, str(ROOT / "scripts" / name)], cwd=ROOT, check=True)
     if args.figures:
-        for name in ("figuras_principales.py", "figuras_suplementarias.py"):
+        for name in ("figuras_principales.py", "figuras_suplementarias.py", "figuras_hotspot.py"):
             subprocess.run([sys.executable, name], cwd=ROOT / "docs" / "study", check=True)
     if args.refresh or args.rates_only:
         command = [sys.executable, str(ROOT / "scripts" / "epi_rates.py")]

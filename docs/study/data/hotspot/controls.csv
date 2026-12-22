@@ -1,0 +1,24 @@
+control,expected,observed,match,note,note_es
+published_cluster_communes,12,12,True,"High–High communes of spatial_lisa.csv (GRD episodes, without Rett, EB ratio, queen)","comunas Alto–Alto de spatial_lisa.csv (episodios GRD, sin Rett, razón EB, contigüidad reina)"
+published_cluster_in_nuble,7,7,True,cluster communes in Ñuble,comunas del conglomerado en Ñuble
+population_2024,20086377,20086377,True,"INE projection, 30 June 2024","proyección del INE, 30 de junio de 2024"
+grd_eligible_total,25323,25323,True,eligible episodes 2019–2024 (appendix: 25 323),episodios elegibles 2019–2024 (apéndice: 25 323)
+grd_eligible_linked,25321,25321,True,eligible episodes assigned to a commune of residence (appendix: 25 321),episodios elegibles asignados a una comuna de residencia (apéndice: 25 321)
+flow_observed_equals_cells,0,0,True,commune × year cells where the flow table and the age–sex table disagree on eligible episodes,celdas comuna × año en que la tabla de flujos y la tabla por edad y sexo difieren en episodios elegibles
+national_ratio_is_one_exp_resident,0,1.110223e-16,True,largest yearly departure from 1,mayor desviación anual respecto de 1
+national_ratio_is_one_exp_fonasa,0,1.110223e-16,True,largest yearly departure from 1,mayor desviación anual respecto de 1
+national_ratio_is_one_exp_episode,0,0,True,largest yearly departure from 1,mayor desviación anual respecto de 1
+national_ratio_is_one_exp_episode_band,0,0.00036262443,True,largest yearly departure from 1,mayor desviación anual respecto de 1
+national_ratio_is_one_exp_hospital,0,0.00041968725,True,largest yearly departure from 1,mayor desviación anual respecto de 1
+spatial_graph_communes,342,342,True,communes in the queen contiguity graph (module 15b: 342),comunas en el grafo de contigüidad reina (módulo 15b: 342)
+spatial_graph_islands,4,4,True,"communes without a queen neighbour, attached to their nearest neighbour","comunas sin vecina por contigüidad reina, unidas a su vecina más cercana"
+recomputed_cluster_overlap,12,12,True,"published cluster communes that this module also flags (this run flags 12: [8101, 8104, 8107, 8108, 8110, 16204, 16205, 16206, 16301, 16302, 16304, 16305])","comunas del conglomerado publicado que este módulo también señala (esta ejecución señala 12: [8101, 8104, 8107, 8108, 8110, 16204, 16205, 16206, 16301, 16302, 16304, 16305])"
+recomputed_observed_equals_published,0,0,True,communes whose 2019–2024 count differs from spatial_lisa.csv,comunas cuyo recuento 2019–2024 difiere de spatial_lisa.csv
+recomputed_eb_ratio_vs_published,0,3.0628606e-05,True,"largest absolute difference in the EB ratio (the study rescales once over the window, this module by year)",mayor diferencia absoluta en la razón EB (el estudio reescala una vez sobre la ventana y este módulo por año)
+communes_recoverable_from_groups,0,0,True,single communes whose counts are a linear combination of the published groups of communes [],comunas cuyos recuentos son una combinación lineal de los grupos de comunas publicados []
+rem_rows_unlinked,0,0,True,REM rows whose establishment commune does not link to the crosswalk,filas REM cuya comuna del establecimiento no enlaza con la tabla de equivalencias
+commune_counts_one_to_four_published,0,0,True,rows of commune_period.csv that show a count of one to four events,filas de commune_period.csv que muestran un recuento de uno a cuatro eventos
+commune_halves_recoverable_by_subtraction,0,0,True,"commune × basis pairs with exactly one blank half-window, which the full window would give away","pares comuna × base con exactamente una mitad de la ventana en blanco, que la ventana completa dejaría al descubierto"
+commune_rows_blanked,,610,True,"rows blanked in commune_period.csv, of 2052; 394 of them hold one to four events","filas en blanco en commune_period.csv, de 2052; 394 de ellas tienen de uno a cuatro eventos"
+decomposition_is_exact,0,8.8817842e-16,True,largest |U × H × R − ratio per resident|,mayor |U × H × R − razón por residente|
+deis_eligible_2024,678,678,True,"principal-diagnosis discharges with an eligible F84 code, 2024","egresos con un código F84 elegible como diagnóstico principal, 2024"

@@ -1,0 +1,62 @@
+unit,unit_type,label_en,label_es,n_communes,population_2024,in_zone,regions
+hot_nuble,exclusive,Cluster in Ñuble,Conglomerado en Ñuble,7,119930,True,16
+hot_conce,exclusive,Cluster in Greater Concepción,Conglomerado en el Gran Concepción,5,613521,True,8
+rest_nuble,exclusive,Rest of Ñuble,Resto de Ñuble,14,401781,True,16
+rest_biobio,exclusive,Rest of Biobío,Resto de Biobío,28,1072704,True,8
+maule,exclusive,Maule,Maule,30,1171982,True,7
+araucania,exclusive,La Araucanía,La Araucanía,32,1032164,True,9
+rest_chile,exclusive,Rest of Chile,Resto de Chile,230,15674295,False,1|2|3|4|5|6|10|11|12|13|14|15
+hotspot,composite,Cluster (12 communes),Conglomerado (12 comunas),12,733451,True,8|16
+rest_nuble_biobio,composite,Rest of Ñuble–Biobío,Resto de Ñuble–Biobío,42,1474485,True,8|16
+nuble_biobio,composite,Ñuble–Biobío,Ñuble–Biobío,54,2207936,True,8|16
+neighbours,composite,Maule and La Araucanía,Maule y La Araucanía,62,2204146,True,7|9
+outside_nuble_biobio,composite,Chile outside Ñuble–Biobío,Chile fuera de Ñuble–Biobío,292,17878441,False,1|2|3|4|5|6|7|9|10|11|12|13|14|15
+chile,composite,Chile,Chile,346,20086377,False,1|2|3|4|5|6|7|8|9|10|11|12|13|14|15|16
+region_15,region,Arica y Parinacota,Arica y Parinacota,4,261779,False,15
+region_01,region,Tarapacá,Tarapacá,7,406287,False,1
+region_02,region,Antofagasta,Antofagasta,9,718232,False,2
+region_03,region,Atacama,Atacama,9,319992,False,3
+region_04,region,Coquimbo,Coquimbo,15,879267,False,4
+region_05,region,Valparaíso,Valparaíso,38,2025693,False,5
+region_13,region,Metropolitan,Metropolitana,52,8420729,False,13
+region_06,region,O'Higgins,O'Higgins,33,1025586,False,6
+region_07,region,Maule,Maule,30,1171982,True,7
+region_16,region,Ñuble,Ñuble,21,521711,True,16
+region_08,region,Biobío,Biobío,33,1686225,True,8
+region_09,region,La Araucanía,La Araucanía,32,1032164,True,9
+region_14,region,Los Ríos,Los Ríos,12,412786,False,14
+region_10,region,Los Lagos,Los Lagos,30,912171,False,10
+region_11,region,Aysén,Aysén,10,108538,False,11
+region_12,region,Magallanes,Magallanes,11,183235,False,12
+hs_Aconcagua,health_service,Aconcagua,Aconcagua,10,293062,False,5
+hs_Antofagasta,health_service,Antofagasta,Antofagasta,9,718232,False,2
+hs_Araucanía Norte,health_service,Araucanía Norte,Araucanía Norte,11,216365,True,9
+hs_Araucanía Sur,health_service,Araucanía Sur,Araucanía Sur,21,815799,True,9
+hs_Arauco,health_service,Arauco,Arauco,7,177891,True,8
+hs_Arica y Parinacota,health_service,Arica y Parinacota,Arica y Parinacota,4,261779,False,15
+hs_Atacama,health_service,Atacama,Atacama,9,319992,False,3
+hs_Aysén,health_service,Aysén,Aysén,10,108538,False,11
+hs_Biobío,health_service,Biobío,Biobío,14,429661,True,8
+hs_Chiloé,health_service,Chiloé,Chiloé,10,183915,False,10
+hs_Concepción,health_service,Concepción,Concepción,8,713112,True,8
+hs_Coquimbo,health_service,Coquimbo,Coquimbo,15,879267,False,4
+hs_Los Ríos,health_service,Los Ríos,Los Ríos,12,412786,False,14
+hs_Magallanes,health_service,Magallanes,Magallanes,11,183235,False,12
+hs_Maule,health_service,Maule,Maule,30,1171982,True,7
+hs_Metropolitano Central,health_service,Metropolitano Central,Metropolitano Central,4,1443283,False,13
+hs_Metropolitano Norte,health_service,Metropolitano Norte,Metropolitano Norte,8,1244109,False,13
+hs_Metropolitano Occidente,health_service,Metropolitano Occidente,Metropolitano Occidente,15,1390289,False,13
+hs_Metropolitano Oriente,health_service,Metropolitano Oriente,Metropolitano Oriente,8,1513135,False,13
+hs_Metropolitano Sur,health_service,Metropolitano Sur,Metropolitano Sur,10,1310176,False,13
+hs_Metropolitano Sur Oriente,health_service,Metropolitano Sur Oriente,Metropolitano Sur Oriente,7,1519737,False,13
+hs_O'Higgins,health_service,O'Higgins,O'Higgins,33,1025586,False,6
+hs_Osorno,health_service,Osorno,Osorno,7,250192,False,10
+hs_Reloncaví,health_service,Reloncaví,Reloncaví,13,478064,False,10
+hs_Talcahuano,health_service,Talcahuano,Talcahuano,4,365561,True,8
+hs_Tarapacá,health_service,Tarapacá,Tarapacá,7,406287,False,1
+hs_Valparaíso San Antonio,health_service,Valparaíso San Antonio,Valparaíso San Antonio,10,549719,False,5
+hs_Viña del Mar Quillota,health_service,Viña del Mar Quillota,Viña del Mar Quillota,18,1182912,False,5
+hs_Ñuble,health_service,Ñuble,Ñuble,21,521711,True,16
+alt_nominal,alternative,Published High–High at p ≤ 0.05,"Alto–Alto publicado con p ≤ 0,05",30,1766867,True,8|16
+alt_early,alternative,High–High of 2019–2021,Alto–Alto de 2019–2021,27,1551376,True,8|16
+alt_late,alternative,High–High of 2022–2024,Alto–Alto de 2022–2024,24,1457028,True,8|16

@@ -24,6 +24,8 @@ The pipeline code (`study/*.py`, `pipeline/`, `journal/`) is versioned.
 | `figures/<language>/Figure_*.{png,svg,pdf}` | 175 mm plates (PNG at 300 dpi; vector SVG and PDF). Every plate is drawn from the tracked tables | generated here |
 | `qa/` | 150 dpi previews (the ones embedded in the HTML pages) and `figuras_*_qa.json` records (size, fonts, off-canvas text and overlaps, which must be zero) | generated here |
 | `equations/<language>/` | The 23 equations of the extended methods, composed with STIX at 600 dpi by `study/equations.py` | copies |
+| `data/hotspot/` | Public tables of the second part of the study, the Ñuble–Biobío cluster: territories by year, the commune table with the small-number rule applied, models, local statistics, hospitals, community series, the long hospital series, simplified geometry and the checks of the module, with a data dictionary in `data/hotspot/README.md` | `study/pipeline/19_hotspot_analysis.py` |
+| `figuras_hotspot.py` | Generator of plates H1–H8 (en and es) and of the tables of `docs/hotspot.qmd` and `docs/hotspot_es.qmd`; both pages are written from it by `scripts/build_hotspot_chapter.py` | written for the chapter |
 | `render_helpers.py` | Presentation in the QMD pages: text, tables, figures, equations, references and the corpus index | |
 | `corpus/` | Corpus of version 02 (variant without Rett syndrome, English): 61 plates as 1000 px JPG previews, 134 presentation tables in CSV with their titles and notes, and the module-17 index | `study/outputs/sin_rett/en/` |
 
@@ -32,6 +34,7 @@ The pipeline code (`study/*.py`, `pipeline/`, `journal/`) is versioned.
 ```sh
 python3 docs/study/figuras_principales.py          # Figure_1 … Figure_4, en and es
 python3 docs/study/figuras_suplementarias.py       # Figure_S1 … Figure_S9
+python3 docs/study/figuras_hotspot.py              # Figure_H1 … Figure_H8
 python3 scripts/render_reports.py --figures  # the above and then the seven QMD documents (requires Quarto and Jupyter)
 ```
 

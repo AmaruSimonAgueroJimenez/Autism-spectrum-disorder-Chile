@@ -86,6 +86,11 @@ the precision of each.
 projections, insurance coverage, primary-care enrolment — and an independent national discharge
 register that counts the same hospital events by principal diagnosis, as a check on the hospital chapter.
 
+**[The Ñuble–Biobío cluster](hotspot.qmd).** The second part of the study. The territorial analysis found one
+concentration of high values in the country, twelve communes of Ñuble and Biobío. This chapter asks whether
+they are the most marked communes of Chile, whether they rose more than the country and than the territory
+around them, and where their episodes are recorded. It is also available [in Spanish](hotspot_es.qmd).
+
 **[Result tables](tables.qmd)**, the **extended plates** and **[extended tables](extended_tables.qmd)**
 hold the complete material, including the results the main chapters summarise.
 **[Reproducibility](reproducibility.qmd)** explains how to rebuild every number in this report.

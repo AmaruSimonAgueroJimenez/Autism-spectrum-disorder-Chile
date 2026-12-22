@@ -1,0 +1,453 @@
+unit,year,COD_HOSPITAL,hospital,n_episodes,n_eligible
+araucania,2019,117101,Hospital Clínico Herminda Martín (Chillán),17,0
+araucania,2019,117102,Hospital de San Carlos,4,0
+araucania,2019,118100,Hospital Clínico Regional Dr. Guillermo Grant Benavente (Concepción),117,1
+araucania,2019,119100,Hospital Las Higueras (Talcahuano),164,0
+araucania,2019,120101,Complejo Asistencial Dr. Víctor Ríos Ruiz (Los Ángeles),245,0
+araucania,2019,128109,Hospital Provincial Dr. Rafael Avaría (Curanilahue),10,0
+araucania,2019,other,Other hospitals,77352,107
+araucania,2020,117101,Hospital Clínico Herminda Martín (Chillán),9,0
+araucania,2020,117102,Hospital de San Carlos,3,0
+araucania,2020,118100,Hospital Clínico Regional Dr. Guillermo Grant Benavente (Concepción),105,0
+araucania,2020,118105,Hospital San José (Coronel),1,0
+araucania,2020,119100,Hospital Las Higueras (Talcahuano),107,0
+araucania,2020,120101,Complejo Asistencial Dr. Víctor Ríos Ruiz (Los Ángeles),186,0
+araucania,2020,128109,Hospital Provincial Dr. Rafael Avaría (Curanilahue),10,0
+araucania,2020,other,Other hospitals,53724,96
+araucania,2021,117101,Hospital Clínico Herminda Martín (Chillán),12,0
+araucania,2021,117102,Hospital de San Carlos,6,0
+araucania,2021,118100,Hospital Clínico Regional Dr. Guillermo Grant Benavente (Concepción),103,1
+araucania,2021,118105,Hospital San José (Coronel),1,0
+araucania,2021,119100,Hospital Las Higueras (Talcahuano),134,0
+araucania,2021,120101,Complejo Asistencial Dr. Víctor Ríos Ruiz (Los Ángeles),104,0
+araucania,2021,128109,Hospital Provincial Dr. Rafael Avaría (Curanilahue),4,0
+araucania,2021,other,Other hospitals,54522,126
+araucania,2022,117101,Hospital Clínico Herminda Martín (Chillán),3,0
+araucania,2022,117102,Hospital de San Carlos,4,0
+araucania,2022,118100,Hospital Clínico Regional Dr. Guillermo Grant Benavente (Concepción),91,0
+araucania,2022,119100,Hospital Las Higueras (Talcahuano),160,0
+araucania,2022,120101,Complejo Asistencial Dr. Víctor Ríos Ruiz (Los Ángeles),158,2
+araucania,2022,128109,Hospital Provincial Dr. Rafael Avaría (Curanilahue),8,0
+araucania,2022,other,Other hospitals,60691,208
+araucania,2023,117101,Hospital Clínico Herminda Martín (Chillán),5,0
+araucania,2023,117102,Hospital de San Carlos,1,0
+araucania,2023,118100,Hospital Clínico Regional Dr. Guillermo Grant Benavente (Concepción),90,2
+araucania,2023,118105,Hospital San José (Coronel),1,0
+araucania,2023,118106,Hospital de Lota,1,0
+araucania,2023,119100,Hospital Las Higueras (Talcahuano),197,0
+araucania,2023,119101,Hospital de Tomé,4,0
+araucania,2023,120101,Complejo Asistencial Dr. Víctor Ríos Ruiz (Los Ángeles),203,1
+araucania,2023,128109,Hospital Provincial Dr. Rafael Avaría (Curanilahue),7,0
+araucania,2023,other,Other hospitals,67391,368
+araucania,2024,117101,Hospital Clínico Herminda Martín (Chillán),7,0
+araucania,2024,118100,Hospital Clínico Regional Dr. Guillermo Grant Benavente (Concepción),84,2
+araucania,2024,118105,Hospital San José (Coronel),2,0
+araucania,2024,118106,Hospital de Lota,1,0
+araucania,2024,119100,Hospital Las Higueras (Talcahuano),209,0
+araucania,2024,120101,Complejo Asistencial Dr. Víctor Ríos Ruiz (Los Ángeles),201,3
+araucania,2024,128109,Hospital Provincial Dr. Rafael Avaría (Curanilahue),7,0
+araucania,2024,other,Other hospitals,79872,565
+hot_conce,2019,117101,Hospital Clínico Herminda Martín (Chillán),29,0
+hot_conce,2019,117102,Hospital de San Carlos,31,1
+hot_conce,2019,118100,Hospital Clínico Regional Dr. Guillermo Grant Benavente (Concepción),21445,68
+hot_conce,2019,118105,Hospital San José (Coronel),130,0
+hot_conce,2019,119100,Hospital Las Higueras (Talcahuano),15426,43
+hot_conce,2019,120101,Complejo Asistencial Dr. Víctor Ríos Ruiz (Los Ángeles),81,0
+hot_conce,2019,128109,Hospital Provincial Dr. Rafael Avaría (Curanilahue),17,0
+hot_conce,2019,other,Other hospitals,391,2
+hot_conce,2020,117101,Hospital Clínico Herminda Martín (Chillán),32,0
+hot_conce,2020,117102,Hospital de San Carlos,40,0
+hot_conce,2020,118100,Hospital Clínico Regional Dr. Guillermo Grant Benavente (Concepción),13173,49
+hot_conce,2020,118105,Hospital San José (Coronel),88,0
+hot_conce,2020,119100,Hospital Las Higueras (Talcahuano),10419,30
+hot_conce,2020,120101,Complejo Asistencial Dr. Víctor Ríos Ruiz (Los Ángeles),99,0
+hot_conce,2020,128109,Hospital Provincial Dr. Rafael Avaría (Curanilahue),24,0
+hot_conce,2020,other,Other hospitals,317,2
+hot_conce,2021,117101,Hospital Clínico Herminda Martín (Chillán),36,0
+hot_conce,2021,117102,Hospital de San Carlos,30,0
+hot_conce,2021,118100,Hospital Clínico Regional Dr. Guillermo Grant Benavente (Concepción),15446,56
+hot_conce,2021,118105,Hospital San José (Coronel),93,1
+hot_conce,2021,119100,Hospital Las Higueras (Talcahuano),10508,40
+hot_conce,2021,120101,Complejo Asistencial Dr. Víctor Ríos Ruiz (Los Ángeles),62,0
+hot_conce,2021,128109,Hospital Provincial Dr. Rafael Avaría (Curanilahue),25,0
+hot_conce,2021,other,Other hospitals,346,2
+hot_conce,2022,117101,Hospital Clínico Herminda Martín (Chillán),32,0
+hot_conce,2022,117102,Hospital de San Carlos,26,0
+hot_conce,2022,118100,Hospital Clínico Regional Dr. Guillermo Grant Benavente (Concepción),16993,88
+hot_conce,2022,118105,Hospital San José (Coronel),140,0
+hot_conce,2022,119100,Hospital Las Higueras (Talcahuano),13025,75
+hot_conce,2022,120101,Complejo Asistencial Dr. Víctor Ríos Ruiz (Los Ángeles),55,0
+hot_conce,2022,128109,Hospital Provincial Dr. Rafael Avaría (Curanilahue),24,0
+hot_conce,2022,other,Other hospitals,298,4
+hot_conce,2023,117101,Hospital Clínico Herminda Martín (Chillán),41,0
+hot_conce,2023,117102,Hospital de San Carlos,26,0
+hot_conce,2023,118100,Hospital Clínico Regional Dr. Guillermo Grant Benavente (Concepción),18606,176
+hot_conce,2023,118105,Hospital San José (Coronel),216,2
+hot_conce,2023,118106,Hospital de Lota,1055,4
+hot_conce,2023,119100,Hospital Las Higueras (Talcahuano),14163,120
+hot_conce,2023,119101,Hospital de Tomé,293,0
+hot_conce,2023,120101,Complejo Asistencial Dr. Víctor Ríos Ruiz (Los Ángeles),78,0
+hot_conce,2023,128109,Hospital Provincial Dr. Rafael Avaría (Curanilahue),11,0
+hot_conce,2023,other,Other hospitals,322,4
+hot_conce,2024,117101,Hospital Clínico Herminda Martín (Chillán),45,0
+hot_conce,2024,117102,Hospital de San Carlos,9,0
+hot_conce,2024,118100,Hospital Clínico Regional Dr. Guillermo Grant Benavente (Concepción),19634,200
+hot_conce,2024,118105,Hospital San José (Coronel),264,2
+hot_conce,2024,118106,Hospital de Lota,1060,5
+hot_conce,2024,119100,Hospital Las Higueras (Talcahuano),15169,152
+hot_conce,2024,119101,Hospital de Tomé,137,0
+hot_conce,2024,119102,Hospital Penco - Lirquén,3589,61
+hot_conce,2024,120101,Complejo Asistencial Dr. Víctor Ríos Ruiz (Los Ángeles),49,0
+hot_conce,2024,128109,Hospital Provincial Dr. Rafael Avaría (Curanilahue),6,0
+hot_conce,2024,other,Other hospitals,296,6
+hot_nuble,2019,117101,Hospital Clínico Herminda Martín (Chillán),3511,2
+hot_nuble,2019,117102,Hospital de San Carlos,6335,10
+hot_nuble,2019,118100,Hospital Clínico Regional Dr. Guillermo Grant Benavente (Concepción),145,0
+hot_nuble,2019,119100,Hospital Las Higueras (Talcahuano),72,0
+hot_nuble,2019,120101,Complejo Asistencial Dr. Víctor Ríos Ruiz (Los Ángeles),4,0
+hot_nuble,2019,other,Other hospitals,97,0
+hot_nuble,2020,117101,Hospital Clínico Herminda Martín (Chillán),2349,10
+hot_nuble,2020,117102,Hospital de San Carlos,4486,4
+hot_nuble,2020,118100,Hospital Clínico Regional Dr. Guillermo Grant Benavente (Concepción),141,1
+hot_nuble,2020,119100,Hospital Las Higueras (Talcahuano),59,0
+hot_nuble,2020,120101,Complejo Asistencial Dr. Víctor Ríos Ruiz (Los Ángeles),4,0
+hot_nuble,2020,other,Other hospitals,55,0
+hot_nuble,2021,117101,Hospital Clínico Herminda Martín (Chillán),2586,21
+hot_nuble,2021,117102,Hospital de San Carlos,4746,15
+hot_nuble,2021,118100,Hospital Clínico Regional Dr. Guillermo Grant Benavente (Concepción),133,0
+hot_nuble,2021,118105,Hospital San José (Coronel),1,0
+hot_nuble,2021,119100,Hospital Las Higueras (Talcahuano),79,0
+hot_nuble,2021,120101,Complejo Asistencial Dr. Víctor Ríos Ruiz (Los Ángeles),2,0
+hot_nuble,2021,other,Other hospitals,56,1
+hot_nuble,2022,117101,Hospital Clínico Herminda Martín (Chillán),3133,41
+hot_nuble,2022,117102,Hospital de San Carlos,5428,12
+hot_nuble,2022,118100,Hospital Clínico Regional Dr. Guillermo Grant Benavente (Concepción),145,1
+hot_nuble,2022,119100,Hospital Las Higueras (Talcahuano),70,0
+hot_nuble,2022,120101,Complejo Asistencial Dr. Víctor Ríos Ruiz (Los Ángeles),3,0
+hot_nuble,2022,other,Other hospitals,66,1
+hot_nuble,2023,117101,Hospital Clínico Herminda Martín (Chillán),3697,34
+hot_nuble,2023,117102,Hospital de San Carlos,5958,51
+hot_nuble,2023,118100,Hospital Clínico Regional Dr. Guillermo Grant Benavente (Concepción),129,0
+hot_nuble,2023,119100,Hospital Las Higueras (Talcahuano),84,0
+hot_nuble,2023,119101,Hospital de Tomé,3,0
+hot_nuble,2023,120101,Complejo Asistencial Dr. Víctor Ríos Ruiz (Los Ángeles),2,0
+hot_nuble,2023,128109,Hospital Provincial Dr. Rafael Avaría (Curanilahue),1,0
+hot_nuble,2023,other,Other hospitals,65,2
+hot_nuble,2024,117101,Hospital Clínico Herminda Martín (Chillán),3887,32
+hot_nuble,2024,117102,Hospital de San Carlos,6639,74
+hot_nuble,2024,118100,Hospital Clínico Regional Dr. Guillermo Grant Benavente (Concepción),135,0
+hot_nuble,2024,119100,Hospital Las Higueras (Talcahuano),96,0
+hot_nuble,2024,119101,Hospital de Tomé,2,0
+hot_nuble,2024,119102,Hospital Penco - Lirquén,3,0
+hot_nuble,2024,120101,Complejo Asistencial Dr. Víctor Ríos Ruiz (Los Ángeles),1,0
+hot_nuble,2024,128109,Hospital Provincial Dr. Rafael Avaría (Curanilahue),1,0
+hot_nuble,2024,other,Other hospitals,89,3
+hotspot,2019,117101,Hospital Clínico Herminda Martín (Chillán),3540,2
+hotspot,2019,117102,Hospital de San Carlos,6366,11
+hotspot,2019,118100,Hospital Clínico Regional Dr. Guillermo Grant Benavente (Concepción),21590,68
+hotspot,2019,118105,Hospital San José (Coronel),130,0
+hotspot,2019,119100,Hospital Las Higueras (Talcahuano),15498,43
+hotspot,2019,120101,Complejo Asistencial Dr. Víctor Ríos Ruiz (Los Ángeles),85,0
+hotspot,2019,128109,Hospital Provincial Dr. Rafael Avaría (Curanilahue),17,0
+hotspot,2019,other,Other hospitals,488,2
+hotspot,2020,117101,Hospital Clínico Herminda Martín (Chillán),2381,10
+hotspot,2020,117102,Hospital de San Carlos,4526,4
+hotspot,2020,118100,Hospital Clínico Regional Dr. Guillermo Grant Benavente (Concepción),13314,50
+hotspot,2020,118105,Hospital San José (Coronel),88,0
+hotspot,2020,119100,Hospital Las Higueras (Talcahuano),10478,30
+hotspot,2020,120101,Complejo Asistencial Dr. Víctor Ríos Ruiz (Los Ángeles),103,0
+hotspot,2020,128109,Hospital Provincial Dr. Rafael Avaría (Curanilahue),24,0
+hotspot,2020,other,Other hospitals,372,2
+hotspot,2021,117101,Hospital Clínico Herminda Martín (Chillán),2622,21
+hotspot,2021,117102,Hospital de San Carlos,4776,15
+hotspot,2021,118100,Hospital Clínico Regional Dr. Guillermo Grant Benavente (Concepción),15579,56
+hotspot,2021,118105,Hospital San José (Coronel),94,1
+hotspot,2021,119100,Hospital Las Higueras (Talcahuano),10587,40
+hotspot,2021,120101,Complejo Asistencial Dr. Víctor Ríos Ruiz (Los Ángeles),64,0
+hotspot,2021,128109,Hospital Provincial Dr. Rafael Avaría (Curanilahue),25,0
+hotspot,2021,other,Other hospitals,402,3
+hotspot,2022,117101,Hospital Clínico Herminda Martín (Chillán),3165,41
+hotspot,2022,117102,Hospital de San Carlos,5454,12
+hotspot,2022,118100,Hospital Clínico Regional Dr. Guillermo Grant Benavente (Concepción),17138,89
+hotspot,2022,118105,Hospital San José (Coronel),140,0
+hotspot,2022,119100,Hospital Las Higueras (Talcahuano),13095,75
+hotspot,2022,120101,Complejo Asistencial Dr. Víctor Ríos Ruiz (Los Ángeles),58,0
+hotspot,2022,128109,Hospital Provincial Dr. Rafael Avaría (Curanilahue),24,0
+hotspot,2022,other,Other hospitals,364,5
+hotspot,2023,117101,Hospital Clínico Herminda Martín (Chillán),3738,34
+hotspot,2023,117102,Hospital de San Carlos,5984,51
+hotspot,2023,118100,Hospital Clínico Regional Dr. Guillermo Grant Benavente (Concepción),18735,176
+hotspot,2023,118105,Hospital San José (Coronel),216,2
+hotspot,2023,118106,Hospital de Lota,1055,4
+hotspot,2023,119100,Hospital Las Higueras (Talcahuano),14247,120
+hotspot,2023,119101,Hospital de Tomé,296,0
+hotspot,2023,120101,Complejo Asistencial Dr. Víctor Ríos Ruiz (Los Ángeles),80,0
+hotspot,2023,128109,Hospital Provincial Dr. Rafael Avaría (Curanilahue),12,0
+hotspot,2023,other,Other hospitals,387,6
+hotspot,2024,117101,Hospital Clínico Herminda Martín (Chillán),3932,32
+hotspot,2024,117102,Hospital de San Carlos,6648,74
+hotspot,2024,118100,Hospital Clínico Regional Dr. Guillermo Grant Benavente (Concepción),19769,200
+hotspot,2024,118105,Hospital San José (Coronel),264,2
+hotspot,2024,118106,Hospital de Lota,1060,5
+hotspot,2024,119100,Hospital Las Higueras (Talcahuano),15265,152
+hotspot,2024,119101,Hospital de Tomé,139,0
+hotspot,2024,119102,Hospital Penco - Lirquén,3592,61
+hotspot,2024,120101,Complejo Asistencial Dr. Víctor Ríos Ruiz (Los Ángeles),50,0
+hotspot,2024,128109,Hospital Provincial Dr. Rafael Avaría (Curanilahue),7,0
+hotspot,2024,other,Other hospitals,385,9
+maule,2019,117101,Hospital Clínico Herminda Martín (Chillán),97,1
+maule,2019,117102,Hospital de San Carlos,126,0
+maule,2019,118100,Hospital Clínico Regional Dr. Guillermo Grant Benavente (Concepción),397,0
+maule,2019,119100,Hospital Las Higueras (Talcahuano),50,0
+maule,2019,120101,Complejo Asistencial Dr. Víctor Ríos Ruiz (Los Ángeles),14,0
+maule,2019,128109,Hospital Provincial Dr. Rafael Avaría (Curanilahue),2,0
+maule,2019,other,Other hospitals,75691,87
+maule,2020,117101,Hospital Clínico Herminda Martín (Chillán),200,1
+maule,2020,117102,Hospital de San Carlos,60,0
+maule,2020,118100,Hospital Clínico Regional Dr. Guillermo Grant Benavente (Concepción),169,1
+maule,2020,118105,Hospital San José (Coronel),1,0
+maule,2020,119100,Hospital Las Higueras (Talcahuano),19,0
+maule,2020,120101,Complejo Asistencial Dr. Víctor Ríos Ruiz (Los Ángeles),15,0
+maule,2020,128109,Hospital Provincial Dr. Rafael Avaría (Curanilahue),5,0
+maule,2020,other,Other hospitals,54198,70
+maule,2021,117101,Hospital Clínico Herminda Martín (Chillán),138,0
+maule,2021,117102,Hospital de San Carlos,74,0
+maule,2021,118100,Hospital Clínico Regional Dr. Guillermo Grant Benavente (Concepción),186,0
+maule,2021,119100,Hospital Las Higueras (Talcahuano),18,0
+maule,2021,120101,Complejo Asistencial Dr. Víctor Ríos Ruiz (Los Ángeles),13,0
+maule,2021,128109,Hospital Provincial Dr. Rafael Avaría (Curanilahue),2,0
+maule,2021,other,Other hospitals,54576,86
+maule,2022,117101,Hospital Clínico Herminda Martín (Chillán),190,1
+maule,2022,117102,Hospital de San Carlos,190,1
+maule,2022,118100,Hospital Clínico Regional Dr. Guillermo Grant Benavente (Concepción),158,0
+maule,2022,119100,Hospital Las Higueras (Talcahuano),26,0
+maule,2022,120101,Complejo Asistencial Dr. Víctor Ríos Ruiz (Los Ángeles),27,0
+maule,2022,128109,Hospital Provincial Dr. Rafael Avaría (Curanilahue),3,0
+maule,2022,other,Other hospitals,65334,194
+maule,2023,117101,Hospital Clínico Herminda Martín (Chillán),180,2
+maule,2023,117102,Hospital de San Carlos,166,0
+maule,2023,118100,Hospital Clínico Regional Dr. Guillermo Grant Benavente (Concepción),192,0
+maule,2023,118105,Hospital San José (Coronel),1,0
+maule,2023,119100,Hospital Las Higueras (Talcahuano),36,0
+maule,2023,119101,Hospital de Tomé,2,0
+maule,2023,120101,Complejo Asistencial Dr. Víctor Ríos Ruiz (Los Ángeles),31,2
+maule,2023,128109,Hospital Provincial Dr. Rafael Avaría (Curanilahue),4,0
+maule,2023,other,Other hospitals,70365,324
+maule,2024,117101,Hospital Clínico Herminda Martín (Chillán),138,0
+maule,2024,117102,Hospital de San Carlos,137,1
+maule,2024,118100,Hospital Clínico Regional Dr. Guillermo Grant Benavente (Concepción),164,0
+maule,2024,119100,Hospital Las Higueras (Talcahuano),22,0
+maule,2024,119101,Hospital de Tomé,1,0
+maule,2024,120101,Complejo Asistencial Dr. Víctor Ríos Ruiz (Los Ángeles),18,0
+maule,2024,128109,Hospital Provincial Dr. Rafael Avaría (Curanilahue),2,0
+maule,2024,other,Other hospitals,82427,488
+nuble_biobio,2019,117101,Hospital Clínico Herminda Martín (Chillán),26075,97
+nuble_biobio,2019,117102,Hospital de San Carlos,8502,14
+nuble_biobio,2019,118100,Hospital Clínico Regional Dr. Guillermo Grant Benavente (Concepción),39436,131
+nuble_biobio,2019,118105,Hospital San José (Coronel),7202,11
+nuble_biobio,2019,119100,Hospital Las Higueras (Talcahuano),25181,69
+nuble_biobio,2019,120101,Complejo Asistencial Dr. Víctor Ríos Ruiz (Los Ángeles),32722,147
+nuble_biobio,2019,128109,Hospital Provincial Dr. Rafael Avaría (Curanilahue),6620,12
+nuble_biobio,2019,other,Other hospitals,1603,6
+nuble_biobio,2020,117101,Hospital Clínico Herminda Martín (Chillán),17139,54
+nuble_biobio,2020,117102,Hospital de San Carlos,6220,8
+nuble_biobio,2020,118100,Hospital Clínico Regional Dr. Guillermo Grant Benavente (Concepción),24139,91
+nuble_biobio,2020,118105,Hospital San José (Coronel),5337,9
+nuble_biobio,2020,119100,Hospital Las Higueras (Talcahuano),16641,46
+nuble_biobio,2020,120101,Complejo Asistencial Dr. Víctor Ríos Ruiz (Los Ángeles),21824,82
+nuble_biobio,2020,128109,Hospital Provincial Dr. Rafael Avaría (Curanilahue),5508,4
+nuble_biobio,2020,other,Other hospitals,1057,6
+nuble_biobio,2021,117101,Hospital Clínico Herminda Martín (Chillán),18889,123
+nuble_biobio,2021,117102,Hospital de San Carlos,6715,16
+nuble_biobio,2021,118100,Hospital Clínico Regional Dr. Guillermo Grant Benavente (Concepción),28140,131
+nuble_biobio,2021,118105,Hospital San José (Coronel),5341,12
+nuble_biobio,2021,119100,Hospital Las Higueras (Talcahuano),17393,73
+nuble_biobio,2021,120101,Complejo Asistencial Dr. Víctor Ríos Ruiz (Los Ángeles),22413,64
+nuble_biobio,2021,128109,Hospital Provincial Dr. Rafael Avaría (Curanilahue),4961,14
+nuble_biobio,2021,other,Other hospitals,1204,8
+nuble_biobio,2022,117101,Hospital Clínico Herminda Martín (Chillán),22576,198
+nuble_biobio,2022,117102,Hospital de San Carlos,7621,16
+nuble_biobio,2022,118100,Hospital Clínico Regional Dr. Guillermo Grant Benavente (Concepción),30537,179
+nuble_biobio,2022,118105,Hospital San José (Coronel),6609,20
+nuble_biobio,2022,119100,Hospital Las Higueras (Talcahuano),21241,138
+nuble_biobio,2022,120101,Complejo Asistencial Dr. Víctor Ríos Ruiz (Los Ángeles),28684,94
+nuble_biobio,2022,128109,Hospital Provincial Dr. Rafael Avaría (Curanilahue),6251,15
+nuble_biobio,2022,other,Other hospitals,1313,12
+nuble_biobio,2023,117101,Hospital Clínico Herminda Martín (Chillán),24763,242
+nuble_biobio,2023,117102,Hospital de San Carlos,8249,61
+nuble_biobio,2023,118100,Hospital Clínico Regional Dr. Guillermo Grant Benavente (Concepción),33427,307
+nuble_biobio,2023,118105,Hospital San José (Coronel),7334,47
+nuble_biobio,2023,118106,Hospital de Lota,5440,31
+nuble_biobio,2023,119100,Hospital Las Higueras (Talcahuano),23381,186
+nuble_biobio,2023,119101,Hospital de Tomé,4412,16
+nuble_biobio,2023,120101,Complejo Asistencial Dr. Víctor Ríos Ruiz (Los Ángeles),30864,178
+nuble_biobio,2023,128109,Hospital Provincial Dr. Rafael Avaría (Curanilahue),6911,36
+nuble_biobio,2023,other,Other hospitals,1340,17
+nuble_biobio,2024,117101,Hospital Clínico Herminda Martín (Chillán),25595,278
+nuble_biobio,2024,117102,Hospital de San Carlos,8967,87
+nuble_biobio,2024,118100,Hospital Clínico Regional Dr. Guillermo Grant Benavente (Concepción),34454,340
+nuble_biobio,2024,118105,Hospital San José (Coronel),7642,82
+nuble_biobio,2024,118106,Hospital de Lota,6238,58
+nuble_biobio,2024,119100,Hospital Las Higueras (Talcahuano),25338,257
+nuble_biobio,2024,119101,Hospital de Tomé,4024,25
+nuble_biobio,2024,119102,Hospital Penco - Lirquén,4149,86
+nuble_biobio,2024,120101,Complejo Asistencial Dr. Víctor Ríos Ruiz (Los Ángeles),30225,206
+nuble_biobio,2024,128109,Hospital Provincial Dr. Rafael Avaría (Curanilahue),7039,26
+nuble_biobio,2024,other,Other hospitals,1324,20
+rest_biobio,2019,117101,Hospital Clínico Herminda Martín (Chillán),34,0
+rest_biobio,2019,117102,Hospital de San Carlos,35,0
+rest_biobio,2019,118100,Hospital Clínico Regional Dr. Guillermo Grant Benavente (Concepción),17088,54
+rest_biobio,2019,118105,Hospital San José (Coronel),7068,11
+rest_biobio,2019,119100,Hospital Las Higueras (Talcahuano),9326,26
+rest_biobio,2019,120101,Complejo Asistencial Dr. Víctor Ríos Ruiz (Los Ángeles),32573,147
+rest_biobio,2019,128109,Hospital Provincial Dr. Rafael Avaría (Curanilahue),6602,12
+rest_biobio,2019,other,Other hospitals,790,3
+rest_biobio,2020,117101,Hospital Clínico Herminda Martín (Chillán),29,0
+rest_biobio,2020,117102,Hospital de San Carlos,25,0
+rest_biobio,2020,118100,Hospital Clínico Regional Dr. Guillermo Grant Benavente (Concepción),10358,36
+rest_biobio,2020,118105,Hospital San José (Coronel),5248,9
+rest_biobio,2020,119100,Hospital Las Higueras (Talcahuano),5946,16
+rest_biobio,2020,120101,Complejo Asistencial Dr. Víctor Ríos Ruiz (Los Ángeles),21683,82
+rest_biobio,2020,128109,Hospital Provincial Dr. Rafael Avaría (Curanilahue),5482,4
+rest_biobio,2020,other,Other hospitals,511,3
+rest_biobio,2021,117101,Hospital Clínico Herminda Martín (Chillán),31,0
+rest_biobio,2021,117102,Hospital de San Carlos,30,0
+rest_biobio,2021,118100,Hospital Clínico Regional Dr. Guillermo Grant Benavente (Concepción),12007,62
+rest_biobio,2021,118105,Hospital San José (Coronel),5246,11
+rest_biobio,2021,119100,Hospital Las Higueras (Talcahuano),6575,33
+rest_biobio,2021,120101,Complejo Asistencial Dr. Víctor Ríos Ruiz (Los Ángeles),22310,64
+rest_biobio,2021,128109,Hospital Provincial Dr. Rafael Avaría (Curanilahue),4936,14
+rest_biobio,2021,other,Other hospitals,598,3
+rest_biobio,2022,117101,Hospital Clínico Herminda Martín (Chillán),28,0
+rest_biobio,2022,117102,Hospital de San Carlos,28,0
+rest_biobio,2022,118100,Hospital Clínico Regional Dr. Guillermo Grant Benavente (Concepción),12921,87
+rest_biobio,2022,118105,Hospital San José (Coronel),6468,20
+rest_biobio,2022,119100,Hospital Las Higueras (Talcahuano),7918,63
+rest_biobio,2022,120101,Complejo Asistencial Dr. Víctor Ríos Ruiz (Los Ángeles),28574,93
+rest_biobio,2022,128109,Hospital Provincial Dr. Rafael Avaría (Curanilahue),6225,15
+rest_biobio,2022,other,Other hospitals,730,6
+rest_biobio,2023,117101,Hospital Clínico Herminda Martín (Chillán),33,0
+rest_biobio,2023,117102,Hospital de San Carlos,23,0
+rest_biobio,2023,118100,Hospital Clínico Regional Dr. Guillermo Grant Benavente (Concepción),14242,127
+rest_biobio,2023,118105,Hospital San José (Coronel),7116,45
+rest_biobio,2023,118106,Hospital de Lota,4383,27
+rest_biobio,2023,119100,Hospital Las Higueras (Talcahuano),8876,65
+rest_biobio,2023,119101,Hospital de Tomé,4096,16
+rest_biobio,2023,120101,Complejo Asistencial Dr. Víctor Ríos Ruiz (Los Ángeles),30730,177
+rest_biobio,2023,128109,Hospital Provincial Dr. Rafael Avaría (Curanilahue),6897,36
+rest_biobio,2023,other,Other hospitals,746,10
+rest_biobio,2024,117101,Hospital Clínico Herminda Martín (Chillán),17,0
+rest_biobio,2024,117102,Hospital de San Carlos,10,0
+rest_biobio,2024,118100,Hospital Clínico Regional Dr. Guillermo Grant Benavente (Concepción),14166,135
+rest_biobio,2024,118105,Hospital San José (Coronel),7378,80
+rest_biobio,2024,118106,Hospital de Lota,5177,53
+rest_biobio,2024,119100,Hospital Las Higueras (Talcahuano),9784,105
+rest_biobio,2024,119101,Hospital de Tomé,3865,25
+rest_biobio,2024,119102,Hospital Penco - Lirquén,551,25
+rest_biobio,2024,120101,Complejo Asistencial Dr. Víctor Ríos Ruiz (Los Ángeles),30126,205
+rest_biobio,2024,128109,Hospital Provincial Dr. Rafael Avaría (Curanilahue),7030,26
+rest_biobio,2024,other,Other hospitals,688,10
+rest_chile,2019,117101,Hospital Clínico Herminda Martín (Chillán),138,0
+rest_chile,2019,117102,Hospital de San Carlos,71,0
+rest_chile,2019,118100,Hospital Clínico Regional Dr. Guillermo Grant Benavente (Concepción),182,0
+rest_chile,2019,118105,Hospital San José (Coronel),7,0
+rest_chile,2019,119100,Hospital Las Higueras (Talcahuano),179,0
+rest_chile,2019,120101,Complejo Asistencial Dr. Víctor Ríos Ruiz (Los Ángeles),206,0
+rest_chile,2019,128109,Hospital Provincial Dr. Rafael Avaría (Curanilahue),26,0
+rest_chile,2019,other,Other hospitals,848127,1649
+rest_chile,2020,117101,Hospital Clínico Herminda Martín (Chillán),119,0
+rest_chile,2020,117102,Hospital de San Carlos,74,1
+rest_chile,2020,118100,Hospital Clínico Regional Dr. Guillermo Grant Benavente (Concepción),247,2
+rest_chile,2020,118105,Hospital San José (Coronel),8,0
+rest_chile,2020,119100,Hospital Las Higueras (Talcahuano),133,0
+rest_chile,2020,120101,Complejo Asistencial Dr. Víctor Ríos Ruiz (Los Ángeles),151,1
+rest_chile,2020,128109,Hospital Provincial Dr. Rafael Avaría (Curanilahue),50,0
+rest_chile,2020,other,Other hospitals,574207,1137
+rest_chile,2021,117101,Hospital Clínico Herminda Martín (Chillán),89,0
+rest_chile,2021,117102,Hospital de San Carlos,94,1
+rest_chile,2021,118100,Hospital Clínico Regional Dr. Guillermo Grant Benavente (Concepción),424,0
+rest_chile,2021,118105,Hospital San José (Coronel),7,0
+rest_chile,2021,119100,Hospital Las Higueras (Talcahuano),108,1
+rest_chile,2021,120101,Complejo Asistencial Dr. Víctor Ríos Ruiz (Los Ángeles),167,0
+rest_chile,2021,128109,Hospital Provincial Dr. Rafael Avaría (Curanilahue),51,0
+rest_chile,2021,other,Other hospitals,601001,1711
+rest_chile,2022,117101,Hospital Clínico Herminda Martín (Chillán),92,0
+rest_chile,2022,117102,Hospital de San Carlos,79,0
+rest_chile,2022,118100,Hospital Clínico Regional Dr. Guillermo Grant Benavente (Concepción),381,2
+rest_chile,2022,118105,Hospital San José (Coronel),11,0
+rest_chile,2022,119100,Hospital Las Higueras (Talcahuano),135,0
+rest_chile,2022,120101,Complejo Asistencial Dr. Víctor Ríos Ruiz (Los Ángeles),232,0
+rest_chile,2022,128109,Hospital Provincial Dr. Rafael Avaría (Curanilahue),44,1
+rest_chile,2022,other,Other hospitals,679918,2778
+rest_chile,2023,117101,Hospital Clínico Herminda Martín (Chillán),104,1
+rest_chile,2023,117102,Hospital de San Carlos,84,1
+rest_chile,2023,118100,Hospital Clínico Regional Dr. Guillermo Grant Benavente (Concepción),435,4
+rest_chile,2023,118105,Hospital San José (Coronel),9,0
+rest_chile,2023,118106,Hospital de Lota,3,0
+rest_chile,2023,119100,Hospital Las Higueras (Talcahuano),77,0
+rest_chile,2023,119101,Hospital de Tomé,13,0
+rest_chile,2023,120101,Complejo Asistencial Dr. Víctor Ríos Ruiz (Los Ángeles),153,1
+rest_chile,2023,128109,Hospital Provincial Dr. Rafael Avaría (Curanilahue),32,1
+rest_chile,2023,other,Other hospitals,753674,4595
+rest_chile,2024,117101,Hospital Clínico Herminda Martín (Chillán),87,3
+rest_chile,2024,117102,Hospital de San Carlos,56,1
+rest_chile,2024,118100,Hospital Clínico Regional Dr. Guillermo Grant Benavente (Concepción),446,2
+rest_chile,2024,118105,Hospital San José (Coronel),12,1
+rest_chile,2024,118106,Hospital de Lota,8,0
+rest_chile,2024,119100,Hospital Las Higueras (Talcahuano),84,0
+rest_chile,2024,119101,Hospital de Tomé,17,1
+rest_chile,2024,119102,Hospital Penco - Lirquén,8,0
+rest_chile,2024,120101,Complejo Asistencial Dr. Víctor Ríos Ruiz (Los Ángeles),83,0
+rest_chile,2024,128109,Hospital Provincial Dr. Rafael Avaría (Curanilahue),37,0
+rest_chile,2024,other,Other hospitals,766681,6199
+rest_nuble,2019,117101,Hospital Clínico Herminda Martín (Chillán),22501,95
+rest_nuble,2019,117102,Hospital de San Carlos,2101,3
+rest_nuble,2019,118100,Hospital Clínico Regional Dr. Guillermo Grant Benavente (Concepción),758,9
+rest_nuble,2019,118105,Hospital San José (Coronel),4,0
+rest_nuble,2019,119100,Hospital Las Higueras (Talcahuano),357,0
+rest_nuble,2019,120101,Complejo Asistencial Dr. Víctor Ríos Ruiz (Los Ángeles),64,0
+rest_nuble,2019,128109,Hospital Provincial Dr. Rafael Avaría (Curanilahue),1,0
+rest_nuble,2019,other,Other hospitals,325,1
+rest_nuble,2020,117101,Hospital Clínico Herminda Martín (Chillán),14729,44
+rest_nuble,2020,117102,Hospital de San Carlos,1669,4
+rest_nuble,2020,118100,Hospital Clínico Regional Dr. Guillermo Grant Benavente (Concepción),467,5
+rest_nuble,2020,118105,Hospital San José (Coronel),1,0
+rest_nuble,2020,119100,Hospital Las Higueras (Talcahuano),217,0
+rest_nuble,2020,120101,Complejo Asistencial Dr. Víctor Ríos Ruiz (Los Ángeles),38,0
+rest_nuble,2020,128109,Hospital Provincial Dr. Rafael Avaría (Curanilahue),2,0
+rest_nuble,2020,other,Other hospitals,174,1
+rest_nuble,2021,117101,Hospital Clínico Herminda Martín (Chillán),16236,102
+rest_nuble,2021,117102,Hospital de San Carlos,1909,1
+rest_nuble,2021,118100,Hospital Clínico Regional Dr. Guillermo Grant Benavente (Concepción),554,13
+rest_nuble,2021,118105,Hospital San José (Coronel),1,0
+rest_nuble,2021,119100,Hospital Las Higueras (Talcahuano),231,0
+rest_nuble,2021,120101,Complejo Asistencial Dr. Víctor Ríos Ruiz (Los Ángeles),39,0
+rest_nuble,2021,other,Other hospitals,204,2
+rest_nuble,2022,117101,Hospital Clínico Herminda Martín (Chillán),19383,157
+rest_nuble,2022,117102,Hospital de San Carlos,2139,4
+rest_nuble,2022,118100,Hospital Clínico Regional Dr. Guillermo Grant Benavente (Concepción),478,3
+rest_nuble,2022,118105,Hospital San José (Coronel),1,0
+rest_nuble,2022,119100,Hospital Las Higueras (Talcahuano),228,0
+rest_nuble,2022,120101,Complejo Asistencial Dr. Víctor Ríos Ruiz (Los Ángeles),52,1
+rest_nuble,2022,128109,Hospital Provincial Dr. Rafael Avaría (Curanilahue),2,0
+rest_nuble,2022,other,Other hospitals,219,1
+rest_nuble,2023,117101,Hospital Clínico Herminda Martín (Chillán),20992,208
+rest_nuble,2023,117102,Hospital de San Carlos,2242,10
+rest_nuble,2023,118100,Hospital Clínico Regional Dr. Guillermo Grant Benavente (Concepción),450,4
+rest_nuble,2023,118105,Hospital San José (Coronel),2,0
+rest_nuble,2023,118106,Hospital de Lota,2,0
+rest_nuble,2023,119100,Hospital Las Higueras (Talcahuano),258,1
+rest_nuble,2023,119101,Hospital de Tomé,20,0
+rest_nuble,2023,120101,Complejo Asistencial Dr. Víctor Ríos Ruiz (Los Ángeles),54,1
+rest_nuble,2023,128109,Hospital Provincial Dr. Rafael Avaría (Curanilahue),2,0
+rest_nuble,2023,other,Other hospitals,207,1
+rest_nuble,2024,117101,Hospital Clínico Herminda Martín (Chillán),21646,246
+rest_nuble,2024,117102,Hospital de San Carlos,2309,13
+rest_nuble,2024,118100,Hospital Clínico Regional Dr. Guillermo Grant Benavente (Concepción),519,5
+rest_nuble,2024,118106,Hospital de Lota,1,0
+rest_nuble,2024,119100,Hospital Las Higueras (Talcahuano),289,0
+rest_nuble,2024,119101,Hospital de Tomé,20,0
+rest_nuble,2024,119102,Hospital Penco - Lirquén,6,0
+rest_nuble,2024,120101,Complejo Asistencial Dr. Víctor Ríos Ruiz (Los Ángeles),49,1
+rest_nuble,2024,128109,Hospital Provincial Dr. Rafael Avaría (Curanilahue),2,0
+rest_nuble,2024,other,Other hospitals,251,1

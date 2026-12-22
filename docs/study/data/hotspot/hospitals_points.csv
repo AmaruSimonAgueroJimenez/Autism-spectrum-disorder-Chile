@@ -1,0 +1,73 @@
+COD_HOSPITAL,hospital,cut_comuna,commune,cut_region,unit7,health_service,fixed65,first_year,latitude,longitude
+101100,Hospital Dr. Juan Noé Crevanni (Arica),15101,Arica,15,rest_chile,Arica y Parinacota,True,2019,-18.482478,-70.312948
+102100,Hospital Dr. Ernesto Torres Galdames (Iquique),1101,Iquique,1,rest_chile,Tarapacá,True,2019,-20.214354,-70.138931
+103100,Hospital Dr. Leonardo Guzmán (Antofagasta),2101,Antofagasta,2,rest_chile,Antofagasta,True,2019,-23.616852,-70.385924
+103101,Hospital Dr. Carlos Cisternas (Calama),2201,Calama,2,rest_chile,Antofagasta,True,2019,-22.445201,-68.918257
+104100,Hospital San José del Carmen (Copiapó),3101,Copiapó,3,rest_chile,Atacama,True,2019,-27.373352,-70.322127
+104103,Hospital Provincial del Huasco Monseñor Fernando Ariztía Ruiz (Vallenar),3301,Vallenar,3,rest_chile,Atacama,True,2019,-28.574949,-70.782512
+105100,Hospital San Juan de Dios (La Serena),4101,La Serena,4,rest_chile,Coquimbo,True,2019,-29.908191,-71.249732
+105101,Hospital San Pablo (Coquimbo),4102,Coquimbo,4,rest_chile,Coquimbo,True,2019,-29.968488,-71.337017
+105102,Hospital Dr. Antonio Tirado Lanas (Ovalle),4301,Ovalle,4,rest_chile,Coquimbo,True,2019,-30.599614,-71.200031
+106100,Hospital Carlos Van Buren (Valparaíso),5101,Valparaíso,5,rest_chile,Valparaíso San Antonio,True,2019,-33.050258,-71.611098
+106102,Hospital Dr. Eduardo Pereira Ramírez (Valparaíso),5101,Valparaíso,5,rest_chile,Valparaíso San Antonio,True,2019,-33.05679,-71.58962
+106103,Hospital Claudio Vicuña (San Antonio),5601,San Antonio,5,rest_chile,Valparaíso San Antonio,True,2019,-33.588809,-71.608623
+107100,Hospital Dr. Gustavo Fricke (Viña del Mar),5109,Viña del Mar,5,rest_chile,Viña del Mar Quillota,True,2019,-33.0294,-71.541725
+107101,Hospital San Martín (Quillota),5501,Quillota,5,rest_chile,Viña del Mar Quillota,True,2019,-32.901916,-71.252111
+107102,Hospital de Quilpué,5801,Quilpué,5,rest_chile,Viña del Mar Quillota,True,2019,-33.051961,-71.433933
+108100,Hospital de San Camilo (San Felipe),5701,San Felipe,5,rest_chile,Aconcagua,True,2019,-32.74977,-70.708992
+108101,Hospital San Juan de Dios (Los Andes),5301,Los Andes,5,rest_chile,Aconcagua,True,2019,-32.829664,-70.59643
+109100,"Complejo Hospitalario San José (Santiago, Independencia)",13108,Independencia,13,rest_chile,Metropolitano Norte,True,2019,-33.416586,-70.653318
+109101,"Hospital Clínico de Niños Dr. Roberto del Río (Santiago, Independencia)",13108,Independencia,13,rest_chile,Metropolitano Norte,True,2019,-33.415335,-70.655086
+110100,"Hospital San Juan de Dios (Santiago, Santiago)",13101,Santiago,13,rest_chile,Metropolitano Central,True,2019,-33.442394,-70.679188
+110110,Instituto Traumatológico Dr. Teodoro Gebauer,13101,Santiago,13,rest_chile,Metropolitano Central,False,2023,-33.434891,-70.658236
+110120,"Hospital Dr. Félix Bulnes Cerda (Santiago, Quinta Normal)",13103,Cerro Navia,13,rest_chile,Metropolitano Occidente,True,2019,-33.423625,-70.741664
+110130,Hospital Adalberto Steeger (Talagante),13601,Talagante,13,rest_chile,Metropolitano Occidente,True,2019,-33.66801,-70.920339
+110150,Hospital San José (Melipilla),13501,Melipilla,13,rest_chile,Metropolitano Occidente,True,2019,-33.69526,-71.214668
+111100,"Hospital Clínico San Borja-Arriarán (Santiago, Santiago)",13101,Santiago,13,rest_chile,Metropolitano Central,True,2019,-33.460498,-70.64232
+111101,Hospital Clínico Metropolitano El Carmen Doctor Luis Valentín Ferrada,13119,Maipú,13,rest_chile,Metropolitano Central,True,2019,-33.508212,-70.774248
+111195,Hospital de Urgencia Asistencia Pública Dr. Alejandro del Río,13101,Santiago,13,rest_chile,Metropolitano Central,True,2019,-33.444004,-70.637955
+112100,"Hospital Del Salvador (Santiago, Providencia)",13123,Providencia,13,rest_chile,Metropolitano Oriente,True,2019,-33.43664,-70.624493
+112101,"Hospital Dr. Luis Tisné B. (Santiago, Peñalolén)",13122,Peñalolén,13,rest_chile,Metropolitano Oriente,True,2019,-33.501328,-70.579408
+112102,"Hospital de Niños Dr. Luis Calvo Mackenna (Santiago, Providencia)",13123,Providencia,13,rest_chile,Metropolitano Oriente,True,2019,-33.429848,-70.614527
+112103,Instituto Nacional de Enfermedades Respiratorias y Cirugía Torácica,13123,Providencia,13,rest_chile,Metropolitano Oriente,True,2019,-33.437988,-70.621882
+112104,Instituto de Neurocirugía Dr. Alfonso Asenjo,13123,Providencia,13,rest_chile,Metropolitano Oriente,True,2019,-33.436888,-70.622448
+113100,"Hospital Barros Luco Trudeau (Santiago, San Miguel)",13130,San Miguel,13,rest_chile,Metropolitano Sur,True,2019,-33.485147,-70.644439
+113130,"Hospital Dr. Exequiel González Cortés (Santiago, San Miguel)",13130,San Miguel,13,rest_chile,Metropolitano Sur,True,2019,-33.484761,-70.648129
+113150,Hospital San Luis (Buin),13402,Buin,13,rest_chile,Metropolitano Sur,True,2019,-33.734263,-70.739547
+113180,"Hospital El Pino (Santiago, San Bernardo)",13401,San Bernardo,13,rest_chile,Metropolitano Sur,True,2019,-33.58435,-70.676793
+114101,"Complejo Hospitalario Dr. Sótero del Río (Santiago, Puente Alto)",13201,Puente Alto,13,rest_chile,Metropolitano Sur Oriente,True,2019,-33.577251,-70.581781
+114103,Hospital Padre Alberto Hurtado (San Ramón),13131,San Ramón,13,rest_chile,Metropolitano Sur Oriente,True,2019,-33.5525,-70.635024
+114105,Hospital Clínico Metropolitano La Florida Dra. Eloisa Díaz Inzunza,13110,La Florida,13,rest_chile,Metropolitano Sur Oriente,True,2019,-33.514161,-70.599148
+115100,Hospital Regional de Rancagua,6101,Rancagua,6,rest_chile,O'Higgins,True,2019,-34.155358,-70.766723
+115107,Hospital San Juan de Dios (San Fernando),6301,San Fernando,6,rest_chile,O'Higgins,True,2019,-34.575908,-70.992563
+115110,Hospital de Santa Cruz,6310,Santa Cruz,6,rest_chile,O'Higgins,True,2019,-34.634422,-71.35723
+116100,Hospital San Juan de Dios (Curicó),7301,Curicó,7,maule,Maule,True,2019,-34.978121,-71.213364
+116105,Hospital Dr. César Garavagno Burotto (Talca),7101,Talca,7,maule,Maule,True,2019,-35.426896,-71.646373
+116107,Hospital de Constitución,7102,Constitución,7,maule,Maule,False,2024,-35.339432,-72.402702
+116108,Hospital Presidente Carlos Ibáñez del Campo (Linares),7401,Linares,7,maule,Maule,True,2019,-35.844282,-71.590991
+116110,Hospital San José (Parral),7404,Parral,7,maule,Maule,True,2019,-36.141982,-71.814027
+116111,Hospital San Juan de Dios (Cauquenes),7201,Cauquenes,7,maule,Maule,False,2024,-35.963105,-72.32527
+117101,Hospital Clínico Herminda Martín (Chillán),16101,Chillán,16,rest_nuble,Ñuble,True,2019,-36.608831,-72.092671
+117102,Hospital de San Carlos,16301,San Carlos,16,hot_nuble,Ñuble,True,2019,-36.429931,-71.959831
+118100,Hospital Clínico Regional Dr. Guillermo Grant Benavente (Concepción),8101,Concepción,8,hot_conce,Concepción,True,2019,-36.82511,-73.037951
+118105,Hospital San José (Coronel),8102,Coronel,8,rest_biobio,Concepción,True,2019,-37.028242,-73.135861
+118106,Hospital de Lota,8106,Lota,8,rest_biobio,Concepción,False,2023,-37.09019,-73.155535
+119100,Hospital Las Higueras (Talcahuano),8110,Talcahuano,8,hot_conce,Talcahuano,True,2019,-36.740101,-73.108694
+119101,Hospital de Tomé,8111,Tomé,8,rest_biobio,Talcahuano,False,2023,-36.613323,-72.954554
+119102,Hospital Penco - Lirquén,8107,Penco,8,hot_conce,Talcahuano,False,2024,-36.719574,-72.975452
+120101,Complejo Asistencial Dr. Víctor Ríos Ruiz (Los Ángeles),8301,Los Ángeles,8,rest_biobio,Biobío,True,2019,-37.47365,-72.346903
+121109,Hospital Dr. Hernán Henríquez Aravena (Temuco),9101,Temuco,9,araucania,Araucanía Sur,True,2019,-38.736532,-72.599238
+121110,Hospital Dr. Abraham Godoy (Lautaro),9108,Lautaro,9,araucania,Araucanía Sur,True,2019,-38.537076,-72.418384
+121114,Hospital Intercultural de Nueva Imperial,9111,Nueva Imperial,9,araucania,Araucanía Sur,True,2019,-38.740329,-72.958314
+121117,Hospital de Pitrufquén,9114,Pitrufquén,9,araucania,Araucanía Sur,True,2019,-38.989944,-72.643501
+121121,Hospital de Villarrica,9120,Villarrica,9,araucania,Araucanía Sur,True,2019,-39.2777,-72.226793
+122100,Hospital Clínico Regional (Valdivia),14101,Valdivia,14,rest_chile,Los Ríos,True,2019,-39.831807,-73.240138
+123100,Hospital Base San José de Osorno,10301,Osorno,10,rest_chile,Osorno,True,2019,-40.5883,-73.127785
+124105,Hospital de Puerto Montt,10101,Puerto Montt,10,rest_chile,Reloncaví,True,2019,-41.44855,-72.957342
+125100,Hospital Regional (Coihaique),11101,Coyhaique,11,rest_chile,Aysén,True,2019,-45.568399,-72.073423
+126100,Hospital Clínico de Magallanes Dr. Lautaro Navarro Avaria,12101,Punta Arenas,12,rest_chile,Magallanes,True,2019,-53.12215,-70.896232
+128109,Hospital Provincial Dr. Rafael Avaría (Curanilahue),8205,Curanilahue,8,rest_biobio,Arauco,True,2019,-37.473676,-73.348238
+129100,Hospital Dr. Mauricio Heyermann (Angol),9201,Angol,9,araucania,Araucanía Norte,True,2019,-37.800539,-72.690635
+129106,Hospital San José (Victoria),9211,Victoria,9,araucania,Araucanía Norte,True,2019,-38.233942,-72.340159
+133150,Hospital de Castro,10201,Castro,10,rest_chile,Chiloé,True,2019,-42.477043,-73.76933
+200717,Complejo Asistencial Padre las Casas,9112,Padre Las Casas,9,araucania,Araucanía Sur,False,2024,-38.767835,-72.615692

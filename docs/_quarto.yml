@@ -34,6 +34,12 @@ book:
         - plates_context.qmd
         - extended_tables.qmd
         - reproducibility.qmd
+    # Second part of the study: the follow-up of the cluster of Ñuble and Biobío, in English and in Spanish.
+    # It sits last so that the chapters above keep their numbers.
+    - part: "The Ñuble–Biobío cluster"
+      chapters:
+        - hotspot.qmd
+        - hotspot_es.qmd
   sidebar:
     style: docked
     collapse-level: 2

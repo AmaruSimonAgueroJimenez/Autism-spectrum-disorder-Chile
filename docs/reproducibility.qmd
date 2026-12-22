@@ -17,6 +17,7 @@ from report_helpers import kpis, show_table
 
 tracked = subprocess.run(["git", "ls-files"], cwd=ROOT, capture_output=True, text=True).stdout.splitlines()
 tidy = list((ROOT / "docs" / "study" / "data").glob("*.csv"))
+cluster = list((ROOT / "docs" / "study" / "data" / "hotspot").glob("*.csv"))
 aggregates = list((ROOT / "output_files" / "consolidacion").glob("*.csv"))
 
 kpis([
@@ -52,9 +53,10 @@ figure, including the panel plates, without touching the original microdata.
 inventory = pd.DataFrame([
     ("output_files/consolidacion/", f"{len(aggregates)} CSV", "Analytical aggregates behind the source chapters", "yes"),
     ("docs/study/data/", f"{len(tidy)} CSV + 2 JSON", "Result tables and the verified facts file", "yes"),
+    ("docs/study/data/hotspot/", f"{len(cluster)} CSV + 2 GeoJSON", "Public tables and simplified maps of the Ñuble–Biobío chapter", "yes"),
     ("docs/study/corpus/", "135 CSV + 61 JPG", "Extended material produced by the full pipeline", "yes"),
-    ("docs/study/figuras_*.py", "2 modules", "The code that draws the figures", "yes"),
-    ("study/pipeline/", "18 modules", "The extraction and analysis pipeline", "yes"),
+    ("docs/study/figuras_*.py", "3 modules", "The code that draws the figures", "yes"),
+    ("study/pipeline/", "20 modules", "The extraction and analysis pipeline", "yes"),
     ("data/", "168 MB", "Source microdata and the commune shapefiles", "no — too large, and partly restricted"),
     ("study/manuscript/", "~1.5 GB", "Document builds of each round of revision", "no — build outputs, not inputs"),
 ], columns=["Path", "Size", "What it is", "Versioned in git"])
