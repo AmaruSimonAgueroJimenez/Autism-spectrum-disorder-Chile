@@ -1,12 +1,13 @@
 {
   "schema_version": 1,
-  "catalog_date": "2026-09-04",
+  "catalog_date": "2026-12-01",
   "project_subdirectory": "Autism",
   "profiles": {
     "hospital": ["hospital"],
     "context": ["coverage", "population", "surveys", "education", "territory"],
     "core": ["hospital", "coverage", "population", "surveys", "education", "territory"],
-    "all": ["hospital", "coverage", "population", "surveys", "education", "territory", "restricted"]
+    "environment": ["environment"],
+    "all": ["hospital", "coverage", "population", "surveys", "education", "territory", "environment", "restricted"]
   },
   "sources": [
     {
@@ -662,6 +663,1138 @@
       "coverage": "Prestadores habilitados",
       "purpose": "Oferta profesional y accesibilidad",
       "notes": "No automatizar consultas masivas sin una API o autorización explícita."
+    },
+    {
+      "id": "retc_water_emissions",
+      "label": "RETC: emisiones de contaminantes a cuerpos de agua",
+      "provider": "Ministerio del Medio Ambiente (RETC)",
+      "groups": [
+        "environment"
+      ],
+      "access": "automatic",
+      "kind": "direct",
+      "large": false,
+      "storage": "project",
+      "destination": "Ambiente/RETC/Emisiones_agua",
+      "resources": [
+        {
+          "year": 2005,
+          "url": "https://datosretc.mma.gob.cl/dataset/e90ca8ab-9c60-4e0d-9a55-d25cc2251f0e/resource/c6180a25-aa85-4a33-94f6-7f065616ef7e/download/riles-2005-ckan.csv",
+          "filename": "emisiones_agua_2005.csv"
+        },
+        {
+          "year": 2006,
+          "url": "https://datosretc.mma.gob.cl/dataset/e90ca8ab-9c60-4e0d-9a55-d25cc2251f0e/resource/8bc2edb6-ad82-474b-af10-d3fb104e74f4/download/riles-2006-ckan.csv",
+          "filename": "emisiones_agua_2006.csv"
+        },
+        {
+          "year": 2007,
+          "url": "https://datosretc.mma.gob.cl/dataset/e90ca8ab-9c60-4e0d-9a55-d25cc2251f0e/resource/296fcb53-6e24-487c-86ec-ec85038908fc/download/riles-2007-ckan.csv",
+          "filename": "emisiones_agua_2007.csv"
+        },
+        {
+          "year": 2008,
+          "url": "https://datosretc.mma.gob.cl/dataset/e90ca8ab-9c60-4e0d-9a55-d25cc2251f0e/resource/c7cb65c2-4977-4252-823f-262cb97bae19/download/riles-2008-ckan.csv",
+          "filename": "emisiones_agua_2008.csv"
+        },
+        {
+          "year": 2009,
+          "url": "https://datosretc.mma.gob.cl/dataset/e90ca8ab-9c60-4e0d-9a55-d25cc2251f0e/resource/34552093-52aa-4a35-a4b3-230bb4e75d7b/download/riles-2009-ckan.csv",
+          "filename": "emisiones_agua_2009.csv"
+        },
+        {
+          "year": 2010,
+          "url": "https://datosretc.mma.gob.cl/dataset/e90ca8ab-9c60-4e0d-9a55-d25cc2251f0e/resource/0e7e943f-6158-4253-a53a-04cbdcb81a0c/download/riles-2010-ckan.csv",
+          "filename": "emisiones_agua_2010.csv"
+        },
+        {
+          "year": 2011,
+          "url": "https://datosretc.mma.gob.cl/dataset/e90ca8ab-9c60-4e0d-9a55-d25cc2251f0e/resource/ebfd5ad7-2e46-43e0-9a3c-0f52d75e5f2f/download/riles-2011-ckan.csv",
+          "filename": "emisiones_agua_2011.csv"
+        },
+        {
+          "year": 2012,
+          "url": "https://datosretc.mma.gob.cl/dataset/e90ca8ab-9c60-4e0d-9a55-d25cc2251f0e/resource/131ba022-ba01-4c74-be1c-632f14841f6d/download/riles-2012-ckan.csv",
+          "filename": "emisiones_agua_2012.csv"
+        },
+        {
+          "year": 2013,
+          "url": "https://datosretc.mma.gob.cl/dataset/e90ca8ab-9c60-4e0d-9a55-d25cc2251f0e/resource/775685d7-150a-4b84-9b8d-d7d50a0d0f06/download/riles-2013-ckan.csv",
+          "filename": "emisiones_agua_2013.csv"
+        },
+        {
+          "year": 2014,
+          "url": "https://datosretc.mma.gob.cl/dataset/e90ca8ab-9c60-4e0d-9a55-d25cc2251f0e/resource/67df27dc-8954-4421-98f5-9ef5266c5b70/download/riles-2014-ckan.csv",
+          "filename": "emisiones_agua_2014.csv"
+        },
+        {
+          "year": 2015,
+          "url": "https://datosretc.mma.gob.cl/dataset/e90ca8ab-9c60-4e0d-9a55-d25cc2251f0e/resource/04a6b4a4-a9db-446f-863c-e1eb5f1a945e/download/riles-2015-ckan.csv",
+          "filename": "emisiones_agua_2015.csv"
+        },
+        {
+          "year": 2016,
+          "url": "https://datosretc.mma.gob.cl/dataset/e90ca8ab-9c60-4e0d-9a55-d25cc2251f0e/resource/70327fa1-c76d-40e2-8830-be12b2bd4598/download/riles-2016-ckan.csv",
+          "filename": "emisiones_agua_2016.csv"
+        },
+        {
+          "year": 2017,
+          "url": "https://datosretc.mma.gob.cl/dataset/e90ca8ab-9c60-4e0d-9a55-d25cc2251f0e/resource/0fc15dac-d5e8-40d1-aefc-41fc35d2514a/download/riles-2017-ckan.csv",
+          "filename": "emisiones_agua_2017.csv"
+        },
+        {
+          "year": 2018,
+          "url": "https://datosretc.mma.gob.cl/dataset/e90ca8ab-9c60-4e0d-9a55-d25cc2251f0e/resource/9a87d90b-fc65-4996-af1f-d1b2fbc20a66/download/riles-2018-ckan.csv",
+          "filename": "emisiones_agua_2018.csv"
+        },
+        {
+          "year": 2019,
+          "url": "https://datosretc.mma.gob.cl/dataset/e90ca8ab-9c60-4e0d-9a55-d25cc2251f0e/resource/f3d1a7f1-80d4-4f6e-ba2e-ba7e9ddb66f7/download/riles-2019-ckan.csv",
+          "filename": "emisiones_agua_2019.csv"
+        },
+        {
+          "year": 2020,
+          "url": "https://datosretc.mma.gob.cl/dataset/e90ca8ab-9c60-4e0d-9a55-d25cc2251f0e/resource/041eb3e7-87b0-4be3-a980-4c837b02e97f/download/riles-2020-ckan.csv",
+          "filename": "emisiones_agua_2020.csv"
+        },
+        {
+          "year": 2021,
+          "url": "https://datosretc.mma.gob.cl/dataset/e90ca8ab-9c60-4e0d-9a55-d25cc2251f0e/resource/74566ebc-2846-44a3-b950-fa1614dc0416/download/riles-2021-ckan.csv",
+          "filename": "emisiones_agua_2021.csv"
+        },
+        {
+          "year": 2022,
+          "url": "https://datosretc.mma.gob.cl/dataset/e90ca8ab-9c60-4e0d-9a55-d25cc2251f0e/resource/daad50b0-d5be-43c5-80ef-789b28d19f7f/download/riles-ckan-2022.xlsx",
+          "filename": "emisiones_agua_2022.xlsx"
+        },
+        {
+          "year": 2023,
+          "url": "https://datosretc.mma.gob.cl/dataset/e90ca8ab-9c60-4e0d-9a55-d25cc2251f0e/resource/ca5b0842-2581-443b-87e6-d5676cd6c8fb/download/riles-ckan-2023.xlsx",
+          "filename": "emisiones_agua_2023.xlsx"
+        },
+        {
+          "year": 2024,
+          "url": "https://datosretc.mma.gob.cl/dataset/e90ca8ab-9c60-4e0d-9a55-d25cc2251f0e/resource/125e004c-a03a-458f-9cff-727384f60eda/download/riles-ckan-2024.xlsx",
+          "filename": "emisiones_agua_2024.xlsx"
+        }
+      ],
+      "landing_url": "https://datosretc.mma.gob.cl/dataset/emisiones-al-agua",
+      "license": "Creative Commons Attribution (CC-BY)",
+      "coverage": "2005-2024, un archivo por año, por establecimiento y contaminante",
+      "purpose": "Carga declarada de contaminantes en residuos líquidos por comuna, como exposición ambiental a contrastar",
+      "notes": "Enlaces leídos en la página del conjunto de datos el 2026-12-01. Son toneladas anuales informadas por los establecimientos, sin verificación independiente. Los CSV revisados (2005, 2019 y 2021) vienen en Latin-1, separados por punto y coma, con id_comuna, latitud y longitud; los de 2019 y 2021 usan coma decimal y traen contaminante, ducto y norma. Los de 2022 a 2024 son XLSX. Las columnas cambian entre años (2005 no trae CIIU6; 2021 agrega nombre_ducto, tabla y origen): revisar los encabezados antes de unirlos. No se baja el archivo combinado 2005-2017, que repite los anuales. Para sumar un año nuevo, copiar aquí el enlace de descarga que muestra el recurso en la página del conjunto."
+    },
+    {
+      "id": "retc_sewer_transfers",
+      "label": "RETC: transferencias de riles al alcantarillado",
+      "provider": "Ministerio del Medio Ambiente (RETC)",
+      "groups": [
+        "environment"
+      ],
+      "access": "automatic",
+      "kind": "direct",
+      "large": false,
+      "storage": "project",
+      "destination": "Ambiente/RETC/Riles_alcantarillado",
+      "resources": [
+        {
+          "year": 2005,
+          "url": "https://datosretc.mma.gob.cl/dataset/1dc3bed5-0f1d-4d6d-a89b-5cf62a5d3987/resource/db6ca8aa-40d0-42b3-9322-e64194bfd347/download/transferencias-de-riles-al-alcantarillado-2005_v2.csv",
+          "filename": "riles_alcantarillado_2005.csv"
+        },
+        {
+          "year": 2006,
+          "url": "https://datosretc.mma.gob.cl/dataset/1dc3bed5-0f1d-4d6d-a89b-5cf62a5d3987/resource/84205e4c-f6ce-4844-a8d7-b2874b5c18cb/download/transferencias-de-riles-al-alcantarillado-2006_v2.csv",
+          "filename": "riles_alcantarillado_2006.csv"
+        },
+        {
+          "year": 2007,
+          "url": "https://datosretc.mma.gob.cl/dataset/1dc3bed5-0f1d-4d6d-a89b-5cf62a5d3987/resource/6f8a99b5-2088-429d-b120-49a9f46f83dd/download/transferencias-de-riles-al-alcantarillado-2007_v2.csv",
+          "filename": "riles_alcantarillado_2007.csv"
+        },
+        {
+          "year": 2008,
+          "url": "https://datosretc.mma.gob.cl/dataset/1dc3bed5-0f1d-4d6d-a89b-5cf62a5d3987/resource/87f8b057-6fa5-4a1d-85d9-c8c4c8a4930b/download/transferencias-de-riles-al-alcantarillado-2008_v2.csv",
+          "filename": "riles_alcantarillado_2008.csv"
+        },
+        {
+          "year": 2009,
+          "url": "https://datosretc.mma.gob.cl/dataset/1dc3bed5-0f1d-4d6d-a89b-5cf62a5d3987/resource/ce804181-7470-4e52-a567-42240cf2b0f8/download/transferencias-de-riles-al-alcantarillado-2009_v2.csv",
+          "filename": "riles_alcantarillado_2009.csv"
+        },
+        {
+          "year": 2010,
+          "url": "https://datosretc.mma.gob.cl/dataset/1dc3bed5-0f1d-4d6d-a89b-5cf62a5d3987/resource/b9f2a412-0cfc-4a76-9ce5-be371619d3cc/download/transferencias-de-riles-al-alcantarillado-2010_v2.csv",
+          "filename": "riles_alcantarillado_2010.csv"
+        },
+        {
+          "year": 2011,
+          "url": "https://datosretc.mma.gob.cl/dataset/1dc3bed5-0f1d-4d6d-a89b-5cf62a5d3987/resource/42a1aec0-c771-4129-8892-3c8187afb559/download/transferencias-de-riles-al-alcantarillado-2011_v2.csv",
+          "filename": "riles_alcantarillado_2011.csv"
+        },
+        {
+          "year": 2012,
+          "url": "https://datosretc.mma.gob.cl/dataset/1dc3bed5-0f1d-4d6d-a89b-5cf62a5d3987/resource/81c38ddb-bf43-4afc-8f67-9daaed990144/download/transferencias-de-riles-al-alcantarillado-2012_v2.csv",
+          "filename": "riles_alcantarillado_2012.csv"
+        },
+        {
+          "year": 2013,
+          "url": "https://datosretc.mma.gob.cl/dataset/1dc3bed5-0f1d-4d6d-a89b-5cf62a5d3987/resource/2df4f179-2fb9-462d-b804-8f781e551cbc/download/transferencias-de-riles-al-alcantarillado-2013_v2.csv",
+          "filename": "riles_alcantarillado_2013.csv"
+        },
+        {
+          "year": 2014,
+          "url": "https://datosretc.mma.gob.cl/dataset/1dc3bed5-0f1d-4d6d-a89b-5cf62a5d3987/resource/27bc3ea4-94ab-4015-a297-4b7bf057da29/download/transferencias-de-riles-al-alcantarillado-2014_v2.csv",
+          "filename": "riles_alcantarillado_2014.csv"
+        },
+        {
+          "year": 2015,
+          "url": "https://datosretc.mma.gob.cl/dataset/1dc3bed5-0f1d-4d6d-a89b-5cf62a5d3987/resource/d03baf8b-1eb9-4f6c-a7e9-6a6f07a3e749/download/transferencias-de-riles-al-alcantarillado-2015_v2.csv",
+          "filename": "riles_alcantarillado_2015.csv"
+        },
+        {
+          "year": 2016,
+          "url": "https://datosretc.mma.gob.cl/dataset/1dc3bed5-0f1d-4d6d-a89b-5cf62a5d3987/resource/007c0803-4a8d-443b-a1a9-75a8ec7be165/download/transferencias-de-riles-al-alcantarillado-2016_v2.csv",
+          "filename": "riles_alcantarillado_2016.csv"
+        },
+        {
+          "year": 2017,
+          "url": "https://datosretc.mma.gob.cl/dataset/1dc3bed5-0f1d-4d6d-a89b-5cf62a5d3987/resource/0386825a-66ae-4d6b-b937-6579a0ca0ec9/download/transferencias-de-riles-al-alcantarillado-2017_v2.csv",
+          "filename": "riles_alcantarillado_2017.csv"
+        },
+        {
+          "year": 2018,
+          "url": "https://datosretc.mma.gob.cl/dataset/1dc3bed5-0f1d-4d6d-a89b-5cf62a5d3987/resource/990fd6ec-198e-43b2-81b6-b1da0fc6c07b/download/transferencias-de-riles-al-alcantarillado-2018_v2.xlsx",
+          "filename": "riles_alcantarillado_2018.xlsx"
+        },
+        {
+          "year": 2019,
+          "url": "https://datosretc.mma.gob.cl/dataset/1dc3bed5-0f1d-4d6d-a89b-5cf62a5d3987/resource/74d01128-ba21-43d1-836b-62d83f40a289/download/transferencias-de-riles-al-alcantarillado-2019_v2.csv",
+          "filename": "riles_alcantarillado_2019.csv"
+        },
+        {
+          "year": 2020,
+          "url": "https://datosretc.mma.gob.cl/dataset/1dc3bed5-0f1d-4d6d-a89b-5cf62a5d3987/resource/f9cdd2aa-a135-41d2-848f-5e5976255f33/download/riles_609_2020_ckan_v1.csv",
+          "filename": "riles_alcantarillado_2020.csv"
+        }
+      ],
+      "landing_url": "https://datosretc.mma.gob.cl/dataset/transferencia-de-riles-al-alcantarillado",
+      "license": "Creative Commons Attribution (CC-BY)",
+      "coverage": "2005-2020, un archivo por año, por establecimiento",
+      "purpose": "Descargas industriales que llegan a las plantas de aguas servidas, complemento de las emisiones directas",
+      "notes": "Enlaces leídos en la página del conjunto de datos el 2026-12-01. El portal lista 2021, 2022 y 2023-2024 sin archivo: el RETC informa que no recibió esos datos de la fuente de origen. La serie disponible termina en 2020. El CSV de 2019 viene en UTF-8 con BOM, separado por punto y coma, y trae la comuna por nombre, sin código; la norma informada es el DS 609/1998."
+    },
+    {
+      "id": "retc_hazwaste_generation",
+      "label": "RETC: generación de residuos peligrosos",
+      "provider": "Ministerio del Medio Ambiente (RETC)",
+      "groups": [
+        "environment"
+      ],
+      "access": "automatic",
+      "kind": "direct",
+      "large": false,
+      "storage": "project",
+      "destination": "Ambiente/RETC/Residuos_peligrosos/Generacion",
+      "resources": [
+        {
+          "year": 2006,
+          "url": "https://datosretc.mma.gob.cl/dataset/afafa3fb-a442-4fa5-99c8-222081f230b6/resource/01e84942-dd93-44dc-ac30-b419a4d28ae8/download/gen-sidrep-2006-ckan.csv",
+          "filename": "respel_generacion_2006.csv"
+        },
+        {
+          "year": 2007,
+          "url": "https://datosretc.mma.gob.cl/dataset/afafa3fb-a442-4fa5-99c8-222081f230b6/resource/38de9eac-d3cd-4460-b1c9-6ff5e76a0ac5/download/gen-sidrep-2007-ckan.csv",
+          "filename": "respel_generacion_2007.csv"
+        },
+        {
+          "year": 2008,
+          "url": "https://datosretc.mma.gob.cl/dataset/afafa3fb-a442-4fa5-99c8-222081f230b6/resource/dba50e22-a952-4ee7-8cb9-bd9c35989a32/download/gen-sidrep-2008-ckan.csv",
+          "filename": "respel_generacion_2008.csv"
+        },
+        {
+          "year": 2009,
+          "url": "https://datosretc.mma.gob.cl/dataset/afafa3fb-a442-4fa5-99c8-222081f230b6/resource/f70d75d6-18c7-43fb-a3fd-6a862ef6c31e/download/gen-sidrep-2009-ckan.csv",
+          "filename": "respel_generacion_2009.csv"
+        },
+        {
+          "year": 2010,
+          "url": "https://datosretc.mma.gob.cl/dataset/afafa3fb-a442-4fa5-99c8-222081f230b6/resource/92d7960b-5f77-45a4-99e1-591e3b4d355f/download/gen-sidrep-2010-ckan.csv",
+          "filename": "respel_generacion_2010.csv"
+        },
+        {
+          "year": 2011,
+          "url": "https://datosretc.mma.gob.cl/dataset/afafa3fb-a442-4fa5-99c8-222081f230b6/resource/bb15184a-ad46-4d75-a6a5-b3949f628082/download/gen-sidrep-2011-ckan.csv",
+          "filename": "respel_generacion_2011.csv"
+        },
+        {
+          "year": 2012,
+          "url": "https://datosretc.mma.gob.cl/dataset/afafa3fb-a442-4fa5-99c8-222081f230b6/resource/85ad442f-81d4-4e3b-b3db-1dd0378c2c15/download/gen-sidrep-2012-ckan.csv",
+          "filename": "respel_generacion_2012.csv"
+        },
+        {
+          "year": 2013,
+          "url": "https://datosretc.mma.gob.cl/dataset/afafa3fb-a442-4fa5-99c8-222081f230b6/resource/cc0617b9-1110-4c4b-bd55-72f0a33d72aa/download/gen-sidrep-2013-ckan.csv",
+          "filename": "respel_generacion_2013.csv"
+        },
+        {
+          "year": 2014,
+          "url": "https://datosretc.mma.gob.cl/dataset/afafa3fb-a442-4fa5-99c8-222081f230b6/resource/dcf00e16-0832-4502-95b9-b42173d482cf/download/gen-sidrep-2014-ckan.csv",
+          "filename": "respel_generacion_2014.csv"
+        },
+        {
+          "year": 2015,
+          "url": "https://datosretc.mma.gob.cl/dataset/afafa3fb-a442-4fa5-99c8-222081f230b6/resource/00a5f76a-9cab-4a1d-9dbd-bc4f1a1effa1/download/gen-sidrep-2015-ckan.csv",
+          "filename": "respel_generacion_2015.csv"
+        },
+        {
+          "year": 2016,
+          "url": "https://datosretc.mma.gob.cl/dataset/afafa3fb-a442-4fa5-99c8-222081f230b6/resource/b8fe28f5-2d19-4035-a1e8-65fd398f19b9/download/gen-sidrep-2016-ckan.csv",
+          "filename": "respel_generacion_2016.csv"
+        },
+        {
+          "year": 2017,
+          "url": "https://datosretc.mma.gob.cl/dataset/afafa3fb-a442-4fa5-99c8-222081f230b6/resource/91e16799-6fc7-4360-a81f-b88e9012fe27/download/gen-sidrep-2017-ckan.csv",
+          "filename": "respel_generacion_2017.csv"
+        },
+        {
+          "year": 2018,
+          "url": "https://datosretc.mma.gob.cl/dataset/afafa3fb-a442-4fa5-99c8-222081f230b6/resource/79508ed6-23c6-42fd-aaa9-c52c85811ea7/download/gen-sidrep-2018-ckan.csv",
+          "filename": "respel_generacion_2018.csv"
+        },
+        {
+          "year": 2019,
+          "url": "https://datosretc.mma.gob.cl/dataset/afafa3fb-a442-4fa5-99c8-222081f230b6/resource/69aa7601-339c-4db5-9228-fe987f5c0083/download/gen-sidrep-2019-ckan.csv",
+          "filename": "respel_generacion_2019.csv"
+        },
+        {
+          "year": 2020,
+          "url": "https://datosretc.mma.gob.cl/dataset/afafa3fb-a442-4fa5-99c8-222081f230b6/resource/0d6875c8-4334-442b-8701-027ed4f69cdb/download/gen-sidrep-2020-ckan.csv",
+          "filename": "respel_generacion_2020.csv"
+        },
+        {
+          "year": 2021,
+          "url": "https://datosretc.mma.gob.cl/dataset/afafa3fb-a442-4fa5-99c8-222081f230b6/resource/6dd37e4f-9075-4620-9917-8d425a0d7e86/download/gen-sidrep-2021-ckan.csv",
+          "filename": "respel_generacion_2021.csv"
+        },
+        {
+          "year": 2022,
+          "url": "https://datosretc.mma.gob.cl/dataset/afafa3fb-a442-4fa5-99c8-222081f230b6/resource/2aa5893c-480e-4b39-bebc-e7dacdcf67ee/download/gen-sidrep-2022-ckan.csv",
+          "filename": "respel_generacion_2022.csv"
+        },
+        {
+          "year": 2023,
+          "url": "https://datosretc.mma.gob.cl/dataset/afafa3fb-a442-4fa5-99c8-222081f230b6/resource/54ab8c8f-62dd-4fe4-921e-b09a00da67e5/download/gen-sidrep-2023-ckan.csv",
+          "filename": "respel_generacion_2023.csv"
+        },
+        {
+          "year": 2024,
+          "url": "https://datosretc.mma.gob.cl/dataset/afafa3fb-a442-4fa5-99c8-222081f230b6/resource/1f1fdebf-1239-4147-9c6b-f99ef8e73f73/download/gen-sidrep-2024-ckan.xlsx",
+          "filename": "respel_generacion_2024.xlsx"
+        },
+        {
+          "year": 2025,
+          "url": "https://datosretc.mma.gob.cl/dataset/afafa3fb-a442-4fa5-99c8-222081f230b6/resource/8d893d0f-ae37-459d-be3e-e10d22526a51/download/ckan_respel_gen_2025.xlsx",
+          "filename": "respel_generacion_2025.xlsx"
+        }
+      ],
+      "landing_url": "https://datosretc.mma.gob.cl/dataset/generacion-de-residuos-peligrosos",
+      "license": "Creative Commons Attribution (CC-BY)",
+      "coverage": "2006-2025, un archivo por año, por establecimiento generador",
+      "purpose": "Toneladas de residuos peligrosos generadas por comuna y tipo de peligrosidad",
+      "notes": "Enlaces leídos en la página del conjunto de datos el 2026-12-01. Declaraciones del sistema SIDREP. El CSV de 2019 viene en Latin-1, separado por punto y coma, con id_comuna, coordenadas, peligrosidad, contaminantes y estado de la materia. No se baja el archivo combinado 2006-2018, que repite los anuales. Generar un residuo no equivale a liberarlo en la comuna: leerlo junto con los destinatarios."
+    },
+    {
+      "id": "retc_hazwaste_recipients",
+      "label": "RETC: destinatarios de residuos peligrosos",
+      "provider": "Ministerio del Medio Ambiente (RETC)",
+      "groups": [
+        "environment"
+      ],
+      "access": "automatic",
+      "kind": "direct",
+      "large": false,
+      "storage": "project",
+      "destination": "Ambiente/RETC/Residuos_peligrosos/Destinatarios",
+      "resources": [
+        {
+          "year": 2006,
+          "url": "https://datosretc.mma.gob.cl/dataset/0a035936-aecc-42e7-bed0-1400f6234c01/resource/02253fae-e4c2-45f6-b0c0-563f89f11848/download/dest-sidrep-2006-ckan.csv",
+          "filename": "respel_destinatarios_2006.csv"
+        },
+        {
+          "year": 2007,
+          "url": "https://datosretc.mma.gob.cl/dataset/0a035936-aecc-42e7-bed0-1400f6234c01/resource/09ee49ac-4c25-411b-85e2-820668044c45/download/dest-sidrep-2007-ckan.csv",
+          "filename": "respel_destinatarios_2007.csv"
+        },
+        {
+          "year": 2008,
+          "url": "https://datosretc.mma.gob.cl/dataset/0a035936-aecc-42e7-bed0-1400f6234c01/resource/ac43fa86-8882-4642-8cbe-abb5c66a41e5/download/dest-sidrep-2008-ckan.csv",
+          "filename": "respel_destinatarios_2008.csv"
+        },
+        {
+          "year": 2009,
+          "url": "https://datosretc.mma.gob.cl/dataset/0a035936-aecc-42e7-bed0-1400f6234c01/resource/e2842a39-cc51-48f2-a9f6-f9992baa3cc4/download/dest-sidrep-2009-ckan.csv",
+          "filename": "respel_destinatarios_2009.csv"
+        },
+        {
+          "year": 2010,
+          "url": "https://datosretc.mma.gob.cl/dataset/0a035936-aecc-42e7-bed0-1400f6234c01/resource/4f2a684a-b1c8-4bea-9933-717434886392/download/dest-sidrep-2010-ckan.csv",
+          "filename": "respel_destinatarios_2010.csv"
+        },
+        {
+          "year": 2011,
+          "url": "https://datosretc.mma.gob.cl/dataset/0a035936-aecc-42e7-bed0-1400f6234c01/resource/bf85a734-9e51-4b16-9e91-4137b032ae93/download/dest-sidrep-2011-ckan.csv",
+          "filename": "respel_destinatarios_2011.csv"
+        },
+        {
+          "year": 2012,
+          "url": "https://datosretc.mma.gob.cl/dataset/0a035936-aecc-42e7-bed0-1400f6234c01/resource/67db48a2-5085-46c7-af8d-34fe4ec97b4a/download/dest-sidrep-2012-ckan.csv",
+          "filename": "respel_destinatarios_2012.csv"
+        },
+        {
+          "year": 2013,
+          "url": "https://datosretc.mma.gob.cl/dataset/0a035936-aecc-42e7-bed0-1400f6234c01/resource/2dca6a43-2f06-467b-9939-28bae13c169c/download/dest-sidrep-2013-ckan.csv",
+          "filename": "respel_destinatarios_2013.csv"
+        },
+        {
+          "year": 2014,
+          "url": "https://datosretc.mma.gob.cl/dataset/0a035936-aecc-42e7-bed0-1400f6234c01/resource/39e55d20-a823-496b-a640-8072560b1cff/download/dest-sidrep-2014-ckan.csv",
+          "filename": "respel_destinatarios_2014.csv"
+        },
+        {
+          "year": 2015,
+          "url": "https://datosretc.mma.gob.cl/dataset/0a035936-aecc-42e7-bed0-1400f6234c01/resource/327e0119-1fcf-45e9-92b2-5659e42314db/download/dest-sidrep-2015-ckan.csv",
+          "filename": "respel_destinatarios_2015.csv"
+        },
+        {
+          "year": 2016,
+          "url": "https://datosretc.mma.gob.cl/dataset/0a035936-aecc-42e7-bed0-1400f6234c01/resource/233717ae-239c-46b5-b489-20b174e02a30/download/dest-sidrep-2016-ckan.csv",
+          "filename": "respel_destinatarios_2016.csv"
+        },
+        {
+          "year": 2017,
+          "url": "https://datosretc.mma.gob.cl/dataset/0a035936-aecc-42e7-bed0-1400f6234c01/resource/820a9395-f3ed-408f-8c22-dff6e72a34fa/download/dest-sidrep-2017-ckan.csv",
+          "filename": "respel_destinatarios_2017.csv"
+        },
+        {
+          "year": 2018,
+          "url": "https://datosretc.mma.gob.cl/dataset/0a035936-aecc-42e7-bed0-1400f6234c01/resource/82de20f8-8618-4fd0-894d-0223b668724e/download/dest-sidrep-2018-ckan.csv",
+          "filename": "respel_destinatarios_2018.csv"
+        },
+        {
+          "year": 2019,
+          "url": "https://datosretc.mma.gob.cl/dataset/0a035936-aecc-42e7-bed0-1400f6234c01/resource/c2a9288c-5d9a-447c-9698-86793bc7c672/download/dest-sidrep-2019-ckan.csv",
+          "filename": "respel_destinatarios_2019.csv"
+        },
+        {
+          "year": 2020,
+          "url": "https://datosretc.mma.gob.cl/dataset/0a035936-aecc-42e7-bed0-1400f6234c01/resource/e69b36d7-4524-4b63-96b4-e0b6730f8b5b/download/dest-sidrep-2020-ckan.csv",
+          "filename": "respel_destinatarios_2020.csv"
+        },
+        {
+          "year": 2021,
+          "url": "https://datosretc.mma.gob.cl/dataset/0a035936-aecc-42e7-bed0-1400f6234c01/resource/6624e821-5ccc-4561-967e-978707d3df44/download/dest-sidrep-2021-ckan.csv",
+          "filename": "respel_destinatarios_2021.csv"
+        },
+        {
+          "year": 2022,
+          "url": "https://datosretc.mma.gob.cl/dataset/0a035936-aecc-42e7-bed0-1400f6234c01/resource/4070aab4-7974-412a-8eb5-c2858ba64460/download/dest-sidrep-2022-ckan.csv",
+          "filename": "respel_destinatarios_2022.csv"
+        },
+        {
+          "year": 2023,
+          "url": "https://datosretc.mma.gob.cl/dataset/0a035936-aecc-42e7-bed0-1400f6234c01/resource/9d30c6b5-f605-4fe0-8763-97e3f7d9a8b4/download/dest-sidrep-2023-ckan.csv",
+          "filename": "respel_destinatarios_2023.csv"
+        },
+        {
+          "year": 2024,
+          "url": "https://datosretc.mma.gob.cl/dataset/0a035936-aecc-42e7-bed0-1400f6234c01/resource/92725d07-a3b4-457b-9cf3-9b58ff716c0d/download/dest-sidrep-2024-ckan.xlsx",
+          "filename": "respel_destinatarios_2024.xlsx"
+        },
+        {
+          "year": 2025,
+          "url": "https://datosretc.mma.gob.cl/dataset/0a035936-aecc-42e7-bed0-1400f6234c01/resource/5d4b3f25-fe4a-4b14-bd11-b09e0f7d434a/download/ckan_respel_dest_2025.xlsx",
+          "filename": "respel_destinatarios_2025.xlsx"
+        }
+      ],
+      "landing_url": "https://datosretc.mma.gob.cl/dataset/transferencias-fuera-de-sitio",
+      "license": "Open Data Commons Open Database License (ODbL)",
+      "coverage": "2006-2025, un archivo por año, por establecimiento destinatario",
+      "purpose": "Ubicar las comunas que reciben, tratan o disponen residuos peligrosos",
+      "notes": "Enlaces leídos en la página del conjunto de datos el 2026-12-01. Declaraciones del sistema SIDREP, con el mismo esquema que la generación (el CSV de 2019 trae id_comuna y coordenadas del destinatario). No se baja el archivo histórico 2006-2018, que repite los anuales. La licencia es ODbL, distinta de la del resto del RETC: revisar sus condiciones antes de publicar bases derivadas."
+    },
+    {
+      "id": "retc_sewage_sludge",
+      "label": "RETC: lodos de plantas de tratamiento de aguas servidas",
+      "provider": "Ministerio del Medio Ambiente (RETC)",
+      "groups": [
+        "environment"
+      ],
+      "access": "automatic",
+      "kind": "direct",
+      "large": false,
+      "storage": "project",
+      "destination": "Ambiente/RETC/Lodos_PTAS",
+      "resources": [
+        {
+          "year": 2014,
+          "url": "https://datosretc.mma.gob.cl/dataset/fa07f4e0-95ce-4f09-97a3-0b545103ceaf/resource/f7adcb46-b55b-414b-803c-135e56e1750c/download/lodos-sinader-2014-ckan.csv",
+          "filename": "lodos_ptas_2014.csv"
+        },
+        {
+          "year": 2015,
+          "url": "https://datosretc.mma.gob.cl/dataset/fa07f4e0-95ce-4f09-97a3-0b545103ceaf/resource/6689352b-8903-49cd-b1fa-d1f66e4de72c/download/lodos-sinader-2015-ckan.csv",
+          "filename": "lodos_ptas_2015.csv"
+        },
+        {
+          "year": 2016,
+          "url": "https://datosretc.mma.gob.cl/dataset/fa07f4e0-95ce-4f09-97a3-0b545103ceaf/resource/4a66b6bd-cacf-413c-b2ca-83da0418ba82/download/lodos-sinader-2016-ckan.csv",
+          "filename": "lodos_ptas_2016.csv"
+        },
+        {
+          "year": 2017,
+          "url": "https://datosretc.mma.gob.cl/dataset/fa07f4e0-95ce-4f09-97a3-0b545103ceaf/resource/fe0a519b-9745-40f2-b5c5-222e9f903f39/download/lodos-sinader-2017-ckan.csv",
+          "filename": "lodos_ptas_2017.csv"
+        },
+        {
+          "year": 2018,
+          "url": "https://datosretc.mma.gob.cl/dataset/fa07f4e0-95ce-4f09-97a3-0b545103ceaf/resource/a2152d8c-d6b4-43c2-a52e-b9e5b8a69e6e/download/lodos-sinader-2018-ckan.csv",
+          "filename": "lodos_ptas_2018.csv"
+        },
+        {
+          "year": 2019,
+          "url": "https://datosretc.mma.gob.cl/dataset/fa07f4e0-95ce-4f09-97a3-0b545103ceaf/resource/8e9ca6d8-c4fe-491e-bd56-145a93825750/download/lodos-sinader-2019-ckan.csv",
+          "filename": "lodos_ptas_2019.csv"
+        },
+        {
+          "year": 2020,
+          "url": "https://datosretc.mma.gob.cl/dataset/fa07f4e0-95ce-4f09-97a3-0b545103ceaf/resource/70e6c860-633e-4297-a13c-a9abf4824bce/download/lodos-sinader-2020-ckan.csv",
+          "filename": "lodos_ptas_2020.csv"
+        },
+        {
+          "year": 2021,
+          "url": "https://datosretc.mma.gob.cl/dataset/fa07f4e0-95ce-4f09-97a3-0b545103ceaf/resource/2fa6e346-d9cb-4513-8ece-82fed1c3f80d/download/lodos-sinader-2021-ckan.csv",
+          "filename": "lodos_ptas_2021.csv"
+        },
+        {
+          "year": 2022,
+          "url": "https://datosretc.mma.gob.cl/dataset/fa07f4e0-95ce-4f09-97a3-0b545103ceaf/resource/76435d2e-4fc4-4d02-a57c-e2dc3a0f529b/download/lodos-sinader-2022-ckan.csv",
+          "filename": "lodos_ptas_2022.csv"
+        },
+        {
+          "year": 2023,
+          "url": "https://datosretc.mma.gob.cl/dataset/fa07f4e0-95ce-4f09-97a3-0b545103ceaf/resource/d04f10b1-4b4a-4186-b9a8-9999d266fad5/download/lodos-sinader-2023-ckan.csv",
+          "filename": "lodos_ptas_2023.csv"
+        },
+        {
+          "year": 2024,
+          "url": "https://datosretc.mma.gob.cl/dataset/fa07f4e0-95ce-4f09-97a3-0b545103ceaf/resource/a8d6a45a-6626-4a75-9617-6792cf94e786/download/ckan_lodos_2024.xlsx",
+          "filename": "lodos_ptas_2024.xlsx"
+        },
+        {
+          "year": 2025,
+          "url": "https://datosretc.mma.gob.cl/dataset/fa07f4e0-95ce-4f09-97a3-0b545103ceaf/resource/ed964033-00fd-46c1-a9e6-d27b14399847/download/ckan_lodos_2025.xlsx",
+          "filename": "lodos_ptas_2025.xlsx"
+        }
+      ],
+      "landing_url": "https://datosretc.mma.gob.cl/dataset/generacion-de-lodos-de-plantas-de-tratamiento-de-aguas-servidas",
+      "license": "Creative Commons Attribution (CC-BY)",
+      "coverage": "2014-2025, un archivo por año, por establecimiento generador",
+      "purpose": "Generación de lodos de aguas servidas y comuna a la que se envían",
+      "notes": "Enlaces leídos en la página del conjunto de datos el 2026-12-01. Declaraciones del sistema SINADER. El CSV de 2019 viene en UTF-8 con BOM, separado por punto y coma, con id_comuna, tipo de lodo y tratamiento, y con el establecimiento y la comuna de destino en las columnas de trazabilidad. No se baja el archivo combinado 2014-2017, que repite los anuales."
+    },
+    {
+      "id": "retc_establishments",
+      "label": "RETC: establecimientos registrados en ventanilla única",
+      "provider": "Ministerio del Medio Ambiente (RETC)",
+      "groups": [
+        "environment"
+      ],
+      "access": "automatic",
+      "kind": "direct",
+      "large": false,
+      "storage": "project",
+      "destination": "Ambiente/RETC/Establecimientos",
+      "resources": [
+        {
+          "url": "https://datosretc.mma.gob.cl/dataset/220c2663-92e3-4d42-87d8-5a1f9417e40f/resource/d1682353-3e5f-4100-9a53-f4b9650e2984/download/establecimientos_ckan.xlsx",
+          "filename": "establecimientos_vu.xlsx",
+          "size": 3006952
+        }
+      ],
+      "landing_url": "https://datosretc.mma.gob.cl/dataset/establecimientos",
+      "license": "Creative Commons Attribution (CC-BY)",
+      "coverage": "Archivo único; el servidor lo informa modificado por última vez el 2018-12-06",
+      "purpose": "Catálogo de establecimientos para unir los conjuntos del RETC por su identificador",
+      "notes": "Enlace leído en la página del conjunto de datos el 2026-12-01; 3.006.952 bytes. Es una fotografía de 2018: los establecimientos posteriores solo aparecen en los archivos anuales."
+    },
+    {
+      "id": "ine_agro_census_2021_tables",
+      "label": "Censo Agropecuario y Forestal 2021: tabulados",
+      "provider": "Instituto Nacional de Estadísticas",
+      "groups": [
+        "environment"
+      ],
+      "access": "automatic",
+      "kind": "direct",
+      "large": false,
+      "storage": "project",
+      "destination": "Ambiente/INE/Censo_Agropecuario_2021/tabulados",
+      "resources": [
+        {
+          "url": "https://www.ine.gob.cl/docs/default-source/censo-agropecuario/cuadros-estadisticos/2021/01_numero_superficie_de_upa_censadas_regional-xlsx.xlsx?sfvrsn=e2e01fde_4",
+          "filename": "01_numero_superficie_de_upa_censadas_regional.xlsx",
+          "size": 14285
+        },
+        {
+          "url": "https://www.ine.gob.cl/docs/default-source/censo-agropecuario/cuadros-estadisticos/2021/actividad-principal-regi%C3%B3n.xlsx?sfvrsn=ed2861ec_4",
+          "filename": "actividad_principal_region.xlsx",
+          "size": 15907
+        },
+        {
+          "url": "https://www.ine.gob.cl/docs/default-source/censo-agropecuario/cuadros-estadisticos/2021/tipo-gesti%C3%B3n-regi%C3%B3n-comuna.xlsx?sfvrsn=509b6bdc_4",
+          "filename": "tipo_gestion_region_comuna.xlsx",
+          "size": 39911
+        },
+        {
+          "url": "https://www.ine.gob.cl/docs/default-source/censo-agropecuario/cuadros-estadisticos/2021/tama%C3%B1o-upa-regi%C3%B3n-comuna.xlsx?sfvrsn=a7a01956_4",
+          "filename": "tamano_upa_region_comuna.xlsx",
+          "size": 82973
+        },
+        {
+          "url": "https://www.ine.gob.cl/docs/default-source/censo-agropecuario/cuadros-estadisticos/2021/numero-de-upa-y-superficie-por-categor%C3%ADa-de-uso-del-suelo.xlsx?sfvrsn=3ea7240d_4",
+          "filename": "numero_de_upa_y_superficie_por_categoria_de_uso_del_suelo.xlsx",
+          "size": 118089
+        },
+        {
+          "url": "https://www.ine.gob.cl/docs/default-source/censo-agropecuario/cuadros-estadisticos/2021/numero-superficie-de-upa-riego-secano-regional-comunal.xlsx?sfvrsn=6e924c08_4",
+          "filename": "numero_superficie_de_upa_riego_secano_regional_comunal.xlsx",
+          "size": 1294626
+        },
+        {
+          "url": "https://www.ine.gob.cl/docs/default-source/censo-agropecuario/cuadros-estadisticos/2021/numero-superficie-de-upa-aire-libre-bajo-cubierta-regional-comunal.xlsx?sfvrsn=1b4ff3eb_4",
+          "filename": "numero_superficie_de_upa_aire_libre_bajo_cubierta_regional_comunal.xlsx",
+          "size": 1802883
+        },
+        {
+          "url": "https://www.ine.gob.cl/docs/default-source/censo-agropecuario/cuadros-estadisticos/2021/numero-superficie-de-upa-frutales-regional-comunal.xlsx?sfvrsn=8888eeae_4",
+          "filename": "numero_superficie_de_upa_frutales_regional_comunal.xlsx",
+          "size": 676694
+        },
+        {
+          "url": "https://www.ine.gob.cl/docs/default-source/censo-agropecuario/cuadros-estadisticos/2021/numero-superficie-de-upa-forestal-regional-comunal.xlsx?sfvrsn=bd86ecdc_4",
+          "filename": "numero_superficie_de_upa_forestal_regional_comunal.xlsx",
+          "size": 194996
+        },
+        {
+          "url": "https://www.ine.gob.cl/docs/default-source/censo-agropecuario/cuadros-estadisticos/2021/numero-superficie-de-upa-bosque-nativo-regional-comunal.xlsx?sfvrsn=c7dc35ec_4",
+          "filename": "numero_superficie_de_upa_bosque_nativo_regional_comunal.xlsx",
+          "size": 651546
+        },
+        {
+          "url": "https://www.ine.gob.cl/docs/default-source/censo-agropecuario/cuadros-estadisticos/2021/superficie-principal-sistema-riego.xlsx?sfvrsn=9969d3dd_4",
+          "filename": "superficie_principal_sistema_riego.xlsx",
+          "size": 6420645
+        },
+        {
+          "url": "https://www.ine.gob.cl/docs/default-source/censo-agropecuario/cuadros-estadisticos/2021/existencias-animales.xlsx?sfvrsn=d78db453_4",
+          "filename": "existencias_animales.xlsx",
+          "size": 13724
+        },
+        {
+          "url": "https://www.ine.gob.cl/docs/default-source/censo-agropecuario/cuadros-estadisticos/2021/existencias-colmenas.xlsx?sfvrsn=4bf98b99_4",
+          "filename": "existencias_colmenas.xlsx",
+          "size": 11538
+        },
+        {
+          "url": "https://www.ine.gob.cl/docs/default-source/censo-agropecuario/cuadros-estadisticos/2021/numero-upa-orientaci%C3%B3n-colmenas.xlsx?sfvrsn=95a75fa5_4",
+          "filename": "numero_upa_orientacion_colmenas.xlsx",
+          "size": 11120
+        },
+        {
+          "url": "https://www.ine.gob.cl/docs/default-source/censo-agropecuario/cuadros-estadisticos/2021/numero-upa-practicas-mejoramiento-suelo.xlsx?sfvrsn=1026cc35_4",
+          "filename": "numero_upa_practicas_mejoramiento_suelo.xlsx",
+          "size": 13046
+        },
+        {
+          "url": "https://www.ine.gob.cl/docs/default-source/censo-agropecuario/cuadros-estadisticos/2021/trabajo-agr%C3%ADcola.xlsx?sfvrsn=853d58d4_4",
+          "filename": "trabajo_agricola.xlsx",
+          "size": 12539
+        },
+        {
+          "url": "https://www.ine.gob.cl/docs/default-source/censo-agropecuario/cuadros-estadisticos/2021/numero-productores-tramos-edad.xlsx?sfvrsn=bf1c811c_4",
+          "filename": "numero_productores_tramos_edad.xlsx",
+          "size": 14660
+        },
+        {
+          "url": "https://www.ine.gob.cl/docs/default-source/censo-agropecuario/cuadros-estadisticos/2021/numero-personas-administradoras.xlsx?sfvrsn=b7c11f0_4",
+          "filename": "numero_personas_administradoras.xlsx",
+          "size": 12881
+        },
+        {
+          "url": "https://www.ine.gob.cl/docs/default-source/censo-agropecuario/cuadros-estadisticos/2021/numero-productores-pueblos-originarios.xlsx?sfvrsn=dbe7edbb_4",
+          "filename": "numero_productores_pueblos_originarios.xlsx",
+          "size": 17683
+        },
+        {
+          "url": "https://www.ine.gob.cl/docs/default-source/censo-agropecuario/cuadros-estadisticos/2021/numero-persona-natural-tipo-tenencia.xlsx?sfvrsn=5b4f3b61_4",
+          "filename": "numero_persona_natural_tipo_tenencia.xlsx",
+          "size": 16406
+        },
+        {
+          "url": "https://www.ine.gob.cl/docs/default-source/censo-agropecuario/cuadros-estadisticos/2021/superficie-categor%C3%ADa-cultivo-regi%C3%B3n-comuna.xlsx?sfvrsn=305b56fe_4",
+          "filename": "superficie_categoria_cultivo_region_comuna.xlsx",
+          "size": 102273
+        }
+      ],
+      "landing_url": "https://www.ine.gob.cl/estadisticas-por-tema/agricultura-y-medio-ambiente/censo-agropecuario",
+      "license": "Fuente oficial INE; revisar términos de uso",
+      "coverage": "Año agrícola 2020-2021; 21 tabulados, parte de ellos con detalle comunal",
+      "purpose": "Uso del suelo y superficie por categoría de cultivo como aproximación a la actividad agrícola comunal",
+      "notes": "Lista y tamaños leídos en la página del INE el 2026-12-01. Ningún tabulado publica el uso de plaguicidas, herbicidas o fertilizantes: esas preguntas solo están en los microdatos (ine_agro_census_2021_microdata). Los tabulados de existencias de animales y de prácticas de mejoramiento de suelo llegan solo a región. Los tres tabulados comunales revisados (uso del suelo, frutales por especie y categoría de cultivo) identifican la comuna por nombre, sin código CUT."
+    },
+    {
+      "id": "ine_agro_census_2021_microdata",
+      "label": "Censo Agropecuario y Forestal 2021: microdatos de uso del suelo, cultivos, ganado y manejo",
+      "provider": "Instituto Nacional de Estadísticas",
+      "groups": [
+        "environment"
+      ],
+      "access": "automatic",
+      "kind": "direct",
+      "large": false,
+      "storage": "project",
+      "destination": "Ambiente/INE/Censo_Agropecuario_2021/microdatos",
+      "resources": [
+        {
+          "url": "https://www.ine.gob.cl/docs/default-source/censo-agropecuario/base-de-datos/2021/actividad-silvoagropecuaria/csv/seccion_8.csv?sfvrsn=47781184_2&download=true",
+          "filename": "seccion_8.csv",
+          "size": 150164668
+        },
+        {
+          "url": "https://www.ine.gob.cl/docs/default-source/censo-agropecuario/base-de-datos/2021/actividad-silvoagropecuaria/csv/seccion_9_bosque_nativo.csv?sfvrsn=c41b47c9_2&download=true",
+          "filename": "seccion_9_bosque_nativo.csv",
+          "size": 4363999
+        },
+        {
+          "url": "https://www.ine.gob.cl/docs/default-source/censo-agropecuario/base-de-datos/2021/actividad-silvoagropecuaria/csv/seccion_9_cereales.csv?sfvrsn=a2cfd798_2&download=true",
+          "filename": "seccion_9_cereales.csv",
+          "size": 8322803
+        },
+        {
+          "url": "https://www.ine.gob.cl/docs/default-source/censo-agropecuario/base-de-datos/2021/actividad-silvoagropecuaria/csv/seccion_9_flores.csv?sfvrsn=7715fc6b_2&download=true",
+          "filename": "seccion_9_flores.csv",
+          "size": 622651
+        },
+        {
+          "url": "https://www.ine.gob.cl/docs/default-source/censo-agropecuario/base-de-datos/2021/actividad-silvoagropecuaria/csv/seccion_9_forestal.csv?sfvrsn=ddafa247_2&download=true",
+          "filename": "seccion_9_forestal.csv",
+          "size": 5270545
+        },
+        {
+          "url": "https://www.ine.gob.cl/docs/default-source/censo-agropecuario/base-de-datos/2021/actividad-silvoagropecuaria/csv/seccion_9_forrajeras.csv?sfvrsn=517f671f_2&download=true",
+          "filename": "seccion_9_forrajeras.csv",
+          "size": 5870824
+        },
+        {
+          "url": "https://www.ine.gob.cl/docs/default-source/censo-agropecuario/base-de-datos/2021/actividad-silvoagropecuaria/csv/seccion_9_frutales.csv?sfvrsn=62387a48_2&download=true",
+          "filename": "seccion_9_frutales.csv",
+          "size": 18408032
+        },
+        {
+          "url": "https://www.ine.gob.cl/docs/default-source/censo-agropecuario/base-de-datos/2021/actividad-silvoagropecuaria/csv/seccion_9_hortalizas.csv?sfvrsn=30ebb146_2&download=true",
+          "filename": "seccion_9_hortalizas.csv",
+          "size": 20156020
+        },
+        {
+          "url": "https://www.ine.gob.cl/docs/default-source/censo-agropecuario/base-de-datos/2021/actividad-silvoagropecuaria/csv/seccion_9_industriales.csv?sfvrsn=fc63baa0_2&download=true",
+          "filename": "seccion_9_industriales.csv",
+          "size": 412438
+        },
+        {
+          "url": "https://www.ine.gob.cl/docs/default-source/censo-agropecuario/base-de-datos/2021/actividad-silvoagropecuaria/csv/seccion_9_leguminosas_tuberculos.csv?sfvrsn=2d5d1bb4_2&download=true",
+          "filename": "seccion_9_leguminosas_tuberculos.csv",
+          "size": 5434656
+        },
+        {
+          "url": "https://www.ine.gob.cl/docs/default-source/censo-agropecuario/base-de-datos/2021/actividad-silvoagropecuaria/csv/seccion_9_praderas.csv?sfvrsn=24a74846_2&download=true",
+          "filename": "seccion_9_praderas.csv",
+          "size": 3069073
+        },
+        {
+          "url": "https://www.ine.gob.cl/docs/default-source/censo-agropecuario/base-de-datos/2021/actividad-silvoagropecuaria/csv/seccion_9_semilleros.csv?sfvrsn=46755865_2&download=true",
+          "filename": "seccion_9_semilleros.csv",
+          "size": 436073
+        },
+        {
+          "url": "https://www.ine.gob.cl/docs/default-source/censo-agropecuario/base-de-datos/2021/actividad-silvoagropecuaria/csv/seccion_9_vinas.csv?sfvrsn=67f43e6f_2&download=true",
+          "filename": "seccion_9_vinas.csv",
+          "size": 1389207
+        },
+        {
+          "url": "https://www.ine.gob.cl/docs/default-source/censo-agropecuario/base-de-datos/2021/actividad-silvoagropecuaria/csv/seccion_9_viveros.csv?sfvrsn=ba008ed4_2&download=true",
+          "filename": "seccion_9_viveros.csv",
+          "size": 207661
+        },
+        {
+          "url": "https://www.ine.gob.cl/docs/default-source/censo-agropecuario/base-de-datos/2021/actividad-silvoagropecuaria/csv/seccion_10_aves.csv?sfvrsn=25ced888_2&download=true",
+          "filename": "seccion_10_aves.csv",
+          "size": 7320246
+        },
+        {
+          "url": "https://www.ine.gob.cl/docs/default-source/censo-agropecuario/base-de-datos/2021/actividad-silvoagropecuaria/csv/seccion_10_bovinos.csv?sfvrsn=364e4469_2&download=true",
+          "filename": "seccion_10_bovinos.csv",
+          "size": 6044135
+        },
+        {
+          "url": "https://www.ine.gob.cl/docs/default-source/censo-agropecuario/base-de-datos/2021/actividad-silvoagropecuaria/csv/seccion_10_porcinos.csv?sfvrsn=8bb0c87d_2&download=true",
+          "filename": "seccion_10_porcinos.csv",
+          "size": 1561592
+        },
+        {
+          "url": "https://www.ine.gob.cl/docs/default-source/censo-agropecuario/base-de-datos/2021/actividad-silvoagropecuaria/csv/seccion_11.csv?sfvrsn=82ec992_2&download=true",
+          "filename": "seccion_11.csv",
+          "size": 92603906
+        }
+      ],
+      "landing_url": "https://www.ine.gob.cl/estadisticas-por-tema/agricultura-y-medio-ambiente/censo-agropecuario",
+      "license": "Fuente oficial INE; revisar términos de uso",
+      "coverage": "Año agrícola 2020-2021; predio con comuna (secciones 8 y 9) y establecimiento con región (secciones 10 y 11)",
+      "purpose": "Indicadores comunales de uso de agroquímicos, superficie por especie y existencias de ganado",
+      "notes": "18 CSV, 331.658.529 bytes según el INE (2026-12-01). Vienen en UTF-8 con BOM, separados por punto y coma, con coma decimal, NA en los vacíos y una columna de glosa (_Glo) junto a cada código. La sección 11 (prácticas de manejo y medio ambiente) trae fertilizantes (PM213), tipo de plaguicida (PM214), herbicida (PM215), control biológico (PM216) y manejo de agroquímicos y de sus envases (PM217 a PM220), por establecimiento y solo con región. Para llegar a comuna hay que unirla por GUID y Establecimiento con los predios de la sección 8, que traen CUT_COMUNA y la superficie por uso (US61). La sección 9 da la superficie por especie en cada predio; la sección 10, las existencias de bovinos, porcinos y aves por establecimiento. No se bajan las secciones de productor, servicios, riego, activos, trabajo y ventas ni la base Hogar Agrícola."
+    },
+    {
+      "id": "ine_agro_census_2021_docs",
+      "label": "Censo Agropecuario y Forestal 2021: diccionario, cédula y metodología",
+      "provider": "Instituto Nacional de Estadísticas",
+      "groups": [
+        "environment"
+      ],
+      "access": "automatic",
+      "kind": "direct",
+      "large": false,
+      "storage": "project",
+      "destination": "Ambiente/INE/Censo_Agropecuario_2021/documentos",
+      "resources": [
+        {
+          "url": "https://www.ine.gob.cl/docs/default-source/censo-agropecuario/base-de-datos/2021/documentos/diccionario-de-variables.xlsx?sfvrsn=d8b056a6_4",
+          "filename": "diccionario_de_variables.xlsx",
+          "size": 141420
+        },
+        {
+          "url": "https://www.ine.gob.cl/docs/default-source/censo-agropecuario/base-de-datos/2021/documentos/manual-de-usuario-de-bases-de-datos.pdf?sfvrsn=79ab6fff_4",
+          "filename": "manual_de_usuario_de_bases_de_datos.pdf",
+          "size": 1736359
+        },
+        {
+          "url": "https://www.ine.gob.cl/docs/default-source/censo-agropecuario/metodologia/2021/documento-metodol%C3%B3gico-caf-2021.pdf?sfvrsn=157b7b33_4",
+          "filename": "documento_metodologico_caf_2021.pdf",
+          "size": 1774974
+        },
+        {
+          "url": "https://www.ine.gob.cl/docs/default-source/censo-agropecuario/metodologia/2021/anexo-indicadores-de-calidad.pdf?sfvrsn=c76aa98_4",
+          "filename": "anexo_indicadores_de_calidad.pdf",
+          "size": 1218960
+        },
+        {
+          "url": "https://www.ine.gob.cl/docs/default-source/censo-agropecuario/metodologia/2021/cedula-censal-viii-caf-facsimil.pdf?sfvrsn=d73e72cd_6",
+          "filename": "cedula_censal_viii_caf_facsimil.pdf",
+          "size": 996672
+        },
+        {
+          "url": "https://www.ine.gob.cl/docs/default-source/censo-agropecuario/metodologia/2021/listado-de-especies-2021.pdf?sfvrsn=46c8f434_8",
+          "filename": "listado_de_especies_2021.pdf",
+          "size": 327575
+        }
+      ],
+      "landing_url": "https://www.ine.gob.cl/estadisticas-por-tema/agricultura-y-medio-ambiente/censo-agropecuario",
+      "license": "Fuente oficial INE; revisar términos de uso",
+      "coverage": "Documentación del censo 2021",
+      "purpose": "Interpretar variables, códigos y niveles (UPA, establecimiento, predio) de los microdatos",
+      "notes": "Lista y tamaños leídos en la página del INE el 2026-12-01. El diccionario define las tablas por nivel y las variables geográficas. No se bajan la memoria censal (74 MB) ni el manual de terreno."
+    },
+    {
+      "id": "ine_agro_census_2007_tables",
+      "label": "Censo Agropecuario y Forestal 2007: tabulados comunales",
+      "provider": "Instituto Nacional de Estadísticas",
+      "groups": [
+        "environment"
+      ],
+      "access": "automatic",
+      "kind": "direct",
+      "large": false,
+      "storage": "project",
+      "destination": "Ambiente/INE/Censo_Agropecuario_2007",
+      "resources": [
+        {
+          "url": "https://www.ine.gob.cl/docs/default-source/censo-agropecuario/cuadros-estadisticos/2007/numero-de-miembros-del-hogar-del-productor-agropecuario-y-forestal-individual-por-actividades-silvoagropecuarias.xls?sfvrsn=886cf56d_6",
+          "filename": "tabulados/numero_de_miembros_del_hogar_del_productor_agropecuario_y_forestal_individual_por_actividades_silvoagropecuarias.xls",
+          "size": 217712
+        },
+        {
+          "url": "https://www.ine.gob.cl/docs/default-source/censo-agropecuario/cuadros-estadisticos/2007/numero-y-superficie-de-las-explotaciones-agropecuarias-con-tierra-por-tamano-segun-region-provincia-y-comuna.xls?sfvrsn=2d17830e_6",
+          "filename": "tabulados/numero_y_superficie_de_las_explotaciones_agropecuarias_con_tierra_por_tamano_segun_region_provincia_y_comuna.xls",
+          "size": 241680
+        },
+        {
+          "url": "https://www.ine.gob.cl/docs/default-source/censo-agropecuario/cuadros-estadisticos/2007/existencia-de-ganado-en-las-explotaciones-agropecuarias-y-forestales-por-especie-region-provincia-y-comuna.xls?sfvrsn=295fad23_7",
+          "filename": "tabulados/existencia_de_ganado_en_las_explotaciones_agropecuarias_y_forestales_por_especie_region_provincia_y_comuna.xls",
+          "size": 239929
+        },
+        {
+          "url": "https://www.ine.gob.cl/docs/default-source/censo-agropecuario/cuadros-estadisticos/2007/numero-y-superficie-de-las-explotaciones-agropecuarias-por-condicion-jur%C3%ADdica-del-productor.xls?sfvrsn=820c3427_6",
+          "filename": "tabulados/numero_y_superficie_de_las_explotaciones_agropecuarias_por_condicion_juridica_del_productor.xls",
+          "size": 225819
+        },
+        {
+          "url": "https://www.ine.gob.cl/docs/default-source/censo-agropecuario/cuadros-estadisticos/2007/numero-y-superficie-de-las-explotaciones-censadas-por-tipo-segun-region-provincia-y-comuna.xls?sfvrsn=24ecb0c4_6",
+          "filename": "tabulados/numero_y_superficie_de_las_explotaciones_censadas_por_tipo_segun_region_provincia_y_comuna.xls",
+          "size": 131137
+        },
+        {
+          "url": "https://www.ine.gob.cl/docs/default-source/censo-agropecuario/cuadros-estadisticos/2007/personal-permanente-y-estacional-que-trabaja-en-las-explotaciones-agropecuarias-y-forestales-por-genero.xls?sfvrsn=ac27550b_6",
+          "filename": "tabulados/personal_permanente_y_estacional_que_trabaja_en_las_explotaciones_agropecuarias_y_forestales_por_genero.xls",
+          "size": 172813
+        },
+        {
+          "url": "https://www.ine.gob.cl/docs/default-source/censo-agropecuario/cuadros-estadisticos/2007/productores-agropecuarios-y-forestales-individuales-por-pueblo-originario-seg%C3%BAn-region-provincia-y-comuna.xls?sfvrsn=de914b1c_6",
+          "filename": "tabulados/productores_agropecuarios_y_forestales_individuales_por_pueblo_originario_segun_region_provincia_y_comuna.xls",
+          "size": 113819
+        },
+        {
+          "url": "https://www.ine.gob.cl/docs/default-source/censo-agropecuario/cuadros-estadisticos/2007/superficie-con-frutales-en-plantacion-compacta-o-industrial-y-huertos-caseros-en-formacion-y-produccion.xls?sfvrsn=d6754108_6",
+          "filename": "tabulados/superficie_con_frutales_en_plantacion_compacta_o_industrial_y_huertos_caseros_en_formacion_y_produccion.xls",
+          "size": 1164118
+        },
+        {
+          "url": "https://www.ine.gob.cl/docs/default-source/censo-agropecuario/cuadros-estadisticos/2007/superficie-cultivada-con-hortalizas-ano-agricola-2006-2007-por-sistema-de-cultivo.xls?sfvrsn=95c95f8_6",
+          "filename": "tabulados/superficie_cultivada_con_hortalizas_ano_agricola_2006_2007_por_sistema_de_cultivo.xls",
+          "size": 1202516
+        },
+        {
+          "url": "https://www.ine.gob.cl/docs/default-source/censo-agropecuario/cuadros-estadisticos/2007/superficie-de-las-explotaciones-agropecuarias-con-tierra-por-uso-del-suelo.xls?sfvrsn=6f3b6e14_6",
+          "filename": "tabulados/superficie_de_las_explotaciones_agropecuarias_con_tierra_por_uso_del_suelo.xls",
+          "size": 141285
+        },
+        {
+          "url": "https://www.ine.gob.cl/docs/default-source/censo-agropecuario/cuadros-estadisticos/2007/superficie-de-las-plantaciones-forestales-por-especie-en-las-explotaciones-forestales.xls?sfvrsn=a68068e7_6",
+          "filename": "tabulados/superficie_de_las_plantaciones_forestales_por_especie_en_las_explotaciones_forestales.xls",
+          "size": 213542
+        },
+        {
+          "url": "https://www.ine.gob.cl/docs/default-source/censo-agropecuario/cuadros-estadisticos/2007/superficie-de-las-explotaciones-forestales-por-uso-del-suelo-seg%C3%BAn-region-provincia-y-comuna.xls?sfvrsn=33076f5_6",
+          "filename": "tabulados/superficie_de_las_explotaciones_forestales_por_uso_del_suelo_segun_region_provincia_y_comuna.xls",
+          "size": 157585
+        },
+        {
+          "url": "https://www.ine.gob.cl/docs/default-source/censo-agropecuario/cuadros-estadisticos/2007/superficie-plantada-con-vinas-y-parronales-viniferos-por-grupo-de-variedades-en-riego-y-secano.xls?sfvrsn=f0b0b749_6",
+          "filename": "tabulados/superficie_plantada_con_vinas_y_parronales_viniferos_por_grupo_de_variedades_en_riego_y_secano.xls",
+          "size": 136618
+        },
+        {
+          "url": "https://www.ine.gob.cl/docs/default-source/censo-agropecuario/cuadros-estadisticos/2007/superficie-regada-en-las-explotaciones-agropecuarias-ano-agricola-2006-2007-por-sistemas-de-riego.xls?sfvrsn=bb644ea2_8",
+          "filename": "tabulados/superficie_regada_en_las_explotaciones_agropecuarias_ano_agricola_2006_2007_por_sistemas_de_riego.xls",
+          "size": 249961
+        },
+        {
+          "url": "https://www.ine.gob.cl/docs/default-source/censo-agropecuario/cuadros-estadisticos/2007/superficie-sembrada-produccion-y-rendimiento-de-cultivos-industriales-en-riego-y-secano.xls?sfvrsn=195efb07_8",
+          "filename": "tabulados/superficie_sembrada_produccion_y_rendimiento_de_cultivos_industriales_en_riego_y_secano.xls",
+          "size": 205617
+        },
+        {
+          "url": "https://www.ine.gob.cl/docs/default-source/censo-agropecuario/cuadros-estadisticos/2007/superficie-total-sembrada-o-plantada-por-grupo-de-cultivos.xls?sfvrsn=8a8251e6_6",
+          "filename": "tabulados/superficie_total_sembrada_o_plantada_por_grupo_de_cultivos.xls",
+          "size": 229952
+        },
+        {
+          "url": "https://www.ine.gob.cl/docs/default-source/censo-agropecuario/cuadros-estadisticos/2007/superficie-sembrada-produccion-y-rendimiento-de-cereales-leguminosas-y-tuberculos-en-riego-y-secano.xls?sfvrsn=8aeeed5d_8",
+          "filename": "tabulados/superficie_sembrada_produccion_y_rendimiento_de_cereales_leguminosas_y_tuberculos_en_riego_y_secano.xls",
+          "size": 788919
+        },
+        {
+          "url": "https://www.ine.gob.cl/docs/default-source/censo-agropecuario/metodologia/2007/informe-metodol%C3%B3gico-censo-agropecuario.pdf?sfvrsn=c8c7e0bf_8",
+          "filename": "documentos/informe_metodologico_censo_agropecuario_2007.pdf",
+          "size": 957205
+        }
+      ],
+      "landing_url": "https://www.ine.gob.cl/estadisticas-por-tema/agricultura-y-medio-ambiente/censo-agropecuario",
+      "license": "Fuente oficial INE; revisar términos de uso",
+      "coverage": "Año agrícola 2006-2007; 17 tabulados por región, provincia y comuna, más el informe metodológico",
+      "purpose": "Uso del suelo, cultivos y ganado antes del nacimiento de la mayoría de las personas con episodios registrados en 2019-2024",
+      "notes": "Lista y tamaños leídos en la página del INE el 2026-12-01. La división comunal es la de 2007: hay que llevarla a los códigos vigentes antes de comparar con 2021 (las comunas de Ñuble pasaron de la región 8 a la 16 en 2018). La página no ofrece los microdatos de 2007."
+    },
+    {
+      "id": "censo2024_housing_services",
+      "label": "Censo 2024: servicios básicos de la vivienda",
+      "provider": "Instituto Nacional de Estadísticas",
+      "groups": [
+        "environment"
+      ],
+      "access": "automatic",
+      "kind": "direct",
+      "large": false,
+      "storage": "project",
+      "destination": "Poblacion/INE/Censo_2024",
+      "resources": [
+        {
+          "url": "https://censo2024.ine.gob.cl/wp-content/uploads/2025/05/V4_Servicios_basicos_de_la_vivienda.xlsx",
+          "filename": "V4_servicios_basicos_vivienda.xlsx"
+        }
+      ],
+      "landing_url": "https://censo2024.ine.gob.cl/estadisticas/",
+      "license": "Fuente oficial INE; revisar términos de uso",
+      "coverage": "Censo 2024, tabulado V4 de vivienda",
+      "purpose": "Viviendas según origen del agua, para aproximar el consumo de agua que no viene de la red pública",
+      "notes": "Enlace leído en la página de estadísticas del Censo 2024 el 2026-12-01. Confirmar al abrirlo que incluye el origen del agua, que llega a comuna y que separa urbano y rural."
+    },
+    {
+      "id": "censo2017_water_origin",
+      "label": "Censo 2017: origen del agua de la vivienda, tabulado y microdatos",
+      "provider": "Instituto Nacional de Estadísticas",
+      "groups": [
+        "environment"
+      ],
+      "access": "automatic",
+      "kind": "direct",
+      "large": false,
+      "storage": "project",
+      "destination": "Poblacion/INE/Censo_2017",
+      "resources": [
+        {
+          "url": "https://www.ine.gob.cl/docs/default-source/censo-de-poblacion-y-vivienda/bbdd/censo-2017/csv/csv-identificaci%C3%B3n-geogr%C3%A1fica-censo-2017.rar?sfvrsn=1ae6f56c_2&download=true",
+          "filename": "microdatos/csv_identificacion_geografica_censo_2017.rar",
+          "size": 453852
+        },
+        {
+          "url": "https://www.ine.gob.cl/docs/default-source/censo-de-poblacion-y-vivienda/bbdd/censo-2017/csv/csv-manzana---entidad-censo-2017.rar?sfvrsn=1ce846c8_2&download=true",
+          "filename": "microdatos/csv_manzana_entidad_censo_2017.rar",
+          "size": 7641516
+        },
+        {
+          "url": "https://www.ine.gob.cl/docs/default-source/censo-de-poblacion-y-vivienda/bbdd/censo-2017/csv/csv-viviendas-censo-2017.rar?sfvrsn=d741a14a_2&download=true",
+          "filename": "microdatos/csv_viviendas_censo_2017.rar",
+          "size": 29656653
+        },
+        {
+          "url": "https://www.ine.gob.cl/docs/default-source/censo-de-poblacion-y-vivienda/bbdd/censo-2017/manual-de-usuario/manual_de_usuario_censo_2017_16r.pdf?sfvrsn=38710602_4",
+          "filename": "microdatos/manual_de_usuario_censo_2017_16r.pdf",
+          "size": 2063946
+        },
+        {
+          "url": "https://www.ine.gob.cl/docs/default-source/censo-de-poblacion-y-vivienda/cuadros-estadisticos/censo-2017/7_3_vivienda.xls?sfvrsn=bdeb6bba_4",
+          "filename": "7_3_vivienda_origen_agua.xls",
+          "size": 294784
+        },
+        {
+          "url": "https://www.ine.gob.cl/docs/default-source/censo-de-poblacion-y-vivienda/cuadros-estadisticos/censo-2017/conceptos-usados-en-cuadros-estad%C3%ADsticos.pdf?sfvrsn=f1ddbb89_4",
+          "filename": "conceptos_usados_en_cuadros_estadisticos.pdf",
+          "size": 770617
+        }
+      ],
+      "landing_url": "https://www.ine.gob.cl/estadisticas-por-tema/demografia-y-poblacion/censo-de-poblacion-y-vivienda",
+      "license": "Fuente oficial INE; revisar términos de uso",
+      "coverage": "Censo 2017; tabulado 7.3 y microdatos de viviendas y de manzana o entidad",
+      "purpose": "Proporción de viviendas sin red pública de agua por comuna y área, medida antes de los episodios registrados en 2019-2024",
+      "notes": "Lista y tamaños leídos en la página del INE el 2026-12-01. Si el tabulado 7.3 no llega a comuna, el dato se calcula con los microdatos de viviendas (pregunta de origen del agua; ver el manual de usuario). Los microdatos vienen en RAR: para abrirlos se necesita unar, 7-Zip o bsdtar."
+    },
+    {
+      "id": "dga_water_quality_stations",
+      "label": "DGA: estaciones de la red de calidad de aguas",
+      "provider": "Dirección General de Aguas",
+      "groups": [
+        "environment"
+      ],
+      "access": "automatic",
+      "kind": "direct",
+      "large": false,
+      "storage": "project",
+      "destination": "Ambiente/DGA/Calidad_aguas",
+      "resources": [
+        {
+          "url": "https://dga.mop.gob.cl/uploads/sites/13/2024/07/EstacionesCalidadAguas.zip",
+          "filename": "EstacionesCalidadAguas.zip",
+          "size": 84655
+        }
+      ],
+      "landing_url": "https://dga.mop.gob.cl/",
+      "license": "Fuente oficial DGA; revisar términos de uso",
+      "coverage": "Capa nacional de puntos; la ruta del archivo indica publicación en julio de 2024",
+      "purpose": "Ubicar las estaciones de calidad de aguas para asignarlas a comunas y cuencas",
+      "notes": "Shapefile comprimido de 84.655 bytes (comprobado el 2026-12-01). Trae la ubicación de las estaciones, no las mediciones: las series se piden en los reportes del Banco Nacional de Aguas (dga_water_quality_measurements)."
+    },
+    {
+      "id": "dga_water_quality_measurements",
+      "label": "DGA: mediciones de calidad de aguas del Banco Nacional de Aguas",
+      "provider": "Dirección General de Aguas",
+      "groups": [
+        "environment"
+      ],
+      "access": "manual",
+      "kind": "manual",
+      "large": false,
+      "storage": "project",
+      "destination": "Ambiente/DGA/Calidad_aguas/reportes_BNA",
+      "landing_url": "https://snia.mop.gob.cl/BNAConsultas/reportes",
+      "license": "Fuente oficial DGA; revisar términos de uso",
+      "coverage": "Desde 1959; estaciones superficiales y subterráneas",
+      "purpose": "Metales, nitrato y nitrito en ríos y pozos cercanos a las comunas de interés",
+      "notes": "El sitio entrega los reportes por consulta, con un máximo de 10 estaciones cada vez; no hay descarga masiva. Elegir primero las estaciones con la capa dga_water_quality_stations. La red no mide plaguicidas y muchas comunas no tienen estación."
+    },
+    {
+      "id": "bcn_water_origin_communal",
+      "label": "BCN Estadísticas Territoriales: origen del agua de la vivienda por comuna",
+      "provider": "Biblioteca del Congreso Nacional",
+      "groups": [
+        "environment"
+      ],
+      "access": "manual",
+      "kind": "manual",
+      "large": false,
+      "storage": "project",
+      "destination": "Poblacion/BCN/Origen_agua",
+      "landing_url": "https://www.bcn.cl/siit/estadisticasterritoriales/tema?id=103",
+      "license": "Compilación de la BCN sobre censos del INE; citar ambas fuentes",
+      "coverage": "Censos 1992, 2002, 2017 y 2024, por comuna",
+      "purpose": "Serie comunal de origen del agua ya tabulada, incluidos los censos de 1992 y 2002",
+      "notes": "Exportación interactiva: hay que elegir indicador, territorio y años en el sitio. Sirve para comprobar lo calculado con los archivos del INE."
+    },
+    {
+      "id": "sma_snifa_open_data",
+      "label": "SMA: datos abiertos de SNIFA, autocontrol de riles y unidades fiscalizables",
+      "provider": "Superintendencia del Medio Ambiente",
+      "groups": [
+        "environment"
+      ],
+      "access": "manual",
+      "kind": "manual",
+      "large": false,
+      "storage": "project",
+      "destination": "Ambiente/SMA/SNIFA",
+      "landing_url": "https://snifa.sma.gob.cl/DatosAbiertos",
+      "license": "Datos abiertos de la SMA; revisar condiciones de uso",
+      "coverage": "Autocontrol de riles desde 2017; unidades fiscalizables vigentes",
+      "purpose": "Concentraciones y caudales informados por descarga, con más detalle que el RETC",
+      "notes": "Los archivos están en carpetas de Google Drive enlazadas desde el sitio (riles: https://drive.google.com/drive/folders/1Ne0COCkx70XOPLIqeUqpIl3uiayqfihl; unidades fiscalizables: https://drive.google.com/drive/u/2/folders/1Pos3xmMDj0OoRiqmR1W9Q2K0hsnMaEL4), sin una URL de archivo estable que automatizar. Son datos informados por los titulares, sin verificar. Revisar antes si AirPollution/data/snifa_adicional ya contiene parte de esto."
+    },
+    {
+      "id": "mma_contaminated_soil_register",
+      "label": "MMA: catastro nacional de suelos con potencial presencia de contaminantes",
+      "provider": "Ministerio del Medio Ambiente",
+      "groups": [
+        "environment",
+        "restricted"
+      ],
+      "access": "restricted",
+      "kind": "restricted",
+      "large": false,
+      "storage": "project",
+      "destination": "Ambiente/MMA/Catastro_SPPC",
+      "landing_url": "https://pras.mma.gob.cl/wp-content/uploads/2023/03/INFORME-FINAL-ACTUALIZACION-CATASTRO-NACIONAL-SPPC.pdf",
+      "license": "Sujeto a solicitud de acceso a la información (Ley 20.285)",
+      "coverage": "Actualización 2022; una fila por sitio con comuna, coordenadas, actividad y contaminantes potenciales",
+      "purpose": "Densidad de sitios con potencial presencia de contaminantes por comuna; es la mejor fuente nacional de suelo",
+      "notes": "El informe final declara que el catastro existe en Excel, shapefile, GeoJSON y KMZ, pero no se encontró una descarga pública. Pedirlo al Ministerio del Medio Ambiente por el Portal de Transparencia. Un sitio catastrado tiene potencial presencia de contaminantes, no contaminación confirmada."
     }
   ],
   "audit_checks": [
@@ -695,6 +1828,20 @@
     {"id": "casen_2024_design", "source_id": "casen_2024_metadata", "storage": "project", "label": "CASEN 2024: diseño muestral", "path": "Encuestas/CASEN_2024/metadata/Diseno_Muestral_Casen_2024.pdf", "required": true},
     {"id": "casen_2024_technical", "source_id": "casen_2024_metadata", "storage": "project", "label": "CASEN 2024: ficha técnica", "path": "Encuestas/CASEN_2024/metadata/Ficha_tecnica_Casen_2024.pdf", "required": true},
     {"id": "casen_2024_methods", "source_id": "casen_2024_metadata", "storage": "project", "label": "CASEN 2024: metodología del proceso estadístico", "path": "Encuestas/CASEN_2024/metadata/Informe_metodologico_casen_2024.pdf", "required": true},
-    {"id": "casen_2024_questionnaire", "source_id": "casen_2024_metadata", "storage": "project", "label": "CASEN 2024: cuestionario", "path": "Encuestas/CASEN_2024/metadata/Cuestionario_Casen_2024.pdf", "required": true}
+    {"id": "casen_2024_questionnaire", "source_id": "casen_2024_metadata", "storage": "project", "label": "CASEN 2024: cuestionario", "path": "Encuestas/CASEN_2024/metadata/Cuestionario_Casen_2024.pdf", "required": true},
+    {"id": "retc_water_emissions", "source_id": "retc_water_emissions", "storage": "project", "label": "RETC: emisiones al agua 2005-2024", "glob": "Ambiente/RETC/Emisiones_agua/emisiones_agua_*", "min_count": 20, "required": true},
+    {"id": "retc_sewer_transfers", "source_id": "retc_sewer_transfers", "storage": "project", "label": "RETC: riles al alcantarillado 2005-2020", "glob": "Ambiente/RETC/Riles_alcantarillado/riles_alcantarillado_*", "min_count": 16, "required": true},
+    {"id": "retc_hazwaste_generation", "source_id": "retc_hazwaste_generation", "storage": "project", "label": "RETC: generación de residuos peligrosos 2006-2025", "glob": "Ambiente/RETC/Residuos_peligrosos/Generacion/respel_generacion_*", "min_count": 20, "required": true},
+    {"id": "retc_hazwaste_recipients", "source_id": "retc_hazwaste_recipients", "storage": "project", "label": "RETC: destinatarios de residuos peligrosos 2006-2025", "glob": "Ambiente/RETC/Residuos_peligrosos/Destinatarios/respel_destinatarios_*", "min_count": 20, "required": true},
+    {"id": "retc_sewage_sludge", "source_id": "retc_sewage_sludge", "storage": "project", "label": "RETC: lodos de aguas servidas 2014-2025", "glob": "Ambiente/RETC/Lodos_PTAS/lodos_ptas_*", "min_count": 12, "required": true},
+    {"id": "retc_establishments", "source_id": "retc_establishments", "storage": "project", "label": "RETC: establecimientos", "path": "Ambiente/RETC/Establecimientos/establecimientos_vu.xlsx", "required": true},
+    {"id": "ine_agro_census_2021_tables", "source_id": "ine_agro_census_2021_tables", "storage": "project", "label": "Censo agropecuario 2021: tabulados", "glob": "Ambiente/INE/Censo_Agropecuario_2021/tabulados/*.xlsx", "min_count": 21, "required": true},
+    {"id": "ine_agro_census_2021_microdata", "source_id": "ine_agro_census_2021_microdata", "storage": "project", "label": "Censo agropecuario 2021: microdatos", "glob": "Ambiente/INE/Censo_Agropecuario_2021/microdatos/*.csv", "min_count": 18, "required": true},
+    {"id": "ine_agro_census_2021_docs", "source_id": "ine_agro_census_2021_docs", "storage": "project", "label": "Censo agropecuario 2021: documentación", "glob": "Ambiente/INE/Censo_Agropecuario_2021/documentos/*", "min_count": 6, "required": true},
+    {"id": "ine_agro_census_2007_tables", "source_id": "ine_agro_census_2007_tables", "storage": "project", "label": "Censo agropecuario 2007: tabulados", "glob": "Ambiente/INE/Censo_Agropecuario_2007/tabulados/*.xls", "min_count": 17, "required": true},
+    {"id": "censo2024_housing_services", "source_id": "censo2024_housing_services", "storage": "project", "label": "Censo 2024: servicios básicos de la vivienda", "path": "Poblacion/INE/Censo_2024/V4_servicios_basicos_vivienda.xlsx", "required": true},
+    {"id": "censo2017_water_origin", "source_id": "censo2017_water_origin", "storage": "project", "label": "Censo 2017: tabulado de origen del agua", "path": "Poblacion/INE/Censo_2017/7_3_vivienda_origen_agua.xls", "required": true},
+    {"id": "censo2017_water_origin_2", "source_id": "censo2017_water_origin", "storage": "project", "label": "Censo 2017: microdatos de vivienda y manzana", "glob": "Poblacion/INE/Censo_2017/microdatos/*.rar", "min_count": 3, "required": true},
+    {"id": "dga_water_quality_stations", "source_id": "dga_water_quality_stations", "storage": "project", "label": "DGA: capa de estaciones de calidad de aguas", "path": "Ambiente/DGA/Calidad_aguas/EstacionesCalidadAguas.zip", "required": true}
   ]
 }

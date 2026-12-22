@@ -977,7 +977,7 @@ def build_parser(default_profile: str) -> argparse.ArgumentParser:
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument(
         "--profile",
-        choices=["hospital", "context", "core", "all"],
+        choices=["hospital", "context", "core", "environment", "all"],
         default=default_profile,
         help=f"conjunto de fuentes (predeterminado: {default_profile})",
     )
